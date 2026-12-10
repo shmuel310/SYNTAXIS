@@ -1,0 +1,15 @@
+# MACULA Greek <-> OpenGNT v3.3 Unmatched Tokens Log (1 John)
+# OpenGNT: 2140 | MACULA: 2136 | Matched: 2132 (99.63%)
+
+{"verse": "1 John 1:7", "source": "MACULA", "ref": "1JN 1:7!2", "word": "δὲ", "norm": "δε", "reason": "No matching normalized Greek form in OpenGNT v3.3 verse"}
+{"verse": "1 John 2:16", "source": "OpenGNT", "idx": 17, "word": "ἀλαζονεία", "norm": "αλαζονεια", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 2:16", "source": "MACULA", "ref": "1JN 2:16!18", "word": "ἀλαζονία", "norm": "αλαζονια", "reason": "No matching normalized Greek form in OpenGNT v3.3 verse"}
+{"verse": "1 John 3:13", "source": "OpenGNT", "idx": 0, "word": "καὶ", "norm": "και", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 3:19", "source": "OpenGNT", "idx": 9, "word": "καὶ", "norm": "και", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 3:21", "source": "OpenGNT", "idx": 4, "word": "ἡμῶν", "norm": "ημων", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 5:1", "source": "OpenGNT", "idx": 19, "word": "καὶ", "norm": "και", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 5:5", "source": "OpenGNT", "idx": 1, "word": "δέ", "norm": "δε", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 5:18", "source": "OpenGNT", "idx": 17, "word": "ἑαυτὸν", "norm": "εαυτον", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 5:18", "source": "MACULA", "ref": "1JN 5:18!18", "word": "αὐτόν", "norm": "αυτον", "reason": "No matching normalized Greek form in OpenGNT v3.3 verse"}
+{"verse": "1 John 5:20", "source": "OpenGNT", "idx": 13, "word": "γινώσκωμεν", "norm": "γινωσκωμεν", "reason": "No matching normalized Greek form in MACULA Nestle1904 verse"}
+{"verse": "1 John 5:20", "source": "MACULA", "ref": "1JN 5:20!14", "word": "γινώσκομεν", "norm": "γινωσκομεν", "reason": "No matching normalized Greek form in OpenGNT v3.3 verse"}
