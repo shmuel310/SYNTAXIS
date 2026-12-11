@@ -16,11 +16,7 @@ import { collectConfusionHints } from '../shared/confusions.js';
 import { getUncoveredFields, rankSuggestedVerses } from '../shared/curriculum.js';
 import { renderClauseView as renderSharedClauseView } from '../shared/clause-view.js';
 import { openParadigmModal } from '../shared/learning-ui.js';
-import {
-  POS_OPTIONS, TENSE_OPTIONS, VOICE_OPTIONS, MOOD_OPTIONS,
-  CASE_OPTIONS, NUMBER_OPTIONS, GENDER_OPTIONS, PERSON_OPTIONS,
-  decodeRMAC
-} from './rmac.js';
+import { decodeRMAC } from './rmac.js';
 import {
   MORPHGNT_BOOK_FILES,
   MACULA_GREEK_BOOK_FILES,
@@ -373,6 +369,20 @@ export function initGreekApp(ctx) {
       });
     }
 
+    let toastTimer = null;
+    function showToast(msg, tone = 'dark') {
+      const el = __byId('grk-', 'toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.className = 'fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-lg text-xs font-medium shadow-lg transition-all ' +
+        (tone === 'error' || tone === 'err' ? 'bg-red-800 text-white' :
+         tone === 'warn' ? 'bg-amber-800 text-white' :
+         tone === 'ok' ? 'bg-emerald-800 text-white' : 'bg-zinc-900 text-white');
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
     function setDbProgress(visible, text = '', pct = 0) {
       const wrap = __byId('grk-', 'dbProgressWrap');
       wrap.classList.toggle('hidden', !visible);
@@ -463,6 +473,99 @@ export function initGreekApp(ctx) {
 
 
     // =========================================================================
+    function initSelectors() {
+      const selBook = __byId('grk-', 'selBook');
+      if (selBook) {
+        selBook.innerHTML = NT_BOOKS.map(b => {
+          const label = state.lang === 'zh' ? `${b.zh} (${b.abbr})` : b.en;
+          return `<option value="${b.id}">${label}</option>`;
+        }).join('');
+        selBook.value = String(state.book);
+      }
+      populateChapters();
+    }
+
+    function populateChapters() {
+      const selCh = __byId('grk-', 'selChapter');
+      const chCounts = OPENGNT_BUILTIN.nt_structure[String(state.book)] || [1];
+      if (selCh) {
+        selCh.innerHTML = chCounts.map((_, i) => `<option value="${i + 1}">${i + 1}</option>`).join('');
+      }
+      if (state.chapter > chCounts.length) state.chapter = 1;
+      if (selCh) selCh.value = String(state.chapter);
+      populateVerses();
+    }
+
+    function populateVerses() {
+      const selVs = __byId('grk-', 'selVerse');
+      const chCounts = OPENGNT_BUILTIN.nt_structure[String(state.book)] || [1];
+      const maxV = chCounts[state.chapter - 1] || 1;
+      if (selVs) {
+        selVs.innerHTML = Array.from({ length: maxV }, (_, i) => {
+          const v = i + 1;
+          return `<option value="${v}">${v}</option>`;
+        }).join('');
+      }
+      if (state.verse > maxV) state.verse = 1;
+      if (selVs) selVs.value = String(state.verse);
+    }
+
+    async function navigateVerse(b, c, v) {
+      state.book = b;
+      state.chapter = c;
+      state.verse = v;
+      state.selectedWordIdx = 0;
+      state.revealAll = false;
+      const selBook = __byId('grk-', 'selBook');
+      if (selBook) selBook.value = String(b);
+      populateChapters();
+      const selCh = __byId('grk-', 'selChapter');
+      if (selCh) selCh.value = String(c);
+      populateVerses();
+      const selVs = __byId('grk-', 'selVerse');
+      if (selVs) selVs.value = String(v);
+
+      if (!getCurrentTokens()) {
+        const ok = await loadFullOpenGNT(true);
+        if (!ok) {
+          renderMissingVerseNotice();
+          return;
+        }
+      }
+      renderAll();
+    }
+
+    function stepVerse(delta) {
+      const chCounts = OPENGNT_BUILTIN.nt_structure[String(state.book)] || [1];
+      let b = state.book, c = state.chapter, v = state.verse + delta;
+      const maxV = chCounts[c - 1] || 1;
+      if (v < 1) {
+        if (c > 1) {
+          c--;
+          v = chCounts[c - 1];
+        } else if (b > 40) {
+          b--;
+          const prevChs = OPENGNT_BUILTIN.nt_structure[String(b)];
+          c = prevChs.length;
+          v = prevChs[c - 1];
+        } else {
+          return;
+        }
+      } else if (v > maxV) {
+        if (c < chCounts.length) {
+          c++;
+          v = 1;
+        } else if (b < 66) {
+          b++;
+          c = 1;
+          v = 1;
+        } else {
+          return;
+        }
+      }
+      navigateVerse(b, c, v);
+    }
+
     const POS_OPTIONS = [
       '', 'Verb', 'Noun', 'Article', 'Adjective', 'Pronoun',
       'Preposition', 'Conjunction', 'Adverb', 'Particle', 'Interjection',
@@ -693,7 +796,7 @@ export function initGreekApp(ctx) {
     function renderAnswerFeedback(tok, wState, tokens) {
       const __vk = `${state.book}:${state.chapter}:${state.verse}`;
       const __aligned = verseAlignmentCache[__vk];
-      const __sug = suggestSyntaxForToken(tokens, state.selectedIdx, state.book, state.chapter, state.verse, { clauseMap: __aligned?.clauseMap || null });
+      const __sug = suggestSyntaxForToken(tokens, state.selectedWordIdx, state.book, state.chapter, state.verse, { clauseMap: __aligned?.clauseMap || null });
       const __mRes = evaluateMorphMatch(wState, tok.morph, tok.morphAlt || null);
       const __hints = collectConfusionHints('grc', __mRes.results || {}, tok.morph, wState);
       const __extra = [];
@@ -721,7 +824,7 @@ export function initGreekApp(ctx) {
       }
       if (isAdmin) {
         const bk = NT_BOOKS.find(b => b.id === state.book);
-        const csvRow = `${bk ? bk.name : state.book} ${state.chapter}:${state.verse},${state.selectedIdx},${tok.word},${wState.syntaxUse || ''},,,`;
+        const csvRow = `${bk ? bk.name : state.book} ${state.chapter}:${state.verse},${state.selectedWordIdx},${tok.word},${wState.syntaxUse || ''},,,`;
         __extra.push(`<div class="mt-2"><button type="button" data-copy-gold="${escapeHtml(csvRow)}" class="px-2 py-1 rounded border border-hairline bg-white text-[11px] font-mono hover:bg-zinc-100">Copy gold row (?admin=1)</button></div>`);
       }
       const box = __byId('grk-', 'answerFeedbackBox');
@@ -1543,8 +1646,8 @@ export function initGreekApp(ctx) {
 
     function openCurrentParadigm() {
       const tokens = getCurrentTokens();
-      if (!tokens || !tokens[state.selectedIdx]) return;
-      const tok = tokens[state.selectedIdx];
+      if (!tokens || !tokens[state.selectedWordIdx]) return;
+      const tok = tokens[state.selectedWordIdx];
       const targetLemma = tok.lemma;
       const isVerb = tok.morph.pos === 'Verb';
       const rows = isVerb ? ['1st Singular','2nd Singular','3rd Singular','1st Plural','2nd Plural','3rd Plural','Participle','Infinitive'] : ['Nominative','Genitive','Dative','Accusative','Vocative'];
@@ -1629,7 +1732,7 @@ export function initGreekApp(ctx) {
         showToast('Invalid RMAC code (example: V-AAI-3S or N-NSM)', 'error');
         return;
       }
-      const wState = getWordWork(state.selectedIdx);
+      const wState = getWordWork(state.selectedWordIdx);
       wState.pos = dec.pos;
       wState.tense = dec.tense !== '-' ? dec.tense : '';
       wState.voice = dec.voice !== '-' ? dec.voice : '';
@@ -1673,8 +1776,8 @@ export function initGreekApp(ctx) {
           lang: 'grc',
           clauses: aligned.clauses,
           tokens: normToks,
-          selectedIdx: state.selectedIdx,
-          onSelect: (idx) => { state.selectedIdx = idx; renderAll(); }
+          selectedIdx: state.selectedWordIdx,
+          onSelect: (idx) => { state.selectedWordIdx = idx; renderAll(); }
         });
       }
     };
@@ -1701,7 +1804,7 @@ export function initGreekApp(ctx) {
         const parts = String(refStr || '').split(':');
         if (parts.length === 3) {
           await navigateVerse(Number(parts[0]), Number(parts[1]), Number(parts[2]));
-          state.selectedIdx = Number(tokIdx) || 0;
+          state.selectedWordIdx = Number(tokIdx) || 0;
           renderAll();
           hydrateAuxDataForCurrentVerse();
         }

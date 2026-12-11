@@ -29,7 +29,6 @@ async function fetchJson(url, fallback = null) {
 async function boot() {
   const isAdmin = new URLSearchParams(window.location.search).get('admin') === '1';
 
-  // Show startup loading badge if present
   const loadingBanner = document.getElementById('syntaxis-boot-banner');
   if (loadingBanner) loadingBanner.classList.remove('hidden');
 
@@ -63,11 +62,9 @@ async function boot() {
 
   if (loadingBanner) loadingBanner.classList.add('hidden');
 
-  // Show ?admin=1 button if admin mode is active
   const adminBtn = document.getElementById('u-btnAdminRefs');
   if (adminBtn && isAdmin) adminBtn.classList.remove('hidden');
 
-  // Unified Shell state & DOM elements
   const U_TESTAMENT_KEY = 'syntaxis_unified_testament_v1';
   const U_LANG_KEY = 'syntaxis_unified_lang_v1';
   let activeTestament = localStorage.getItem(U_TESTAMENT_KEY) === 'nt' ? 'nt' : 'ot';
@@ -75,41 +72,33 @@ async function boot() {
 
   const paneHeb = document.getElementById('pane-hebrew');
   const paneGrk = document.getElementById('pane-greek');
-  const btnOT = document.getElementById('u-btnOT');
-  const btnNT = document.getElementById('u-btnNT');
-  const selBook = document.getElementById('u-selBook');
-  const selCh = document.getElementById('u-selChapter');
-  const selVs = document.getElementById('u-selVerse');
-  const btnPrev = document.getElementById('u-btnPrev');
-  const btnNext = document.getElementById('u-btnNext');
-  const btnLang = document.getElementById('u-btnLang');
-  const langLbl = document.getElementById('u-langLabel');
-  const presetStrip = document.getElementById('u-presetStrip');
-  const brandTitle = document.getElementById('u-brandTitle');
-  const brandSub = document.getElementById('u-brandSub');
+  const hdrOT = document.getElementById('hdr-ot');
+  const hdrNT = document.getElementById('hdr-nt');
+  const hdrOTProg = document.getElementById('hdr-ot-progress');
+  const hdrNTProg = document.getElementById('hdr-nt-progress');
+  const barOT = document.getElementById('bar-ot');
+  const barNT = document.getElementById('bar-nt');
+  const presetsOT = document.getElementById('presets-ot');
+  const presetsNT = document.getElementById('presets-nt');
+  const modalsHeb = document.getElementById('modals-hebrew');
+  const modalsGrk = document.getElementById('modals-greek');
+
+  const btnOT = document.getElementById('btnTestamentOT');
+  const btnNT = document.getElementById('btnTestamentNT');
+  const selBook = document.getElementById('unifiedSelBook');
+  const selCh = document.getElementById('unifiedSelChapter');
+  const selVs = document.getElementById('unifiedSelVerse');
+  const btnPrev = document.getElementById('unifiedBtnPrev');
+  const btnNext = document.getElementById('unifiedBtnNext');
+  const btnLang = document.getElementById('unifiedBtnToggleLang');
+  const langLbl = document.getElementById('unifiedLangBadge');
+  const scriptEmblem = document.getElementById('unifiedScriptEmblem');
+  const corpusBadge = document.getElementById('unifiedCorpusBadge');
+  const subtitleEl = document.getElementById('unifiedSubtitle');
 
   let otApi = null;
   let ntApi = null;
   let syncing = false;
-
-  const PRESETS = {
-    ot: [
-      { label: 'Gen 1:1', zh: '創 1:1', b: 1, c: 1, v: 1 },
-      { label: 'Gen 22:1', zh: '創 22:1', b: 1, c: 22, v: 1 },
-      { label: 'Deut 6:4', zh: '申 6:4', b: 5, c: 6, v: 4 },
-      { label: 'Ruth 1:1', zh: '得 1:1', b: 8, c: 1, v: 1 },
-      { label: 'Ps 23:1', zh: '詩 23:1', b: 19, c: 23, v: 1 },
-      { label: 'Isa 6:1', zh: '賽 6:1', b: 23, c: 6, v: 1 }
-    ],
-    nt: [
-      { label: 'Matt 5:3', zh: '太 5:3', b: 40, c: 5, v: 3 },
-      { label: 'John 1:1', zh: '約 1:1', b: 43, c: 1, v: 1 },
-      { label: 'John 3:16', zh: '約 3:16', b: 43, c: 3, v: 16 },
-      { label: 'Rom 8:1', zh: '羅 8:1', b: 45, c: 8, v: 1 },
-      { label: 'Eph 2:8', zh: '弗 2:8', b: 49, c: 2, v: 8 },
-      { label: '1 Pet 1:1', zh: '彼前 1:1', b: 60, c: 1, v: 1 }
-    ]
-  };
 
   function getActiveApi() {
     return activeTestament === 'ot' ? otApi : ntApi;
@@ -125,7 +114,8 @@ async function boot() {
     otBooks.forEach(b => {
       const opt = document.createElement('option');
       opt.value = `ot:${b.n || b.id}`;
-      opt.textContent = activeLang === 'zh' && b.zh ? `${b.zh} (${b.name})` : b.name;
+      const enName = b.en || b.name || '';
+      opt.textContent = activeLang === 'zh' && b.zh ? `${b.zh} (${enName})` : enName;
       gOT.appendChild(opt);
     });
     const gNT = document.createElement('optgroup');
@@ -133,28 +123,12 @@ async function boot() {
     ntBooks.forEach(b => {
       const opt = document.createElement('option');
       opt.value = `nt:${b.id}`;
-      opt.textContent = activeLang === 'zh' && b.zh ? `${b.zh} (${b.name})` : b.name;
+      const enName = b.en || b.name || '';
+      opt.textContent = activeLang === 'zh' && b.zh ? `${b.zh} (${enName})` : enName;
       gNT.appendChild(opt);
     });
     selBook.appendChild(gOT);
     selBook.appendChild(gNT);
-  }
-
-  function renderPresetStrip() {
-    if (!presetStrip) return;
-    const list = PRESETS[activeTestament] || [];
-    presetStrip.innerHTML = '';
-    list.forEach(p => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'px-2.5 py-1 rounded-full text-[11px] font-mono border border-hairline bg-white hover:border-accent hover:text-accent transition shrink-0';
-      btn.textContent = activeLang === 'zh' ? p.zh : p.label;
-      btn.addEventListener('click', () => {
-        const api = getActiveApi();
-        if (api) api.navigate(p.b, p.c, p.v);
-      });
-      presetStrip.appendChild(btn);
-    });
   }
 
   function syncUnifiedSelectors(sourceMode) {
@@ -166,7 +140,9 @@ async function boot() {
       const st = api.getState();
       const books = api.getBooks();
       const bookObj = books.find(b => b.id === st.book || b.n === st.book);
-      const bookVal = activeTestament === 'ot' ? `ot:${bookObj ? (bookObj.n || bookObj.id) : st.book}` : `nt:${st.book}`;
+      const bookVal = activeTestament === 'ot'
+        ? `ot:${bookObj ? (bookObj.n || bookObj.id) : st.book}`
+        : `nt:${st.book}`;
       if (selBook.value !== bookVal) selBook.value = bookVal;
 
       const mirrorCh = document.getElementById(activeTestament === 'ot' ? 'heb-selChapter' : 'grk-selChapter');
@@ -184,24 +160,58 @@ async function boot() {
     }
   }
 
+  function updateMasthead() {
+    const isOT = activeTestament === 'ot';
+    if (scriptEmblem) {
+      scriptEmblem.textContent = isOT ? 'תַּחְבִּיר' : 'Σύνταξις';
+      scriptEmblem.className = isOT
+        ? 'heb text-xl sm:text-2xl font-bold text-accent leading-none'
+        : 'font-greek text-xl sm:text-2xl font-semibold text-accent leading-none';
+    }
+    if (corpusBadge) {
+      corpusBadge.textContent = isOT ? 'OT · OSHB + MACULA' : 'NT · OpenGNT + MACULA';
+    }
+    if (subtitleEl) {
+      subtitleEl.textContent = activeLang === 'zh'
+        ? (isOT ? '舊約希伯來文 · 形態與句法工作台' : '新約希臘文 · 形態與句法工作台')
+        : (isOT ? 'Unified OT Hebrew & NT Greek Morphosyntax Workbench' : 'New Testament Greek · Morphosyntax Workbench');
+    }
+  }
+
   function switchTestament(mode, skipHash = false) {
     activeTestament = mode === 'nt' ? 'nt' : 'ot';
+    const isOT = activeTestament === 'ot';
     localStorage.setItem(U_TESTAMENT_KEY, activeTestament);
-    paneHeb?.classList.toggle('hidden', activeTestament !== 'ot');
-    paneGrk?.classList.toggle('hidden', activeTestament !== 'nt');
-    btnOT?.classList.toggle('bg-zinc-900', activeTestament === 'ot');
-    btnOT?.classList.toggle('text-white', activeTestament === 'ot');
-    btnNT?.classList.toggle('bg-zinc-900', activeTestament === 'nt');
-    btnNT?.classList.toggle('text-white', activeTestament === 'nt');
-    if (brandTitle) brandTitle.textContent = 'SYNTAXIS';
-    if (brandSub) {
-      brandSub.textContent = activeTestament === 'ot'
-        ? (activeLang === 'zh' ? '舊約希伯來文 · 形態與句法工作台' : 'Old Testament Hebrew · Morphosyntax Workbench')
-        : (activeLang === 'zh' ? '新約希臘文 · 形態與句法工作台' : 'New Testament Greek · Morphosyntax Workbench');
+
+    paneHeb?.classList.toggle('hidden', !isOT);
+    paneGrk?.classList.toggle('hidden', isOT);
+    hdrOT?.classList.toggle('hidden', !isOT);
+    hdrNT?.classList.toggle('hidden', isOT);
+    hdrOTProg?.classList.toggle('hidden', !isOT);
+    hdrNTProg?.classList.toggle('hidden', isOT);
+    barOT?.classList.toggle('hidden', !isOT);
+    barNT?.classList.toggle('hidden', isOT);
+    modalsHeb?.classList.toggle('hidden', !isOT);
+    modalsGrk?.classList.toggle('hidden', isOT);
+
+    if (presetsOT) {
+      presetsOT.classList.toggle('hidden', !isOT);
+      presetsOT.classList.toggle('2xl:flex', isOT);
     }
+    if (presetsNT) {
+      presetsNT.classList.toggle('hidden', isOT);
+      presetsNT.classList.toggle('2xl:flex', !isOT);
+    }
+
+    btnOT?.classList.toggle('is-active', isOT);
+    btnOT?.setAttribute('aria-selected', String(isOT));
+    btnNT?.classList.toggle('is-active', !isOT);
+    btnNT?.setAttribute('aria-selected', String(!isOT));
+
+    updateMasthead();
+
     const api = getActiveApi();
     if (api) api.ensureLoaded();
-    renderPresetStrip();
     syncUnifiedSelectors(activeTestament);
     if (!skipHash) {
       try { window.history.replaceState(null, '', `#${activeTestament}`); } catch {}
@@ -246,7 +256,7 @@ async function boot() {
     otApi.setLang(activeLang);
     ntApi.setLang(activeLang);
     populateUnifiedBookDropdown();
-    renderPresetStrip();
+    updateMasthead();
     syncUnifiedSelectors(activeTestament);
   });
 
@@ -266,6 +276,17 @@ async function boot() {
     if (syncing) return;
     const api = getActiveApi();
     if (api) api.navigate(api.getState().book, api.getState().chapter, Number(selVs.value));
+  });
+
+  // Wire cross-testament quick preset strip buttons
+  document.querySelectorAll('.unified-preset-btn[data-unified-preset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const [mode, b, c, v] = (btn.getAttribute('data-unified-preset') || '').split(':');
+      if (!mode) return;
+      if (mode !== activeTestament) switchTestament(mode);
+      const api = getActiveApi();
+      if (api) api.navigate(Number(b), Number(c), Number(v));
+    });
   });
 
   // Wire P5 / P6 / P3-Admin toolbar buttons

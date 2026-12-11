@@ -19,10 +19,8 @@ import { getUncoveredFields, rankSuggestedVerses } from '../shared/curriculum.js
 import { renderClauseView as renderSharedClauseView } from '../shared/clause-view.js';
 import { openParadigmModal } from '../shared/learning-ui.js';
 import {
-  POS_LABELS, BINYAN_LABELS, CONJ_LABELS, PERSON_LABELS, GENDER_LABELS,
-  NUMBER_LABELS, STATE_LABELS, SUFFIX_LABELS,
-  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart,
-  computeConsonantSplits, computeSplitMorphs
+  POS_OPTIONS,
+  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart
 } from './morph.js';
 import { parseOshbXmlBook, parseMaculaXmlChapter, mergeOshbAndMacula } from './data-load.js';
 import { coachSyntaxForToken, setHebrewCurated, setHebrewRulePolicy } from './coach.js';
@@ -1430,20 +1428,21 @@ export function initHebrewApp(ctx) {
       if (!code) return;
       const norm = code.startsWith('H') || code.startsWith('A') ? code : 'H' + code;
       const dec = decodeOshbMorph(norm);
-      if (!dec || !dec.pos || !POS_LABELS[dec.pos]) {
+      const core = dec && dec.core;
+      if (!core || !core.pos) {
         showToast('Invalid OSHB code (example: Vqw3ms or Ncmsa)', 'error');
         return;
       }
       const ww = getWordWork(state.selectedIdx);
       ww.morph = {
-        pos: dec.pos,
-        binyan: dec.binyan || '',
-        conj: dec.conj || '',
-        person: dec.person || '',
-        gender: dec.gender || '',
-        number: dec.number || '',
-        state: dec.state || '',
-        suffix: dec.suffix || ''
+        pos: core.pos || '',
+        binyan: core.binyan || '',
+        conj: core.conj || '',
+        person: core.person || '',
+        gender: core.gender || '',
+        number: core.number || '',
+        state: core.state || '',
+        splits: dec.splits || []
       };
       saveWork();
       renderInspector();
