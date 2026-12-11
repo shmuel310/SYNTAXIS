@@ -1,0 +1,30 @@
+{
+  "id": "mounce-bbg-4",
+  "title": "Mounce — Basics of Biblical Greek (4th ed.)",
+  "titleZh": "Mounce《聖經希臘文基礎》（第四版）",
+  "lang": "grc",
+  "chapters": [
+    { "n": 6, "title": "Nominative & Accusative", "features": [{ "pos": "Noun", "caseVal": "Nominative" }, { "pos": "Noun", "caseVal": "Accusative" }, { "pos": "Article", "caseVal": "Nominative" }, { "pos": "Article", "caseVal": "Accusative" }] },
+    { "n": 7, "title": "Genitive & Dative", "features": [{ "pos": "Noun", "caseVal": "Genitive" }, { "pos": "Noun", "caseVal": "Dative" }, { "pos": "Article", "caseVal": "Genitive" }, { "pos": "Article", "caseVal": "Dative" }] },
+    { "n": 8, "title": "Prepositions & εἰμί", "features": [{ "pos": "Preposition" }, { "pos": "Conjunction" }, { "pos": "Particle" }, { "pos": "Adverb" }] },
+    { "n": 9, "title": "Adjectives", "features": [{ "pos": "Adjective", "caseVal": "*" }] },
+    { "n": 10, "title": "Third Declension", "features": [{ "pos": "Noun", "caseVal": "Vocative" }] },
+    { "n": 11, "title": "First & Second Person Pronouns", "features": [{ "pos": "Personal Pronoun", "person": "1st" }, { "pos": "Personal Pronoun", "person": "2nd" }] },
+    { "n": 12, "title": "αὐτός (3rd Person Pronoun)", "features": [{ "pos": "Personal Pronoun", "person": "3rd" }] },
+    { "n": 13, "title": "Demonstrative Pronouns", "features": [{ "pos": "Demonstrative Pronoun" }] },
+    { "n": 14, "title": "Relative Pronouns", "features": [{ "pos": "Relative Pronoun" }, { "pos": "Interrogative / Indefinite" }, { "pos": "Reflexive Pronoun" }, { "pos": "Reciprocal Pronoun" }] },
+    { "n": 16, "title": "Present Active Indicative", "features": [{ "pos": "Verb", "tense": "Present", "voice": "Active", "mood": "Indicative" }] },
+    { "n": 18, "title": "Present Middle/Passive Indicative", "features": [{ "pos": "Verb", "tense": "Present", "voice": "*", "mood": "Indicative" }] },
+    { "n": 19, "title": "Future Active & Middle Indicative", "features": [{ "pos": "Verb", "tense": "Future", "voice": "Active", "mood": "Indicative" }, { "pos": "Verb", "tense": "Future", "voice": "Middle", "mood": "Indicative" }, { "pos": "Verb", "tense": "Future", "voice": "Middle Deponent", "mood": "Indicative" }] },
+    { "n": 21, "title": "Imperfect Indicative", "features": [{ "pos": "Verb", "tense": "Imperfect", "voice": "*", "mood": "Indicative" }] },
+    { "n": 22, "title": "Second Aorist Active & Middle", "features": [{ "pos": "Verb", "tense": "Aorist", "voice": "Active", "mood": "Indicative" }, { "pos": "Verb", "tense": "Aorist", "voice": "Middle", "mood": "Indicative" }, { "pos": "Verb", "tense": "Aorist", "voice": "Middle Deponent", "mood": "Indicative" }] },
+    { "n": 24, "title": "Aorist & Future Passive Indicative", "features": [{ "pos": "Verb", "tense": "Aorist", "voice": "*", "mood": "Indicative" }, { "pos": "Verb", "tense": "Future", "voice": "*", "mood": "Indicative" }] },
+    { "n": 25, "title": "Perfect Indicative", "features": [{ "pos": "Verb", "tense": "Perfect", "voice": "*", "mood": "Indicative" }, { "pos": "Verb", "tense": "Pluperfect", "voice": "*", "mood": "Indicative" }] },
+    { "n": 27, "title": "Present Participles", "features": [{ "pos": "Verb", "tense": "Present", "voice": "*", "mood": "Participle" }] },
+    { "n": 28, "title": "Aorist Participles", "features": [{ "pos": "Verb", "tense": "Aorist", "voice": "*", "mood": "Participle" }] },
+    { "n": 30, "title": "Perfect Participles", "features": [{ "pos": "Verb", "tense": "Perfect", "voice": "*", "mood": "Participle" }, { "pos": "Verb", "tense": "Future", "voice": "*", "mood": "Participle" }] },
+    { "n": 31, "title": "Subjunctive", "features": [{ "pos": "Verb", "tense": "*", "voice": "*", "mood": "Subjunctive" }] },
+    { "n": 32, "title": "Infinitive", "features": [{ "pos": "Verb", "tense": "*", "voice": "*", "mood": "Infinitive" }] },
+    { "n": 33, "title": "Imperative & Optative", "features": [{ "pos": "Verb", "tense": "*", "voice": "*", "mood": "Imperative" }, { "pos": "Verb", "tense": "*", "voice": "*", "mood": "Optative" }] }
+  ]
+}

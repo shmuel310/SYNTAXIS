@@ -1,0 +1,24 @@
+ref,token_index,word,expected_id,acceptable_ids,source_ref,note,entered_by
+John 1:1,1,ἀρχῇ,dat_prep,dat_sphere,WALLACE:dat_prep,"Object of preposition ἐν",SG
+John 1:1,4,Λόγος,nom_subject,,WALLACE:nom_subject,"Articular subject of ἦν",SG
+John 1:1,7,Λόγος,nom_subject,,WALLACE:nom_subject,"Articular subject of second clause",SG
+John 1:1,11,Θεόν,acc_prep,,WALLACE:acc_prep,"Object of preposition πρός",SG
+John 1:1,13,Θεὸς,nom_predicate,,WALLACE:nom_predicate,"Anarthrous pre-verbal qualitative predicate nominative",SG
+John 1:1,16,Λόγος,nom_subject,,WALLACE:nom_subject,"Articular subject in equative clause",SG
+John 3:16,4,Θεὸς,nom_subject,,WALLACE:nom_subject,"Subject of ἠγάπησεν",SG
+John 3:16,6,κόσμον,acc_direct,,WALLACE:acc_direct,"Direct object of ἠγάπησεν",SG
+John 3:16,9,Υἱὸν,acc_direct,,WALLACE:acc_direct,"Direct object of ἔδωκεν",SG
+John 3:16,16,πιστεύων,ptc_subst,,WALLACE:ptc_subst,"Articular participle functioning as substantive subject",SG
+John 3:16,18,αὐτὸν,acc_prep,,WALLACE:acc_prep,"Object of preposition εἰς",SG
+John 3:16,20,ἀπόληται,subj_purpose,,WALLACE:subj_purpose,"Subjunctive in ἵνα purpose clause",SG
+John 3:16,22,ἔχῃ,subj_purpose,,WALLACE:subj_purpose,"ἵνα clause coordinated by ἀλλά",SG
+John 3:16,23,ζωὴν,acc_direct,,WALLACE:acc_direct,"Direct object of ἔχῃ",SG
+Eph 2:8,2,χάριτί,dat_means,dat_cause,WALLACE:dat_means,"Instrumental dative of means",SG
+Eph 2:8,6,πίστεως,gen_prep,,WALLACE:gen_prep,"Object of preposition διά",SG
+Eph 2:8,11,ὑμῶν,gen_prep,,WALLACE:gen_prep,"Object of preposition ἐξ",SG
+Phil 2:6,2,μορφῇ,dat_prep,dat_sphere,WALLACE:dat_prep,"Object of preposition ἐν",SG
+Phil 2:6,6,ἁρπαγμὸν,acc_direct,acc_double,WALLACE:acc_direct,"Accusative object of ἡγήσατο",SG
+1 John 4:8,2,ἀγαπῶν,ptc_subst,,WALLACE:ptc_subst,"Articular participle as subject",SG
+1 John 4:8,6,Θεόν,acc_direct,,WALLACE:acc_direct,"Direct object of ἔγνω",SG
+1 John 4:8,9,Θεὸς,nom_subject,,WALLACE:nom_subject,"Articular subject of equative clause",SG
+1 John 4:8,10,ἀγάπη,nom_predicate,,WALLACE:nom_predicate,"Anarthrous predicate nominative of equative clause",SG

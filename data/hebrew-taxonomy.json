@@ -1,0 +1,339 @@
+[
+  {
+    "id": "verb_wayyiqtol_nar",
+    "domain": "Verbs & Discourse",
+    "en": "Wayyiqtol — Narrative Mainline (Sequential)",
+    "zh": "Wayyiqtol 敘事主線（連續過去）",
+    "refs": [
+      "AC:verb_wayyiqtol_nar"
+    ],
+    "desc": "Advances the foreground backbone of Classical Hebrew prose narrative, typically expressing temporal or logical succession from the prior clause.",
+    "question": "Does this verb push the main storyline forward one event, or does it open a new narrative unit (like וַיְהִי)?",
+    "refsText": "Arnold & Choi §3.5.1 · IBHS §33.2 · JM §118c"
+  },
+  {
+    "id": "verb_wayyiqtol_frame",
+    "domain": "Verbs & Discourse",
+    "en": "Wayyiqtol — Narrative Frame / Macrosyntactic (וַיְהִי)",
+    "zh": "Wayyiqtol 敘事框架（וַיְהִי 宏觀標記）",
+    "refs": [
+      "AC:verb_wayyiqtol_frame"
+    ],
+    "desc": "Introduces a new episode or temporal setting (\"Now it happened in the days when...\"), establishing background before the main event.",
+    "question": "Is וַיְהִי followed by a temporal phrase (בִּימֵי / בְּ + infinitive) that sets the stage for the next action?",
+    "refsText": "Arnold & Choi §3.5.1.c · IBHS §33.2.5 · JM §118k"
+  },
+  {
+    "id": "verb_qatal_perf",
+    "domain": "Verbs & Discourse",
+    "en": "Qatal (Perfect) — Completed / Background Past",
+    "zh": "Qatal 完成式：已成事件／背景說明",
+    "refs": [
+      "AC:verb_qatal_perf"
+    ],
+    "desc": "Presents a situation as a complete whole; inside a narrative, a non-initial Qatal (especially X-Qatal) frequently marks background, pluperfect, or contrast.",
+    "question": "Is this Qatal standing after a fronted subject/object (breaking the wayyiqtol chain) to give background or contrast?",
+    "refsText": "Arnold & Choi §3.2.1 · IBHS §30.5 · JM §112a"
+  },
+  {
+    "id": "verb_qatal_stative",
+    "domain": "Verbs & Discourse",
+    "en": "Qatal — Stative / Present State or Gnomic",
+    "zh": "Qatal 狀態動詞／恆常真理",
+    "refs": [
+      "AC:verb_qatal_stative"
+    ],
+    "desc": "With stative roots (e.g., זָקֵן, יָרֵא, אָהֵב) or in wisdom/poetry, Qatal can express an existing state or general truth.",
+    "question": "Does the lexical root denote a state or condition rather than a punctual action?",
+    "refsText": "Arnold & Choi §3.2.1.b · IBHS §30.5.3 · JM §112a"
+  },
+  {
+    "id": "verb_yiqtol_impf",
+    "domain": "Verbs & Discourse",
+    "en": "Yiqtol (Imperfect) — Future / Habitual / Modal",
+    "zh": "Yiqtol 未完成式：未來／習慣／情態",
+    "refs": [
+      "AC:verb_yiqtol_impf"
+    ],
+    "desc": "Views an action from inside as unfolding, habitual, future, or modal (may/can/should/must). In prose, indicative Yiqtol rarely begins a clause.",
+    "question": "Does the context point to a future prediction, a repeated habit, or a modal nuance (\"should/would/cannot\")?",
+    "refsText": "Arnold & Choi §3.2.2 · IBHS §31.3–4 · JM §113b–m"
+  },
+  {
+    "id": "verb_weqatal",
+    "domain": "Verbs & Discourse",
+    "en": "Weqatal — Sequential Future / Instructional / Habitual",
+    "zh": "Weqatal 連續未來／律例指令／習慣",
+    "refs": [
+      "AC:verb_weqatal"
+    ],
+    "desc": "Continues a preceding Yiqtol, imperative, or participle with future, procedural, or habitual force (\"and then you shall...\").",
+    "question": "Does this weqatal inherit its tense or volitional force from a preceding imperfect, imperative, or future participle?",
+    "refsText": "Arnold & Choi §3.5.2 · IBHS §32.2 · JM §119"
+  },
+  {
+    "id": "verb_volitional",
+    "domain": "Verbs & Discourse",
+    "en": "Volitional (Imperative / Jussive / Cohortative) — Command, Wish, or Prohibition",
+    "zh": "祈使／願望／勸勉／禁令（אַל + Jussive）",
+    "refs": [
+      "AC:verb_volitional"
+    ],
+    "desc": "Expresses the speaker's will: direct command, polite request (often with נָא), blessing/wish (\"may YHWH deal kindly\"), or immediate prohibition (אַל + jussive).",
+    "question": "Who is speaking to whom—a superior commanding, a peer requesting, or a speaker uttering a blessing/wish?",
+    "refsText": "Arnold & Choi §3.3 · IBHS §34.2–5 · JM §114"
+  },
+  {
+    "id": "verb_inf_cs_purpose",
+    "domain": "Verbs & Discourse",
+    "en": "Infinitive Construct with לְ — Purpose / Result",
+    "zh": "不定詞結構式 + לְ：目的／結果",
+    "refs": [
+      "AC:verb_inf_cs_purpose"
+    ],
+    "desc": "Expresses the goal or intended outcome of the main verb (\"in order to sojourn\", \"to glean\").",
+    "question": "Does the לְ + infinitive construct answer the question \"Why did the subject perform the main verb?\"",
+    "refsText": "Arnold & Choi §3.4.1.b · IBHS §36.2.3d · JM §124l"
+  },
+  {
+    "id": "verb_inf_cs_temp",
+    "domain": "Verbs & Discourse",
+    "en": "Infinitive Construct with בְּ/כְּ or Construct Chain — Temporal",
+    "zh": "不定詞結構式：時間子句（當…之時）",
+    "refs": [
+      "AC:verb_inf_cs_temp"
+    ],
+    "desc": "Locates an action in time (\"when the judges ruled\", \"as she heard\"), often with an explicit subject immediately following the infinitive.",
+    "question": "Is the infinitive construct governed by בְּ/כְּ or a temporal noun (e.g., בִּימֵי שְׁפֹט) to anchor the time of the clause?",
+    "refsText": "Arnold & Choi §3.4.1.c · IBHS §36.2.2 · JM §124s"
+  },
+  {
+    "id": "verb_inf_abs",
+    "domain": "Verbs & Discourse",
+    "en": "Infinitive Absolute — Emphatic / Paronomastic",
+    "zh": "不定詞絕對式：強調必然性",
+    "refs": [
+      "AC:verb_inf_abs"
+    ],
+    "desc": "Standing alongside a finite verb of the same root, intensifies certainty or decisiveness (\"you shall surely die\").",
+    "question": "Does this infinitive absolute share the exact same root as an adjacent finite verb?",
+    "refsText": "Arnold & Choi §3.4.2.a · IBHS §35.3.1 · JM §123e"
+  },
+  {
+    "id": "verb_ptc_pred",
+    "domain": "Verbs & Discourse",
+    "en": "Participle — Predicative (Progressive / Imminent)",
+    "zh": "分詞作謂語：進行中／即將發生",
+    "refs": [
+      "AC:verb_ptc_pred"
+    ],
+    "desc": "Functions as the main verbal predicate (typically anarthrous), depicting ongoing, durative, or imminent action (\"is/was going to...\").",
+    "question": "Is the participle lacking the definite article while paired with a subject to depict an ongoing or imminent state?",
+    "refsText": "Arnold & Choi §3.4.3.c · IBHS §37.6 · JM §121c"
+  },
+  {
+    "id": "verb_ptc_subst",
+    "domain": "Verbs & Discourse",
+    "en": "Participle — Substantival (Nominalized Agent)",
+    "zh": "分詞名詞化（施事者）",
+    "refs": [
+      "AC:verb_ptc_subst"
+    ],
+    "desc": "Functions as a noun (\"the judges\", \"the dead\", \"my shepherd\"), often taking the definite article or standing in a construct chain.",
+    "question": "Is this participle acting as a noun slot (subject, object, or bound genitive) referring to a person or group?",
+    "refsText": "Arnold & Choi §3.4.3.b · IBHS §37.5 · JM §121b"
+  },
+  {
+    "id": "nom_cs_poss",
+    "domain": "Construct Chains & Nominals",
+    "en": "Construct Chain — Possessive / Relationship Genitive",
+    "zh": "組合詞鏈（Construct）：所有權／關係屬格",
+    "refs": [
+      "AC:nom_cs_poss"
+    ],
+    "desc": "The absolute noun possesses or stands in kinship/social relation to the construct noun (\"sons of Elimelech\", \"house of her mother\").",
+    "question": "Can you test the chain by paraphrasing with \"belongs to\" or a kinship/social relationship?",
+    "refsText": "Arnold & Choi §2.2.2 · IBHS §9.5.1 · JM §129d"
+  },
+  {
+    "id": "nom_cs_loc",
+    "domain": "Construct Chains & Nominals",
+    "en": "Construct Chain — Geographic / Locative Genitive",
+    "zh": "組合詞鏈：地理／處所屬格",
+    "refs": [
+      "AC:nom_cs_loc"
+    ],
+    "desc": "Specifies the geographic region or territory belonging to a place or people (\"Bethlehem of Judah\", \"country/fields of Moab\").",
+    "question": "Does the absolute noun name a region, territory, or tribe that locates the construct noun?",
+    "refsText": "Arnold & Choi §2.2.7 · IBHS §9.5.2 · JM §129f"
+  },
+  {
+    "id": "nom_cs_attrib",
+    "domain": "Construct Chains & Nominals",
+    "en": "Construct Chain — Attributive / Epexegetical Genitive",
+    "zh": "組合詞鏈：修飾／性質屬格",
+    "refs": [
+      "AC:nom_cs_attrib"
+    ],
+    "desc": "The absolute noun qualifies the construct noun adjectivally (\"paths of righteousness\" = righteous paths; \"holy seed\").",
+    "question": "Does the second noun describe a quality or defining attribute of the first noun rather than a separate owner?",
+    "refsText": "Arnold & Choi §2.2.6 · IBHS §9.5.3 · JM §129f"
+  },
+  {
+    "id": "nom_cs_subj_obj",
+    "domain": "Construct Chains & Nominals",
+    "en": "Construct Chain — Subjective / Objective Genitive",
+    "zh": "組合詞鏈：主詞／受詞屬格",
+    "refs": [
+      "AC:nom_cs_subj_obj"
+    ],
+    "desc": "When the construct noun (or infinitive) implies verbal action, the absolute noun is either the doer (subjective) or receiver (objective) of that action.",
+    "question": "If you turn the construct noun into a verb, is the absolute noun doing the action (Subjective) or receiving it (Objective)?",
+    "refsText": "Arnold & Choi §2.2.3–4 · IBHS §9.5.1 · JM §129e"
+  },
+  {
+    "id": "nom_subject",
+    "domain": "Construct Chains & Nominals",
+    "en": "Nominative — Grammatical Subject",
+    "zh": "主格：子句主語",
+    "refs": [
+      "AC:nom_subject"
+    ],
+    "desc": "Identifies the agent or topic of the clause, typically following the verb in standard Hebrew VSO prose order unless fronted for topic shift or contrast.",
+    "question": "Does this noun agree in gender and number with the clause's verb (or stand as subject of a verbless clause)?",
+    "refsText": "Arnold & Choi §2.1.1 · IBHS §8.3 · JM §154"
+  },
+  {
+    "id": "nom_predicate",
+    "domain": "Nominal & Construct",
+    "en": "Predicate of Verbless Clause",
+    "zh": "無動詞子句表語",
+    "refs": [
+      "AC:nom_predicate",
+      "IBHS:nom_predicate",
+      "JM:nom_predicate"
+    ],
+    "diag": "Does this noun, adjective, or participle assert a quality or identity about the subject in a verbless (nominal) clause?",
+    "refsText": "A&C §5.1.1; IBHS §8.4; JM §154"
+  },
+  {
+    "id": "nom_obj_et",
+    "domain": "Construct Chains & Nominals",
+    "en": "Accusative — Direct Object (Marked by אֵת or Unmarked)",
+    "zh": "受格：直接受詞",
+    "refs": [
+      "AC:nom_obj_et"
+    ],
+    "desc": "Receives the direct action of a transitive verb; definite direct objects are usually preceded by the untranslatable particle אֵת/אֶת־.",
+    "question": "Is this noun the direct target of a transitive verb, and is it definite (marked by אֵת) or indefinite?",
+    "refsText": "Arnold & Choi §2.3.1 · IBHS §10.2.1 · JM §125"
+  },
+  {
+    "id": "nom_adv_acc",
+    "domain": "Construct Chains & Nominals",
+    "en": "Adverbial Accusative (Place, Time, Manner, Specification)",
+    "zh": "副詞性受格（時間／地點／方式／限定）",
+    "refs": [
+      "AC:nom_adv_acc"
+    ],
+    "desc": "A noun without a preposition functioning adverbially to specify direction, duration (\"about ten years\"), manner, or respect.",
+    "question": "Does this noun answer \"how long?\", \"where to?\", or \"in what manner?\" without needing a preposition?",
+    "refsText": "Arnold & Choi §2.3.2 · IBHS §10.2.2 · JM §126"
+  },
+  {
+    "id": "nom_vocative",
+    "domain": "Construct Chains & Nominals",
+    "en": "Vocative — Direct Address",
+    "zh": "呼格：直接稱呼",
+    "refs": [
+      "AC:nom_vocative"
+    ],
+    "desc": "Addresses a person or deity directly alongside a 2nd-person verb or pronoun (\"Return, my daughters!\").",
+    "question": "Is the speaker directly addressing this person/group alongside a 2nd-person imperative or pronoun?",
+    "refsText": "Arnold & Choi §2.1.3 · IBHS §13.5.2 · JM §137g"
+  },
+  {
+    "id": "prep_b_loc_temp",
+    "domain": "Prepositions & Particles",
+    "en": "Preposition בְּ — Spatial (in/among) or Temporal (when/in)",
+    "zh": "介詞 בְּ：空間（在…裡）或時間（在…時）",
+    "refs": [
+      "AC:prep_b_loc_temp"
+    ],
+    "desc": "Locates an event in space (\"in the land\", \"in the fields of Moab\") or in time (\"in the days of\", \"in the beginning\").",
+    "question": "Does the object of בְּ denote a physical place, a time period, or a means/instrument?",
+    "refsText": "Arnold & Choi §4.1.5 · IBHS §11.2.5 · JM §133c"
+  },
+  {
+    "id": "prep_l_dat",
+    "domain": "Prepositions & Particles",
+    "en": "Preposition לְ — Indirect Object / Advantage / Possession",
+    "zh": "介詞 לְ：間接受詞／利益／所屬",
+    "refs": [
+      "AC:prep_l_dat"
+    ],
+    "desc": "Marks recipient (\"said to her\"), advantage (\"for me\"), possession (\"to him were two sons\"), or goal/direction.",
+    "question": "Is לְ marking the addressee/recipient of speech or action, or expressing possession/benefit?",
+    "refsText": "Arnold & Choi §4.1.10 · IBHS §11.2.10 · JM §133d"
+  },
+  {
+    "id": "prep_min_sep",
+    "domain": "Prepositions & Particles",
+    "en": "Preposition מִן — Separation / Source / Partitive",
+    "zh": "介詞 מִן：分離／來源／部分",
+    "refs": [
+      "AC:prep_min_sep"
+    ],
+    "desc": "Indicates spatial origin or departure (\"from Bethlehem\"), partitive subset (\"some of\"), or comparison (\"more than\").",
+    "question": "Does מִן mark where someone is departing from, a source/cause, or a comparative standard?",
+    "refsText": "Arnold & Choi §4.1.11 · IBHS §11.2.11 · JM §133e"
+  },
+  {
+    "id": "part_ki",
+    "domain": "Prepositions & Particles",
+    "en": "Conjunction כִּי — Causal (\"because\") / Object (\"that\") / Asseverative",
+    "zh": "連接詞 כִּי：原因／受詞子句／強調",
+    "refs": [
+      "AC:part_ki"
+    ],
+    "desc": "Multifunctional particle introducing a reason (\"for/because\"), content of perception/speech (\"that\"), temporal condition (\"when\"), or strong emphasis (\"indeed\").",
+    "question": "Does the כִּי clause give the reason for the prior statement, or supply the content of a verb of seeing/hearing/saying?",
+    "refsText": "Arnold & Choi §4.3.4 · IBHS §38.4 · JM §157c, §170"
+  },
+  {
+    "id": "part_asher",
+    "domain": "Prepositions & Particles",
+    "en": "Relative Particle אֲשֶׁר — Relative Clause Marker",
+    "zh": "關係詞 אֲשֶׁר：引導關係子句",
+    "refs": [
+      "AC:part_asher"
+    ],
+    "desc": "Links a modifying relative clause (\"who/which/where\") to a preceding antecedent, often paired with a resumptive pronoun or adverb (e.g., שָׁם).",
+    "question": "What is the antecedent noun before אֲשֶׁר, and is there a resumptive pronoun later in the clause?",
+    "refsText": "Arnold & Choi §4.5.2 · IBHS §19.3 · JM §158"
+  },
+  {
+    "id": "conj_disj_waw",
+    "domain": "Prepositions & Particles",
+    "en": "Disjunctive Waw (וְ + Non-Verb) — Contrast / Topic Shift / Background",
+    "zh": "非連續 וְ（וְ + 非動詞）：對比／轉換主語／背景",
+    "refs": [
+      "AC:conj_disj_waw"
+    ],
+    "desc": "When וְ attaches to a noun or pronoun rather than a verb, it breaks the narrative wayyiqtol chain to introduce a new subject, contrast (\"but\"), or circumstantial background.",
+    "question": "Why did the author put a noun/pronoun before the verb here—to contrast two characters, introduce a new subject, or pause for background?",
+    "refsText": "Arnold & Choi §4.3.3.b · IBHS §39.2.3 · JM §155nb"
+  },
+  {
+    "id": "clause_verbless",
+    "domain": "Clauses & Word Order",
+    "en": "Verbless (Nominal) Clause — Identification / Classification / Existence",
+    "zh": "無動詞名物句：等同／歸類／存在",
+    "refs": [
+      "AC:clause_verbless"
+    ],
+    "desc": "Juxtaposes subject and predicate without an explicit \"to be\" verb (\"The LORD is my shepherd\"; \"the name of the man was Elimelech\").",
+    "question": "Is this verbless clause identifying two definite entities (A = B) or classifying the subject with an indefinite predicate?",
+    "refsText": "Arnold & Choi §5.1.1 · IBHS §8.4 · JM §154"
+  }
+]

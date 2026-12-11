@@ -1,0 +1,28 @@
+{
+  "oshb": {
+    "ref": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+    "url": "https://raw.githubusercontent.com/openscriptures/morphhb/{ref}/wlc/{book}.xml",
+    "license": "CC BY 4.0 (Open Scriptures Hebrew Bible)"
+  },
+  "maculaH": {
+    "ref": "47db250bd55d0d8577f2a94fba114ef16c35b23c",
+    "url": "https://raw.githubusercontent.com/Clear-Bible/macula-hebrew/{ref}/WLC/lowfat/{mac}-{ch}-lowfat.xml",
+    "license": "CC BY 4.0 (Clear Bible MACULA Hebrew)"
+  },
+  "opengnt": {
+    "ref": "0029589cccd50bd48b1941aa041a956de6c29ac4",
+    "url": "https://raw.githubusercontent.com/eliranwong/OpenGNT/{ref}/OpenGNT_BASE_TEXT.zip",
+    "license": "CC BY-SA 4.0 (OpenGNT 3.3)"
+  },
+  "morphgnt": {
+    "ref": "aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/{ref}/{file}",
+    "license": "CC BY-SA 3.0 (MorphGNT SBLGNT)"
+  },
+  "maculaG": {
+    "ref": "8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+    "url": "https://raw.githubusercontent.com/Clear-Bible/macula-greek/{ref}/SBLGNT/lowfat/{file}",
+    "license": "CC BY 4.0 (Clear Bible MACULA Greek SBLGNT)"
+  },
+  "parserVersion": 2
+}

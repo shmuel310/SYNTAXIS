@@ -1,0 +1,2060 @@
+{
+  "nominative": {
+    "label": "Nominative Case",
+    "zh": "主格 (Nominative)",
+    "gdntg": "Going Deeper, Ch. 2 (Nominative, Vocative & Accusative)",
+    "ggbb": "Wallace GGBB, Nominative Case (pp. 36-64)",
+    "porter": "Porter, Idioms Ch. 4 §2.1",
+    "items": [
+      {
+        "id": "nom_subject",
+        "name": "Subject Nominative",
+        "zh": "主語主格",
+        "key": "Names the grammatical subject performing or experiencing the clause predicate.",
+        "gd": "Ch. 2 (Nominative: Subject)",
+        "gg": "pp. 38-40",
+        "porter": "Ch. 4 §2.1.1",
+        "refs": [
+          "WALLACE:nom_subject",
+          "GD:nom_subject",
+          "PORTER:nom_subject"
+        ]
+      },
+      {
+        "id": "nom_predicate",
+        "name": "Predicate Nominative",
+        "zh": "謂語主格",
+        "key": "Completes a linking/equative verb (εἰμί, γίνομαι, ὑπάρχω) by asserting identity or quality of the subject.",
+        "gd": "Ch. 2 (Predicate Nominative)",
+        "gg": "pp. 40-48",
+        "porter": "Ch. 4 §2.1.2; Ch. 5 §2.5",
+        "refs": [
+          "WALLACE:nom_predicate",
+          "GD:nom_predicate",
+          "PORTER:nom_predicate"
+        ]
+      },
+      {
+        "id": "nom_apposition",
+        "name": "Nominative in Simple Apposition",
+        "zh": "同位語主格",
+        "key": "Renames or further defines an adjacent nominative substantive in the same syntactic slot.",
+        "gd": "Ch. 2 (Apposition)",
+        "gg": "pp. 48-49",
+        "porter": "Ch. 4 §2.1",
+        "refs": [
+          "WALLACE:nom_apposition",
+          "GD:nom_apposition",
+          "PORTER:nom_apposition"
+        ]
+      },
+      {
+        "id": "nom_appellative",
+        "name": "Nominative of Appellation (Title / Proper Name)",
+        "zh": "稱謂主格",
+        "key": "Used as a proper name or title standing independently.",
+        "gd": "Ch. 2 (Nominative of Appellation)",
+        "gg": "pp. 49-50",
+        "porter": "Ch. 4 §2.1.3",
+        "refs": [
+          "WALLACE:nom_appellative",
+          "GD:nom_appellative",
+          "PORTER:nom_appellative"
+        ]
+      },
+      {
+        "id": "nom_absolute",
+        "name": "Nominative Absolute (Introductory / Salutation)",
+        "zh": "獨立主格（書信起首／標題）",
+        "key": "Forms a nominal clause in greetings, headings, or epistolary prescripts without a finite verb.",
+        "gd": "Ch. 2 (Independent Nominative)",
+        "gg": "pp. 50-51",
+        "porter": "Ch. 4 §2.1.4",
+        "refs": [
+          "WALLACE:nom_absolute",
+          "GD:nom_absolute",
+          "PORTER:nom_absolute"
+        ]
+      },
+      {
+        "id": "nom_pendent",
+        "name": "Nominative Pendent (Hanging Nominative)",
+        "zh": "懸置主格",
+        "key": "Fronted topic without grammatical integration into the following clause, often resumed by a pronoun.",
+        "gd": "Ch. 2 (Pendent Nominative)",
+        "gg": "pp. 51-53",
+        "porter": "Ch. 4 §2.1.5",
+        "refs": [
+          "WALLACE:nom_pendent",
+          "GD:nom_pendent",
+          "PORTER:nom_pendent"
+        ]
+      },
+      {
+        "id": "nom_parenthetic",
+        "name": "Parenthetic Nominative",
+        "zh": "插入主格",
+        "key": "Interjected explanatory clause functioning as a parenthesis.",
+        "gd": "Ch. 2 (Independent Nominative)",
+        "gg": "pp. 53-54",
+        "porter": "Ch. 4 §2.1.4",
+        "refs": [
+          "WALLACE:nom_parenthetic",
+          "GD:nom_parenthetic",
+          "PORTER:nom_parenthetic"
+        ]
+      },
+      {
+        "id": "nom_vocative",
+        "name": "Nominative for Vocative (Direct Address)",
+        "zh": "主格作呼格用",
+        "key": "Nominative form used to address a listener directly.",
+        "gd": "Ch. 2 (Nominative for Vocative)",
+        "gg": "pp. 56-59",
+        "porter": "Ch. 4 §2.1",
+        "refs": [
+          "WALLACE:nom_vocative",
+          "GD:nom_vocative",
+          "PORTER:nom_vocative"
+        ]
+      },
+      {
+        "id": "nom_exclamation",
+        "name": "Nominative of Exclamation",
+        "zh": "感嘆主格",
+        "key": "Exclamatory outburst without a finite verb.",
+        "gd": "Ch. 2 (Independent Nominative)",
+        "gg": "pp. 59-60",
+        "porter": "Ch. 4 §2.1.4",
+        "refs": [
+          "WALLACE:nom_exclamation",
+          "GD:nom_exclamation",
+          "PORTER:nom_exclamation"
+        ]
+      }
+    ]
+  },
+  "vocative": {
+    "label": "Vocative Case",
+    "zh": "呼格 (Vocative)",
+    "gdntg": "Going Deeper, Ch. 2 (Vocative Case)",
+    "ggbb": "Wallace GGBB, Vocative Case (pp. 65-71)",
+    "porter": "Porter, Idioms Ch. 4 §2.2",
+    "items": [
+      {
+        "id": "voc_simple",
+        "name": "Simple Address (Vocative)",
+        "zh": "單純直接稱呼",
+        "key": "Direct address identifying the addressee without heightened emotional marker.",
+        "gd": "Ch. 2 (Vocative: Simple Address)",
+        "gg": "pp. 67-68",
+        "porter": "Ch. 4 §2.2",
+        "refs": [
+          "WALLACE:voc_simple",
+          "GD:voc_simple",
+          "PORTER:voc_simple"
+        ]
+      },
+      {
+        "id": "voc_emphatic",
+        "name": "Emphatic Address (with ὦ)",
+        "zh": "強調呼格",
+        "key": "Direct address heightened by ὦ or strong emotional emphasis.",
+        "gd": "Ch. 2 (Vocative: Emphatic Address)",
+        "gg": "pp. 68-70",
+        "porter": "Ch. 4 §2.2",
+        "refs": [
+          "WALLACE:voc_emphatic",
+          "GD:voc_emphatic",
+          "PORTER:voc_emphatic"
+        ]
+      },
+      {
+        "id": "voc_exclamation",
+        "name": "Vocative of Exclamation",
+        "zh": "感嘆呼格",
+        "key": "Exclamatory expression of awe, grief, or amazement.",
+        "gd": "Ch. 2 (Vocative)",
+        "gg": "pp. 70-71",
+        "porter": "Ch. 4 §2.2",
+        "refs": [
+          "WALLACE:voc_exclamation",
+          "GD:voc_exclamation",
+          "PORTER:voc_exclamation"
+        ]
+      }
+    ]
+  },
+  "genitive": {
+    "label": "Genitive Case",
+    "zh": "屬格 (Genitive)",
+    "gdntg": "Going Deeper, Ch. 3 (Genitive Case)",
+    "ggbb": "Wallace GGBB, Genitive Case (pp. 72-136)",
+    "porter": "Porter, Idioms Ch. 4 §2.4",
+    "items": [
+      {
+        "id": "gen_descriptive",
+        "name": "Descriptive Genitive",
+        "zh": "描述性屬格",
+        "key": "Broadly restricts or characterizes the head noun (\"characterized by\" / \"of\").",
+        "gd": "Ch. 3 (Descriptive Genitive)",
+        "gg": "pp. 79-81",
+        "porter": "Ch. 4 §2.4.1",
+        "refs": [
+          "WALLACE:gen_descriptive",
+          "GD:gen_descriptive",
+          "PORTER:gen_descriptive"
+        ]
+      },
+      {
+        "id": "gen_possessive",
+        "name": "Possessive Genitive",
+        "zh": "所有格屬格",
+        "key": "Indicates ownership or belonging (\"belonging to\").",
+        "gd": "Ch. 3 (Possessive Genitive)",
+        "gg": "pp. 81-83",
+        "porter": "Ch. 4 §2.4.3",
+        "refs": [
+          "WALLACE:gen_possessive",
+          "GD:gen_possessive",
+          "PORTER:gen_possessive"
+        ]
+      },
+      {
+        "id": "gen_relationship",
+        "name": "Genitive of Relationship",
+        "zh": "關係屬格",
+        "key": "Denotes familial or social relationship (son of, servant of, apostle of).",
+        "gd": "Ch. 3 (Genitive of Relationship)",
+        "gg": "pp. 83-84",
+        "porter": "Ch. 4 §2.4.3",
+        "refs": [
+          "WALLACE:gen_relationship",
+          "GD:gen_relationship",
+          "PORTER:gen_relationship"
+        ]
+      },
+      {
+        "id": "gen_partitive",
+        "name": "Partitive Genitive (Wholative)",
+        "zh": "部分屬格",
+        "key": "Names the whole of which the head word is a part.",
+        "gd": "Ch. 3 (Partitive Genitive)",
+        "gg": "pp. 84-86",
+        "porter": "Ch. 4 §2.4.2",
+        "refs": [
+          "WALLACE:gen_partitive",
+          "GD:gen_partitive",
+          "PORTER:gen_partitive"
+        ]
+      },
+      {
+        "id": "gen_attributive",
+        "name": "Attributive Genitive",
+        "zh": "定語屬格",
+        "key": "Specifies an innate quality of the head noun like an adjective.",
+        "gd": "Ch. 3 (Attributive Genitive)",
+        "gg": "pp. 86-88",
+        "porter": "Ch. 4 §2.4.1",
+        "refs": [
+          "WALLACE:gen_attributive",
+          "GD:gen_attributive",
+          "PORTER:gen_attributive"
+        ]
+      },
+      {
+        "id": "gen_attributed",
+        "name": "Attributed Genitive",
+        "zh": "受修飾屬格",
+        "key": "The head noun functions semantically like an adjective modifying the genitive.",
+        "gd": "Ch. 3 (Attributed Genitive)",
+        "gg": "pp. 89-91",
+        "porter": "Ch. 4 §2.4.1",
+        "refs": [
+          "WALLACE:gen_attributed",
+          "GD:gen_attributed",
+          "PORTER:gen_attributed"
+        ]
+      },
+      {
+        "id": "gen_content",
+        "name": "Genitive of Content / Material",
+        "zh": "內容／材質屬格",
+        "key": "Indicates what something is filled with or composed of.",
+        "gd": "Ch. 3 (Content / Material)",
+        "gg": "pp. 92-94",
+        "porter": "Ch. 4 §2.4.1",
+        "refs": [
+          "WALLACE:gen_content",
+          "GD:gen_content",
+          "PORTER:gen_content"
+        ]
+      },
+      {
+        "id": "gen_apposition",
+        "name": "Genitive of Apposition (Epexegetical)",
+        "zh": "同位語／解釋性屬格",
+        "key": "Restates or clarifies the head noun (\"which is\", \"namely\").",
+        "gd": "Ch. 3 (Genitive of Apposition)",
+        "gg": "pp. 95-100",
+        "porter": "Ch. 4 §2.4.4",
+        "refs": [
+          "WALLACE:gen_apposition",
+          "GD:gen_apposition",
+          "PORTER:gen_apposition"
+        ]
+      },
+      {
+        "id": "gen_place",
+        "name": "Genitive of Place / Location",
+        "zh": "地點屬格",
+        "key": "Restricts the geographical location or region.",
+        "gd": "Ch. 3 (Genitive of Place)",
+        "gg": "pp. 122-124",
+        "porter": "Ch. 4 §2.4.9",
+        "refs": [
+          "WALLACE:gen_place",
+          "GD:gen_place",
+          "PORTER:gen_place"
+        ]
+      },
+      {
+        "id": "gen_time",
+        "name": "Genitive of Time (Kind of Time)",
+        "zh": "時間屬格",
+        "key": "Restricts the time frame within which something happens (\"during\", \"by night\").",
+        "gd": "Ch. 3 (Genitive of Time)",
+        "gg": "pp. 122-124",
+        "porter": "Ch. 4 §2.4.9",
+        "refs": [
+          "WALLACE:gen_time",
+          "GD:gen_time",
+          "PORTER:gen_time"
+        ]
+      },
+      {
+        "id": "gen_source",
+        "name": "Genitive of Source / Origin",
+        "zh": "來源屬格",
+        "key": "Indicates the origin or source from which the head noun derives.",
+        "gd": "Ch. 3 (Genitive of Source)",
+        "gg": "pp. 109-110",
+        "porter": "Ch. 4 §2.4.3",
+        "refs": [
+          "WALLACE:gen_source",
+          "GD:gen_source",
+          "PORTER:gen_source"
+        ]
+      },
+      {
+        "id": "gen_separation",
+        "name": "Genitive of Separation",
+        "zh": "分離屬格",
+        "key": "Indicates removal or distance away from something.",
+        "gd": "Ch. 3 (Genitive of Separation)",
+        "gg": "pp. 107-109",
+        "porter": "Ch. 4 §2.4",
+        "refs": [
+          "WALLACE:gen_separation",
+          "GD:gen_separation",
+          "PORTER:gen_separation"
+        ]
+      },
+      {
+        "id": "gen_subjective",
+        "name": "Subjective Genitive",
+        "zh": "主語屬格",
+        "key": "Serves as the actor/subject of the verbal idea implicit in the head noun.",
+        "gd": "Ch. 3 (Subjective Genitive)",
+        "gg": "pp. 113-116",
+        "porter": "Ch. 4 §2.4.6",
+        "refs": [
+          "WALLACE:gen_subjective",
+          "GD:gen_subjective",
+          "PORTER:gen_subjective"
+        ]
+      },
+      {
+        "id": "gen_objective",
+        "name": "Objective Genitive",
+        "zh": "賓語屬格",
+        "key": "Receives the verbal action implicit in the head noun.",
+        "gd": "Ch. 3 (Objective Genitive)",
+        "gg": "pp. 116-119",
+        "porter": "Ch. 4 §2.4.5",
+        "refs": [
+          "WALLACE:gen_objective",
+          "GD:gen_objective",
+          "PORTER:gen_objective"
+        ]
+      },
+      {
+        "id": "gen_plenary",
+        "name": "Plenary Genitive (Both Subjective & Objective)",
+        "zh": "雙重／全備屬格",
+        "key": "Encompasses both subjective and objective nuances simultaneously.",
+        "gd": "Ch. 3 (Plenary Genitive)",
+        "gg": "pp. 119-121",
+        "porter": "Ch. 4 §2.4.5-6",
+        "refs": [
+          "WALLACE:gen_plenary",
+          "GD:gen_plenary",
+          "PORTER:gen_plenary"
+        ]
+      },
+      {
+        "id": "gen_agency",
+        "name": "Genitive of Agency / Means",
+        "zh": "施動者／媒介屬格",
+        "key": "Identifies the personal agent or intermediate instrument accomplishing an action.",
+        "gd": "Ch. 3 (Agency / Means)",
+        "gg": "pp. 125-127",
+        "porter": "Ch. 9 §4.5.3, §4.18.2",
+        "refs": [
+          "WALLACE:gen_agency",
+          "GD:gen_agency",
+          "PORTER:gen_agency"
+        ]
+      },
+      {
+        "id": "gen_comparison",
+        "name": "Genitive of Comparison",
+        "zh": "比較屬格",
+        "key": "Follows a comparative adjective (\"than...\").",
+        "gd": "Ch. 3 (Genitive of Comparison)",
+        "gg": "pp. 111-112",
+        "porter": "Ch. 4 §2.4.8",
+        "refs": [
+          "WALLACE:gen_comparison",
+          "GD:gen_comparison",
+          "PORTER:gen_comparison"
+        ]
+      },
+      {
+        "id": "gen_direct_obj",
+        "name": "Genitive Direct Object (after certain verbs)",
+        "zh": "屬格直接賓語",
+        "key": "Completes verbs of sensation, ruling, remembering, or partaking.",
+        "gd": "Ch. 3 (Direct Object)",
+        "gg": "pp. 131-133",
+        "porter": "Ch. 4 §2.4.10",
+        "refs": [
+          "WALLACE:gen_direct_obj",
+          "GD:gen_direct_obj",
+          "PORTER:gen_direct_obj"
+        ]
+      },
+      {
+        "id": "gen_prep",
+        "name": "Object of Preposition (Genitive)",
+        "zh": "介詞賓語（屬格）",
+        "key": "Governed by a preposition taking the genitive (ἐκ, ἀπό, διά, ὑπό, κατά, περί, etc.).",
+        "gd": "Ch. 3 & Ch. 12 (Prepositions)",
+        "gg": "pp. 134-136, 355-389",
+        "porter": "Ch. 9",
+        "refs": [
+          "WALLACE:gen_prep",
+          "GD:gen_prep",
+          "PORTER:gen_prep"
+        ]
+      },
+      {
+        "id": "gen_absolute",
+        "name": "Genitive Absolute (Subject/Participle)",
+        "zh": "獨立屬格分詞結構",
+        "key": "Grammatically independent participial clause with its own genitive subject.",
+        "gd": "Ch. 3 & Ch. 10 (Genitive Absolute)",
+        "gg": "pp. 134, 654-655",
+        "porter": "Ch. 10 §2",
+        "refs": [
+          "WALLACE:gen_absolute",
+          "GD:gen_absolute",
+          "PORTER:gen_absolute"
+        ]
+      }
+    ]
+  },
+  "dative": {
+    "label": "Dative Case",
+    "zh": "與格 (Dative)",
+    "gdntg": "Going Deeper, Ch. 4 (Dative Case)",
+    "ggbb": "Wallace GGBB, Dative Case (pp. 137-175)",
+    "porter": "Porter, Idioms Ch. 4 §2.5",
+    "items": [
+      {
+        "id": "dat_indirect",
+        "name": "Dative of Indirect Object",
+        "zh": "間接賓語與格",
+        "key": "Recipient toward whom a transitive verb is directed (\"to\", \"for\").",
+        "gd": "Ch. 4 (Indirect Object)",
+        "gg": "pp. 140-141",
+        "porter": "Ch. 4 §2.5.2",
+        "refs": [
+          "WALLACE:dat_indirect",
+          "GD:dat_indirect",
+          "PORTER:dat_indirect"
+        ]
+      },
+      {
+        "id": "dat_advantage",
+        "name": "Dative of Advantage / Disadvantage (Interest)",
+        "zh": "利益／不利與格",
+        "key": "Person for whose benefit or detriment an action occurs.",
+        "gd": "Ch. 4 (Advantage / Disadvantage)",
+        "gg": "pp. 142-144",
+        "porter": "Ch. 4 §2.5.2",
+        "refs": [
+          "WALLACE:dat_advantage",
+          "GD:dat_advantage",
+          "PORTER:dat_advantage"
+        ]
+      },
+      {
+        "id": "dat_reference",
+        "name": "Dative of Reference / Respect",
+        "zh": "參照與格",
+        "key": "Specifies the relation or respect in which an assertion holds.",
+        "gd": "Ch. 4 (Dative of Reference)",
+        "gg": "pp. 144-146",
+        "porter": "Ch. 4 §2.5.1",
+        "refs": [
+          "WALLACE:dat_reference",
+          "GD:dat_reference",
+          "PORTER:dat_reference"
+        ]
+      },
+      {
+        "id": "dat_possession",
+        "name": "Dative of Possession",
+        "zh": "所有與格",
+        "key": "Used with εἰμί to express ownership.",
+        "gd": "Ch. 4 (Dative of Possession)",
+        "gg": "pp. 149-150",
+        "porter": "Ch. 4 §2.5.1",
+        "refs": [
+          "WALLACE:dat_possession",
+          "GD:dat_possession",
+          "PORTER:dat_possession"
+        ]
+      },
+      {
+        "id": "dat_sphere",
+        "name": "Dative of Sphere / Location (Locative)",
+        "zh": "範疇／地點與格",
+        "key": "Locates an action physically or metaphorically (\"in\", \"within the sphere of\").",
+        "gd": "Ch. 4 (Sphere / Place)",
+        "gg": "pp. 153-155",
+        "porter": "Ch. 4 §2.5.1, §2.5.4",
+        "refs": [
+          "WALLACE:dat_sphere",
+          "GD:dat_sphere",
+          "PORTER:dat_sphere"
+        ]
+      },
+      {
+        "id": "dat_time",
+        "name": "Dative of Time (Point of Time)",
+        "zh": "時間點與格",
+        "key": "Designates the point or occasion in time when an event occurs.",
+        "gd": "Ch. 4 (Dative of Time)",
+        "gg": "pp. 155-157",
+        "porter": "Ch. 4 §2.5.4",
+        "refs": [
+          "WALLACE:dat_time",
+          "GD:dat_time",
+          "PORTER:dat_time"
+        ]
+      },
+      {
+        "id": "dat_association",
+        "name": "Dative of Association / Accompaniment",
+        "zh": "伴隨與格",
+        "key": "Indicates person or thing accompanying.",
+        "gd": "Ch. 4 (Association)",
+        "gg": "pp. 159-161",
+        "porter": "Ch. 4 §2.5.1",
+        "refs": [
+          "WALLACE:dat_association",
+          "GD:dat_association",
+          "PORTER:dat_association"
+        ]
+      },
+      {
+        "id": "dat_manner",
+        "name": "Dative of Manner",
+        "zh": "方式與格",
+        "key": "Describes the manner or attitude in which an action is performed.",
+        "gd": "Ch. 4 (Dative of Manner)",
+        "gg": "pp. 161-162",
+        "porter": "Ch. 4 §2.5.3",
+        "refs": [
+          "WALLACE:dat_manner",
+          "GD:dat_manner",
+          "PORTER:dat_manner"
+        ]
+      },
+      {
+        "id": "dat_means",
+        "name": "Instrumental Dative: Means",
+        "zh": "工具與格：手段／憑藉",
+        "key": "Identifies the means or instrument used to accomplish an action (\"by means of\").",
+        "gd": "Ch. 4 (Dative of Means)",
+        "gg": "pp. 162-163",
+        "porter": "Ch. 4 §2.5.3",
+        "refs": [
+          "WALLACE:dat_means",
+          "GD:dat_means",
+          "PORTER:dat_means"
+        ]
+      },
+      {
+        "id": "dat_agency",
+        "name": "Instrumental Dative: Agency",
+        "zh": "工具與格：施動者",
+        "key": "Identifies the personal agent performing a passive verb (rare without ὑπό).",
+        "gd": "Ch. 4 (Dative of Agency)",
+        "gg": "pp. 163-166",
+        "porter": "Ch. 4 §2.5.3",
+        "refs": [
+          "WALLACE:dat_agency",
+          "GD:dat_agency",
+          "PORTER:dat_agency"
+        ]
+      },
+      {
+        "id": "dat_cause",
+        "name": "Dative of Cause",
+        "zh": "原因與格",
+        "key": "Expresses the basis or cause of an action (\"because of\").",
+        "gd": "Ch. 4 (Dative of Cause)",
+        "gg": "pp. 166-167",
+        "porter": "Ch. 4 §2.5.3",
+        "refs": [
+          "WALLACE:dat_cause",
+          "GD:dat_cause",
+          "PORTER:dat_cause"
+        ]
+      },
+      {
+        "id": "dat_direct_obj",
+        "name": "Dative Direct Object",
+        "zh": "與格直接賓語",
+        "key": "Completes verbs that govern the dative (πιστεύω, ἀκολουθέω, δουλεύω, προσκυνέω, etc.).",
+        "gd": "Ch. 4 (Direct Object)",
+        "gg": "pp. 171-172",
+        "porter": "Ch. 4 §2.5.5",
+        "refs": [
+          "WALLACE:dat_direct_obj",
+          "GD:dat_direct_obj",
+          "PORTER:dat_direct_obj"
+        ]
+      },
+      {
+        "id": "dat_apposition",
+        "name": "Dative of Simple Apposition",
+        "zh": "同位語與格",
+        "key": "Renames or further defines a preceding dative substantive.",
+        "gd": "Ch. 4 (Dative of Apposition)",
+        "gg": "pp. 173",
+        "porter": "Ch. 4 §2.5",
+        "refs": [
+          "WALLACE:dat_apposition",
+          "GD:dat_apposition",
+          "PORTER:dat_apposition"
+        ]
+      },
+      {
+        "id": "dat_prep",
+        "name": "Object of Preposition (Dative)",
+        "zh": "介詞賓語（與格）",
+        "key": "Governed by a dative preposition (ἐν, σύν, ἐπί, παρά, πρός).",
+        "gd": "Ch. 4 & Ch. 12 (Prepositions)",
+        "gg": "pp. 173-175, 355-389",
+        "porter": "Ch. 9 §4.8",
+        "refs": [
+          "WALLACE:dat_prep",
+          "GD:dat_prep",
+          "PORTER:dat_prep"
+        ]
+      }
+    ]
+  },
+  "accusative": {
+    "label": "Accusative Case",
+    "zh": "賓格 (Accusative)",
+    "gdntg": "Going Deeper, Ch. 2 (Accusative Case)",
+    "ggbb": "Wallace GGBB, Accusative Case (pp. 176-205)",
+    "porter": "Porter, Idioms Ch. 4 §2.3",
+    "items": [
+      {
+        "id": "acc_direct",
+        "name": "Accusative Direct Object",
+        "zh": "直接賓語賓格",
+        "key": "Direct complement receiving or limiting the action of a transitive verb.",
+        "gd": "Ch. 2 (Direct Object)",
+        "gg": "pp. 179-181",
+        "porter": "Ch. 4 §2.3.1",
+        "refs": [
+          "WALLACE:acc_direct",
+          "GD:acc_direct",
+          "PORTER:acc_direct"
+        ]
+      },
+      {
+        "id": "acc_double",
+        "name": "Double Accusative (Person-Thing / Object-Complement)",
+        "zh": "雙賓格",
+        "key": "Two accusatives governed by one verb (person-thing or object-complement).",
+        "gd": "Ch. 2 (Double Accusative)",
+        "gg": "pp. 181-189",
+        "porter": "Ch. 4 §2.3.2",
+        "refs": [
+          "WALLACE:acc_double",
+          "GD:acc_double",
+          "PORTER:acc_double"
+        ]
+      },
+      {
+        "id": "acc_subject_inf",
+        "name": "Subject of the Infinitive",
+        "zh": "不定詞的主語賓格",
+        "key": "Accusative serving as the grammatical subject of an infinitive clause.",
+        "gd": "Ch. 2 & Ch. 11 (Subject of Infinitive)",
+        "gg": "pp. 191-193",
+        "porter": "Ch. 4 §2.3.3; Ch. 11",
+        "refs": [
+          "WALLACE:acc_subject_inf",
+          "GD:acc_subject_inf",
+          "PORTER:acc_subject_inf"
+        ]
+      },
+      {
+        "id": "acc_cognate",
+        "name": "Cognate Accusative",
+        "zh": "同源賓格",
+        "key": "Accusative noun sharing the same root or semantic domain as its verb.",
+        "gd": "Ch. 2 (Cognate Accusative)",
+        "gg": "pp. 189-191",
+        "porter": "Ch. 4 §2.3",
+        "refs": [
+          "WALLACE:acc_cognate",
+          "GD:acc_cognate",
+          "PORTER:acc_cognate"
+        ]
+      },
+      {
+        "id": "acc_extent",
+        "name": "Accusative of Measure (Extent of Time / Space)",
+        "zh": "時間／空間延續賓格",
+        "key": "Indicates duration of time or extent of spatial distance.",
+        "gd": "Ch. 2 (Extent of Time/Space)",
+        "gg": "pp. 201-203",
+        "porter": "Ch. 4 §2.3.4",
+        "refs": [
+          "WALLACE:acc_extent",
+          "GD:acc_extent",
+          "PORTER:acc_extent"
+        ]
+      },
+      {
+        "id": "acc_manner",
+        "name": "Adverbial Accusative (Manner / Respect)",
+        "zh": "副詞性／參照賓格",
+        "key": "Functions adverbially to specify manner, degree, or respect.",
+        "gd": "Ch. 2 (Adverbial / Respect)",
+        "gg": "pp. 200-204",
+        "porter": "Ch. 4 §2.3.5",
+        "refs": [
+          "WALLACE:acc_manner",
+          "GD:acc_manner",
+          "PORTER:acc_manner"
+        ]
+      },
+      {
+        "id": "acc_apposition",
+        "name": "Accusative in Simple Apposition",
+        "zh": "同位語賓格",
+        "key": "Renames an adjacent accusative substantive.",
+        "gd": "Ch. 2 (Apposition)",
+        "gg": "pp. 198-199",
+        "porter": "Ch. 4 §2.3",
+        "refs": [
+          "WALLACE:acc_apposition",
+          "GD:acc_apposition",
+          "PORTER:acc_apposition"
+        ]
+      },
+      {
+        "id": "acc_prep",
+        "name": "Object of Preposition (Accusative)",
+        "zh": "介詞賓語（賓格）",
+        "key": "Governed by an accusative preposition (εἰς, κατά, διά, πρός, ἐπί, μετά, etc.).",
+        "gd": "Ch. 2 & Ch. 12 (Prepositions)",
+        "gg": "pp. 204-205, 355-389",
+        "porter": "Ch. 9",
+        "refs": [
+          "WALLACE:acc_prep",
+          "GD:acc_prep",
+          "PORTER:acc_prep"
+        ]
+      }
+    ]
+  },
+  "article": {
+    "label": "The Article",
+    "zh": "冠詞 (Article)",
+    "gdntg": "Going Deeper, Ch. 5 (The Article & Adjective)",
+    "ggbb": "Wallace GGBB, The Article (pp. 206-290)",
+    "porter": "Porter, Idioms Ch. 5",
+    "items": [
+      {
+        "id": "art_individual",
+        "name": "Individualizing / Particularizing Article",
+        "zh": "個體化／特定冠詞",
+        "key": "Specifies or distinguishes a particular entity in discourse.",
+        "gd": "Ch. 5 (Individualizing Article)",
+        "gg": "pp. 216-217",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_individual",
+          "GD:art_individual",
+          "PORTER:art_individual"
+        ]
+      },
+      {
+        "id": "art_anaphoric",
+        "name": "Anaphoric Article (Previous Reference)",
+        "zh": "回指冠詞",
+        "key": "Points back to an entity already introduced in the preceding context.",
+        "gd": "Ch. 5 (Anaphoric Article)",
+        "gg": "pp. 217-220",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_anaphoric",
+          "GD:art_anaphoric",
+          "PORTER:art_anaphoric"
+        ]
+      },
+      {
+        "id": "art_par_excellence",
+        "name": "Article Par Excellence",
+        "zh": "卓越冠詞",
+        "key": "Marks an entity as preeminent in its class (e.g., ὁ Χριστός).",
+        "gd": "Ch. 5 (Par Excellence)",
+        "gg": "pp. 222-223",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_par_excellence",
+          "GD:art_par_excellence",
+          "PORTER:art_par_excellence"
+        ]
+      },
+      {
+        "id": "art_monadic",
+        "name": "Monadic Article (One-of-a-Kind)",
+        "zh": "唯一冠詞",
+        "key": "Marks a unique, singular entity (e.g., ὁ ἥλιος).",
+        "gd": "Ch. 5 (Monadic Article)",
+        "gg": "pp. 223-224",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_monadic",
+          "GD:art_monadic",
+          "PORTER:art_monadic"
+        ]
+      },
+      {
+        "id": "art_substantiver",
+        "name": "Substantivizing Article",
+        "zh": "名詞化冠詞",
+        "key": "Nominalizes an adjective, participle, infinitive, adverb, or prepositional phrase.",
+        "gd": "Ch. 5 (Substantiver)",
+        "gg": "pp. 231-238",
+        "porter": "Ch. 5 §2.1-2.4",
+        "refs": [
+          "WALLACE:art_substantiver",
+          "GD:art_substantiver",
+          "PORTER:art_substantiver"
+        ]
+      },
+      {
+        "id": "art_sharp",
+        "name": "Granville Sharp Construction (TSKS)",
+        "zh": "格蘭維爾·夏普規則",
+        "key": "Single article linking two singular personal non-proper nouns joined by καί.",
+        "gd": "Ch. 5 (Granville Sharp)",
+        "gg": "pp. 270-290",
+        "porter": "Ch. 5 §2.6",
+        "refs": [
+          "WALLACE:art_sharp",
+          "GD:art_sharp",
+          "PORTER:art_sharp"
+        ]
+      },
+      {
+        "id": "art_possessive",
+        "name": "Article as Possessive Pronoun",
+        "zh": "所有格代詞功用冠詞",
+        "key": "Stands in place of a possessive pronoun where ownership is clear from context.",
+        "gd": "Ch. 5 (Possessive Article)",
+        "gg": "pp. 215-216",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_possessive",
+          "GD:art_possessive",
+          "PORTER:art_possessive"
+        ]
+      },
+      {
+        "id": "art_generic",
+        "name": "Generic / Categorical Article",
+        "zh": "類屬冠詞",
+        "key": "Identifies a whole class or category rather than a single individual.",
+        "gd": "Ch. 5 (Generic Article)",
+        "gg": "pp. 227-228",
+        "porter": "Ch. 5 §1.1",
+        "refs": [
+          "WALLACE:art_generic",
+          "GD:art_generic",
+          "PORTER:art_generic"
+        ]
+      }
+    ]
+  },
+  "adjective": {
+    "label": "Adjectives",
+    "zh": "形容詞 (Adjective)",
+    "gdntg": "Going Deeper, Ch. 5 (The Article & Adjective)",
+    "ggbb": "Wallace GGBB, Adjectives (pp. 291-314)",
+    "porter": "Porter, Idioms Ch. 6 §1",
+    "items": [
+      {
+        "id": "adj_attributive",
+        "name": "Attributive Adjective",
+        "zh": "定語形容詞",
+        "key": "Directly attributes a quality to a head noun within the same nominal group.",
+        "gd": "Ch. 5 (Attributive Position)",
+        "gg": "pp. 305-306",
+        "porter": "Ch. 6 §1.1",
+        "refs": [
+          "WALLACE:adj_attributive",
+          "GD:adj_attributive",
+          "PORTER:adj_attributive"
+        ]
+      },
+      {
+        "id": "adj_predicate",
+        "name": "Predicate Adjective",
+        "zh": "謂語形容詞",
+        "key": "Predicates/asserts a quality of a noun (anarthrous with an articular noun, or via a linking verb).",
+        "gd": "Ch. 5 (Predicate Position)",
+        "gg": "pp. 306-308",
+        "porter": "Ch. 6 §1.2",
+        "refs": [
+          "WALLACE:adj_predicate",
+          "GD:adj_predicate",
+          "PORTER:adj_predicate"
+        ]
+      },
+      {
+        "id": "adj_substantival",
+        "name": "Substantival Adjective",
+        "zh": "實詞／名詞性形容詞",
+        "key": "Fills a noun slot independently without an expressed head noun.",
+        "gd": "Ch. 5 (Substantival Use)",
+        "gg": "pp. 294-296",
+        "porter": "Ch. 6 §1.3",
+        "refs": [
+          "WALLACE:adj_substantival",
+          "GD:adj_substantival",
+          "PORTER:adj_substantival"
+        ]
+      },
+      {
+        "id": "adj_adverbial",
+        "name": "Adverbial Adjective",
+        "zh": "副詞性形容詞",
+        "key": "Modifies the verbal action rather than a noun.",
+        "gd": "Ch. 5 (Adverbial Adjective)",
+        "gg": "pp. 296-297",
+        "porter": "Ch. 6 §1.4",
+        "refs": [
+          "WALLACE:adj_adverbial",
+          "GD:adj_adverbial",
+          "PORTER:adj_adverbial"
+        ]
+      },
+      {
+        "id": "adj_comparative",
+        "name": "Comparative / Superlative Adjective",
+        "zh": "比較級／最高級形容詞",
+        "key": "Expresses comparison or elative degree.",
+        "gd": "Ch. 5 (Degrees of Comparison)",
+        "gg": "pp. 298-303",
+        "porter": "Ch. 6 §2",
+        "refs": [
+          "WALLACE:adj_comparative",
+          "GD:adj_comparative",
+          "PORTER:adj_comparative"
+        ]
+      }
+    ]
+  },
+  "pronoun": {
+    "label": "Pronouns",
+    "zh": "代名詞 (Pronoun)",
+    "gdntg": "Going Deeper, Ch. 12 (Pronouns)",
+    "ggbb": "Wallace GGBB, Pronouns (pp. 315-354)",
+    "porter": "Porter, Idioms Ch. 8",
+    "items": [
+      {
+        "id": "pro_personal",
+        "name": "Personal Pronoun (Regular / Emphatic)",
+        "zh": "人稱代詞",
+        "key": "Stands for a person or entity; expressed nominative pronouns often mark topic shift or emphasis.",
+        "gd": "Ch. 12 (Personal Pronouns)",
+        "gg": "pp. 320-324",
+        "porter": "Ch. 8 §2.1",
+        "refs": [
+          "WALLACE:pro_personal",
+          "GD:pro_personal",
+          "PORTER:pro_personal"
+        ]
+      },
+      {
+        "id": "pro_relative",
+        "name": "Relative Pronoun (Introduces Relative Clause)",
+        "zh": "關係代詞",
+        "key": "Links a dependent relative clause to its referent.",
+        "gd": "Ch. 12 (Relative Pronouns)",
+        "gg": "pp. 335-343",
+        "porter": "Ch. 8 §2.4; Ch. 15",
+        "refs": [
+          "WALLACE:pro_relative",
+          "GD:pro_relative",
+          "PORTER:pro_relative"
+        ]
+      },
+      {
+        "id": "pro_demonstrative",
+        "name": "Demonstrative Pronoun / Adjective (Near/Far)",
+        "zh": "指示代詞",
+        "key": "Points to a near (οὗτος) or remote (ἐκεῖνος) referent in discourse.",
+        "gd": "Ch. 12 (Demonstratives)",
+        "gg": "pp. 325-335",
+        "porter": "Ch. 8 §2.3",
+        "refs": [
+          "WALLACE:pro_demonstrative",
+          "GD:pro_demonstrative",
+          "PORTER:pro_demonstrative"
+        ]
+      },
+      {
+        "id": "pro_intensive",
+        "name": "Intensive Pronoun (αὐτός in predicate pos.)",
+        "zh": "強調代詞",
+        "key": "Emphasizes identity (\"he himself\").",
+        "gd": "Ch. 12 (Uses of αὐτός)",
+        "gg": "pp. 348-350",
+        "porter": "Ch. 8 §2.2",
+        "refs": [
+          "WALLACE:pro_intensive",
+          "GD:pro_intensive",
+          "PORTER:pro_intensive"
+        ]
+      },
+      {
+        "id": "pro_identical",
+        "name": "Identical Adjective (ὁ αὐτός)",
+        "zh": "同一形容詞",
+        "key": "Articular αὐτός in attributive position meaning \"the same\".",
+        "gd": "Ch. 12 (Uses of αὐτός)",
+        "gg": "pp. 350",
+        "porter": "Ch. 8 §2.2",
+        "refs": [
+          "WALLACE:pro_identical",
+          "GD:pro_identical",
+          "PORTER:pro_identical"
+        ]
+      },
+      {
+        "id": "pro_reflexive",
+        "name": "Reflexive / Reciprocal Pronoun",
+        "zh": "反身／相互代詞",
+        "key": "Refers back to the clause subject or marks mutual action.",
+        "gd": "Ch. 12 (Reflexive / Reciprocal)",
+        "gg": "pp. 350-352",
+        "porter": "Ch. 8 §2.5-2.6",
+        "refs": [
+          "WALLACE:pro_reflexive",
+          "GD:pro_reflexive",
+          "PORTER:pro_reflexive"
+        ]
+      },
+      {
+        "id": "pro_interrogative",
+        "name": "Interrogative / Indefinite Pronoun",
+        "zh": "疑問／不定代詞",
+        "key": "Asks a question (τίς) or denotes an unspecified entity (τις).",
+        "gd": "Ch. 12 (Interrogative / Indefinite)",
+        "gg": "pp. 343-348",
+        "porter": "Ch. 8 §2.7-2.8",
+        "refs": [
+          "WALLACE:pro_interrogative",
+          "GD:pro_interrogative",
+          "PORTER:pro_interrogative"
+        ]
+      }
+    ]
+  },
+  "preposition": {
+    "label": "Prepositions",
+    "zh": "介詞 (Preposition)",
+    "gdntg": "Going Deeper, Ch. 12 (Prepositions)",
+    "ggbb": "Wallace GGBB, Prepositions (pp. 355-389)",
+    "porter": "Porter, Idioms Ch. 9",
+    "items": [
+      {
+        "id": "prep_spatial",
+        "name": "Spatial / Locative Preposition",
+        "zh": "空間／方位介詞",
+        "key": "Marks physical or metaphorical location, motion into, or motion out of.",
+        "gd": "Ch. 12 (Prepositions)",
+        "gg": "pp. 357-385",
+        "porter": "Ch. 9 §4",
+        "refs": [
+          "WALLACE:prep_spatial",
+          "GD:prep_spatial",
+          "PORTER:prep_spatial"
+        ]
+      },
+      {
+        "id": "prep_temporal",
+        "name": "Temporal Preposition",
+        "zh": "時間介詞",
+        "key": "Marks time frame or sequence (\"before\", \"after\", \"during\", \"until\").",
+        "gd": "Ch. 12 (Prepositions)",
+        "gg": "pp. 357-385",
+        "porter": "Ch. 9 §4",
+        "refs": [
+          "WALLACE:prep_temporal",
+          "GD:prep_temporal",
+          "PORTER:prep_temporal"
+        ]
+      },
+      {
+        "id": "prep_means",
+        "name": "Instrumental / Agency Preposition (ἐν, διά, ὑπό)",
+        "zh": "工具／媒介／施動介詞",
+        "key": "Marks instrument (ἐν), intermediate agency (διά + gen), or ultimate agency (ὑπό + gen).",
+        "gd": "Ch. 12 (Prepositions: Agency/Means)",
+        "gg": "pp. 368-375",
+        "porter": "Ch. 9 §4.5.3, §4.8.5, §4.18.2",
+        "refs": [
+          "WALLACE:prep_means",
+          "GD:prep_means",
+          "PORTER:prep_means"
+        ]
+      },
+      {
+        "id": "prep_purpose",
+        "name": "Purpose / Goal / Result Preposition (εἰς, πρός)",
+        "zh": "目的／目標介詞",
+        "key": "Points toward an intended goal, direction, or result.",
+        "gd": "Ch. 12 (Prepositions: εἰς)",
+        "gg": "pp. 369-371",
+        "porter": "Ch. 9 §4.6",
+        "refs": [
+          "WALLACE:prep_purpose",
+          "GD:prep_purpose",
+          "PORTER:prep_purpose"
+        ]
+      },
+      {
+        "id": "prep_standard",
+        "name": "Standard / Accordance Preposition (κατά + acc)",
+        "zh": "標準／按著介詞",
+        "key": "Indicates conformity to a norm or standard (\"according to\").",
+        "gd": "Ch. 12 (Prepositions: κατά)",
+        "gg": "pp. 377",
+        "porter": "Ch. 9 §4.10",
+        "refs": [
+          "WALLACE:prep_standard",
+          "GD:prep_standard",
+          "PORTER:prep_standard"
+        ]
+      },
+      {
+        "id": "prep_causal",
+        "name": "Causal / Reason Preposition (διά + acc, ἐπί)",
+        "zh": "原因介詞",
+        "key": "Indicates ground or reason (\"because of\", \"on account of\").",
+        "gd": "Ch. 12 (Prepositions: διά)",
+        "gg": "pp. 368-369",
+        "porter": "Ch. 9 §4.5",
+        "refs": [
+          "WALLACE:prep_causal",
+          "GD:prep_causal",
+          "PORTER:prep_causal"
+        ]
+      },
+      {
+        "id": "prep_advantage",
+        "name": "Representation / Advantage (ὑπέρ + gen)",
+        "zh": "代表／益處介詞",
+        "key": "Denotes representation, substitution, or benefit (\"on behalf of\").",
+        "gd": "Ch. 12 (Prepositions: ὑπέρ)",
+        "gg": "pp. 383-389",
+        "porter": "Ch. 9 §4.17",
+        "refs": [
+          "WALLACE:prep_advantage",
+          "GD:prep_advantage",
+          "PORTER:prep_advantage"
+        ]
+      }
+    ]
+  },
+  "conjunction": {
+    "label": "Conjunctions, Adverbs & Particles",
+    "zh": "連接詞、副詞與助詞",
+    "gdntg": "Going Deeper, Ch. 12 (Conjunctions, Adverbs & Particles) & Ch. 13",
+    "ggbb": "Wallace GGBB, Part III: Syntax of the Clause (Conjunctions & Particles)",
+    "porter": "Porter, Idioms Ch. 12",
+    "items": [
+      {
+        "id": "conj_connective",
+        "name": "Connective / Copulative Conjunction (καί, τε)",
+        "zh": "並列連接詞",
+        "key": "Joins coordinate words, phrases, or clauses (\"and\").",
+        "gd": "Ch. 12 (Coordinate Conjunctions)",
+        "gg": "Part III: Conjunctions (καί)",
+        "porter": "Ch. 12 §2.17",
+        "refs": [
+          "WALLACE:conj_connective",
+          "GD:conj_connective",
+          "PORTER:conj_connective"
+        ]
+      },
+      {
+        "id": "conj_epexegetical",
+        "name": "Epexegetical / Ascensive καί",
+        "zh": "解釋性／遞進 καί",
+        "key": "Explains or intensifies the adjacent element (\"namely\", \"even\", \"also\").",
+        "gd": "Ch. 12 (Epexegetical / Ascensive καί)",
+        "gg": "Part III: Conjunctions (καί)",
+        "porter": "Ch. 12 §2.17; Runge p. 272",
+        "refs": [
+          "WALLACE:conj_epexegetical",
+          "GD:conj_epexegetical",
+          "PORTER:conj_epexegetical"
+        ]
+      },
+      {
+        "id": "conj_adversative",
+        "name": "Adversative / Developmental (ἀλλά, δέ)",
+        "zh": "轉折／推進連接詞",
+        "key": "Marks contrast (ἀλλά) or developmental progression (δέ).",
+        "gd": "Ch. 12 (Adversative / Continuative)",
+        "gg": "Part III: Conjunctions (δέ, ἀλλά)",
+        "porter": "Ch. 12 §2.1, §2.7",
+        "refs": [
+          "WALLACE:conj_adversative",
+          "GD:conj_adversative",
+          "PORTER:conj_adversative"
+        ]
+      },
+      {
+        "id": "conj_causal",
+        "name": "Causal / Explanatory (γάρ, ὅτι, διότι)",
+        "zh": "原因／解釋連接詞",
+        "key": "Introduces the reason, ground, or explanation (\"for\", \"because\").",
+        "gd": "Ch. 12 (Causal / Explanatory)",
+        "gg": "Part III: Conjunctions (γάρ, ὅτι)",
+        "porter": "Ch. 12 §2.5",
+        "refs": [
+          "WALLACE:conj_causal",
+          "GD:conj_causal",
+          "PORTER:conj_causal"
+        ]
+      },
+      {
+        "id": "conj_inferential",
+        "name": "Inferential Conjunction (οὖν, ἄρα, διό)",
+        "zh": "推論連接詞",
+        "key": "Draws a logical conclusion or resumes the argument (\"therefore\").",
+        "gd": "Ch. 12 (Inferential)",
+        "gg": "Part III: Conjunctions (οὖν)",
+        "porter": "Ch. 12 §2.26; Runge p. 31",
+        "refs": [
+          "WALLACE:conj_inferential",
+          "GD:conj_inferential",
+          "PORTER:conj_inferential"
+        ]
+      },
+      {
+        "id": "conj_purpose",
+        "name": "Subordinating Purpose / Content (ἵνα, ὅπως)",
+        "zh": "目的／內容從屬連詞",
+        "key": "Introduces a purpose, result, or content clause with the subjunctive.",
+        "gd": "Ch. 12 & Ch. 13 (ἵνα Clauses)",
+        "gg": "Part III: Clauses (ἵνα)",
+        "porter": "Ch. 14 §2.2",
+        "refs": [
+          "WALLACE:conj_purpose",
+          "GD:conj_purpose",
+          "PORTER:conj_purpose"
+        ]
+      },
+      {
+        "id": "conj_conditional",
+        "name": "Conditional Marker (εἰ, ἐάν)",
+        "zh": "條件子句引導詞",
+        "key": "Introduces a conditional protasis (1st/2nd class with εἰ; 3rd class with ἐάν + subj).",
+        "gd": "Ch. 13 (Conditional Sentences)",
+        "gg": "Part III: Conditional Sentences",
+        "porter": "Ch. 16",
+        "refs": [
+          "WALLACE:conj_conditional",
+          "GD:conj_conditional",
+          "PORTER:conj_conditional"
+        ]
+      },
+      {
+        "id": "conj_content",
+        "name": "Content / Recitative ὅτι",
+        "zh": "內容／引語 ὅτι",
+        "key": "Introduces indirect discourse (\"that\") or direct speech.",
+        "gd": "Ch. 12 & Ch. 13 (ὅτι Clauses)",
+        "gg": "Part III: Conjunctions (ὅτι)",
+        "porter": "Ch. 14 §3; Ch. 17",
+        "refs": [
+          "WALLACE:conj_content",
+          "GD:conj_content",
+          "PORTER:conj_content"
+        ]
+      },
+      {
+        "id": "prt_affirmation",
+        "name": "Particle of Affirmation (ἀμήν, ναί, νή)",
+        "zh": "肯定／阿們助詞",
+        "key": "Emphatic particle of solemn affirmation or corroboration (\"truly\", \"amen\", \"yes\").",
+        "gd": "Ch. 12 (Particles)",
+        "gg": "Part III: Particles",
+        "porter": "Ch. 12 §2.2, §2.22",
+        "refs": [
+          "WALLACE:prt_affirmation",
+          "GD:prt_affirmation",
+          "PORTER:prt_affirmation"
+        ]
+      },
+      {
+        "id": "adv_modifier",
+        "name": "Adverb / Negative Particle (οὐ, μή)",
+        "zh": "副詞／否定詞",
+        "key": "Modifies a verb, clause, or phrase; οὐ generally negates indicative, μή non-indicative.",
+        "gd": "Ch. 12 (Adverbs & Negatives)",
+        "gg": "Part III: Negatives & Adverbs",
+        "porter": "Ch. 7; Ch. 19",
+        "refs": [
+          "WALLACE:adv_modifier",
+          "GD:adv_modifier",
+          "PORTER:adv_modifier"
+        ]
+      }
+    ]
+  },
+  "verb_indicative": {
+    "label": "Indicative Mood & Tenses",
+    "zh": "直說語氣與時態 (Indicative)",
+    "gdntg": "Going Deeper, Ch. 7-9 (Verbal Aspect; Present/Impf/Fut; Aorist/Perf/Plup)",
+    "ggbb": "Wallace GGBB, Part II: Indicative Mood & Tense (pp. 494-589)",
+    "porter": "Porter, Idioms Ch. 1",
+    "items": [
+      {
+        "id": "ind_pres_prog",
+        "name": "Progressive / Descriptive Present",
+        "zh": "進行／描述現在式",
+        "key": "Imperfective aspect: depicts an action in progress.",
+        "gd": "Ch. 8 (Present: Progressive)",
+        "gg": "pp. 518-521",
+        "porter": "Ch. 1 §2.2",
+        "refs": [
+          "WALLACE:ind_pres_prog",
+          "GD:ind_pres_prog",
+          "PORTER:ind_pres_prog"
+        ]
+      },
+      {
+        "id": "ind_pres_iter",
+        "name": "Iterative / Customary / Gnomic Present",
+        "zh": "反覆／習慣／格言現在式",
+        "key": "Imperfective aspect: repeated habit or general truth.",
+        "gd": "Ch. 8 (Present: Customary / Gnomic)",
+        "gg": "pp. 521-525",
+        "porter": "Ch. 1 §2.2",
+        "refs": [
+          "WALLACE:ind_pres_iter",
+          "GD:ind_pres_iter",
+          "PORTER:ind_pres_iter"
+        ]
+      },
+      {
+        "id": "ind_pres_hist",
+        "name": "Historical Present",
+        "zh": "歷史現在式",
+        "key": "Vividly portrays a past narrative event (often marking a discourse shift).",
+        "gd": "Ch. 8 (Historical Present)",
+        "gg": "pp. 526-532",
+        "porter": "Ch. 1 §2.2",
+        "refs": [
+          "WALLACE:ind_pres_hist",
+          "GD:ind_pres_hist",
+          "PORTER:ind_pres_hist"
+        ]
+      },
+      {
+        "id": "ind_impf_prog",
+        "name": "Progressive / Descriptive Imperfect",
+        "zh": "進行／描述未完成式",
+        "key": "Past imperfective action viewed as unfolding or ongoing.",
+        "gd": "Ch. 8 (Imperfect: Progressive)",
+        "gg": "pp. 540-544",
+        "porter": "Ch. 1 §2.3",
+        "refs": [
+          "WALLACE:ind_impf_prog",
+          "GD:ind_impf_prog",
+          "PORTER:ind_impf_prog"
+        ]
+      },
+      {
+        "id": "ind_impf_incept",
+        "name": "Inceptive / Iterative / Customary Imperfect",
+        "zh": "起始／反覆未完成式",
+        "key": "Marks the beginning or repeated habit in past time.",
+        "gd": "Ch. 8 (Imperfect: Inceptive/Iterative)",
+        "gg": "pp. 544-553",
+        "porter": "Ch. 1 §2.3",
+        "refs": [
+          "WALLACE:ind_impf_incept",
+          "GD:ind_impf_incept",
+          "PORTER:ind_impf_incept"
+        ]
+      },
+      {
+        "id": "ind_aor_const",
+        "name": "Constative / Summary Aorist",
+        "zh": "總括不定過去式",
+        "key": "Perfective aspect: views the action as a complete whole.",
+        "gd": "Ch. 9 (Constative Aorist)",
+        "gg": "pp. 557-558",
+        "porter": "Ch. 1 §2.1",
+        "refs": [
+          "WALLACE:ind_aor_const",
+          "GD:ind_aor_const",
+          "PORTER:ind_aor_const"
+        ]
+      },
+      {
+        "id": "ind_aor_ingr",
+        "name": "Ingressive Aorist",
+        "zh": "起始不定過去式",
+        "key": "Focuses on entrance into a state or beginning of an action.",
+        "gd": "Ch. 9 (Ingressive Aorist)",
+        "gg": "pp. 558-559",
+        "porter": "Ch. 1 §2.1",
+        "refs": [
+          "WALLACE:ind_aor_ingr",
+          "GD:ind_aor_ingr",
+          "PORTER:ind_aor_ingr"
+        ]
+      },
+      {
+        "id": "ind_aor_cons",
+        "name": "Consummative / Culminative Aorist",
+        "zh": "終結不定過去式",
+        "key": "Emphasizes completion or attainment of an action.",
+        "gd": "Ch. 9 (Consummative Aorist)",
+        "gg": "pp. 559-560",
+        "porter": "Ch. 1 §2.1",
+        "refs": [
+          "WALLACE:ind_aor_cons",
+          "GD:ind_aor_cons",
+          "PORTER:ind_aor_cons"
+        ]
+      },
+      {
+        "id": "ind_aor_epist",
+        "name": "Epistolary / Gnomic Aorist",
+        "zh": "書信／格言不定過去式",
+        "key": "Written from the reader's vantage point or states a general truth.",
+        "gd": "Ch. 9 (Epistolary / Gnomic Aorist)",
+        "gg": "pp. 562-563",
+        "porter": "Ch. 1 §2.1",
+        "refs": [
+          "WALLACE:ind_aor_epist",
+          "GD:ind_aor_epist",
+          "PORTER:ind_aor_epist"
+        ]
+      },
+      {
+        "id": "ind_fut_pred",
+        "name": "Predictive Future",
+        "zh": "預言／預測未來式",
+        "key": "Projects or predicts that an event will occur.",
+        "gd": "Ch. 8 (Predictive Future)",
+        "gg": "pp. 568-569",
+        "porter": "Ch. 1 §2.5",
+        "refs": [
+          "WALLACE:ind_fut_pred",
+          "GD:ind_fut_pred",
+          "PORTER:ind_fut_pred"
+        ]
+      },
+      {
+        "id": "ind_fut_imp",
+        "name": "Imperatival / Gnomic Future",
+        "zh": "命令／格言未來式",
+        "key": "Expresses a command (esp. OT citations) or expected general occurrence.",
+        "gd": "Ch. 8 (Imperatival Future)",
+        "gg": "pp. 569-571",
+        "porter": "Ch. 19 §2.3",
+        "refs": [
+          "WALLACE:ind_fut_imp",
+          "GD:ind_fut_imp",
+          "PORTER:ind_fut_imp"
+        ]
+      },
+      {
+        "id": "ind_perf_int",
+        "name": "Intensive / Stative / Consummative Perfect",
+        "zh": "強調狀態／完成結果現在完成式",
+        "key": "Stative aspect: highlights an enduring state resulting from a completed action.",
+        "gd": "Ch. 9 (Perfect Indicative)",
+        "gg": "pp. 573-578",
+        "porter": "Ch. 1 §2.4",
+        "refs": [
+          "WALLACE:ind_perf_int",
+          "GD:ind_perf_int",
+          "PORTER:ind_perf_int"
+        ]
+      },
+      {
+        "id": "ind_plup_int",
+        "name": "Intensive / Extensive Pluperfect",
+        "zh": "過去完成式",
+        "key": "Past state resulting from an earlier completed action.",
+        "gd": "Ch. 9 (Pluperfect Indicative)",
+        "gg": "pp. 583-586",
+        "porter": "Ch. 1 §2.4",
+        "refs": [
+          "WALLACE:ind_plup_int",
+          "GD:ind_plup_int",
+          "PORTER:ind_plup_int"
+        ]
+      }
+    ]
+  },
+  "verb_non_ind": {
+    "label": "Subjunctive, Imperative & Optative",
+    "zh": "假設、命令與祈願語氣",
+    "gdntg": "Going Deeper, Ch. 6 (Verbs: Overview, Subjunctives & Imperatives)",
+    "ggbb": "Wallace GGBB, Part II: Subjunctive, Optative & Imperative Moods (pp. 461-493)",
+    "porter": "Porter, Idioms Ch. 2 §2; Ch. 13",
+    "items": [
+      {
+        "id": "subj_hort",
+        "name": "Hortatory Subjunctive (1st Plural)",
+        "zh": "勸勉假設語氣",
+        "key": "1st person plural exhortation (\"let us...\").",
+        "gd": "Ch. 6 (Hortatory Subjunctive)",
+        "gg": "pp. 464-465",
+        "porter": "Ch. 2 §2.2.3; Ch. 13 §1.2",
+        "refs": [
+          "WALLACE:subj_hort",
+          "GD:subj_hort",
+          "PORTER:subj_hort"
+        ]
+      },
+      {
+        "id": "subj_delib",
+        "name": "Deliberative Subjunctive",
+        "zh": "商議假設語氣",
+        "key": "Asks a real or rhetorical question about what ought to be done.",
+        "gd": "Ch. 6 (Deliberative Subjunctive)",
+        "gg": "pp. 465-466",
+        "porter": "Ch. 2 §2.2.3",
+        "refs": [
+          "WALLACE:subj_delib",
+          "GD:subj_delib",
+          "PORTER:subj_delib"
+        ]
+      },
+      {
+        "id": "subj_prohib",
+        "name": "Prohibitive Subjunctive (μή + Aorist Subj)",
+        "zh": "禁止假設語氣",
+        "key": "Negated aorist subjunctive serving as a prohibition (\"do not...\").",
+        "gd": "Ch. 6 (Prohibition)",
+        "gg": "pp. 468-469",
+        "porter": "Ch. 2 §2.2.2; Ch. 13 §1.1.2",
+        "refs": [
+          "WALLACE:subj_prohib",
+          "GD:subj_prohib",
+          "PORTER:subj_prohib"
+        ]
+      },
+      {
+        "id": "subj_emph_neg",
+        "name": "Emphatic Negation (οὐ μή + Aorist Subj)",
+        "zh": "強烈否定假設語氣",
+        "key": "Double negative οὐ μή with subjunctive expressing strong denial (\"by no means\", \"never\").",
+        "gd": "Ch. 6 (Emphatic Negation)",
+        "gg": "pp. 468",
+        "porter": "Ch. 2 §2.2.4; Ch. 19 §2.1",
+        "refs": [
+          "WALLACE:subj_emph_neg",
+          "GD:subj_emph_neg",
+          "PORTER:subj_emph_neg"
+        ]
+      },
+      {
+        "id": "subj_purpose",
+        "name": "Subjunctive in Purpose / Result / Content Clause (ἵνα)",
+        "zh": "目的／結果／內容子句假設語氣",
+        "key": "Governed by ἵνα or ὅπως to express goal, result, or content.",
+        "gd": "Ch. 6 & Ch. 13 (Subjunctive in Dependent Clauses)",
+        "gg": "pp. 471-476",
+        "porter": "Ch. 14 §2.2",
+        "refs": [
+          "WALLACE:subj_purpose",
+          "GD:subj_purpose",
+          "PORTER:subj_purpose"
+        ]
+      },
+      {
+        "id": "subj_cond",
+        "name": "Subjunctive in 3rd Class Condition / Indefinite Clause (ἐάν / ἄν)",
+        "zh": "第三類條件／不定子句假設語氣",
+        "key": "Governed by ἐάν, ὅταν, ἕως ἄν, or indefinite relative + ἄν.",
+        "gd": "Ch. 6 & Ch. 13 (3rd Class Condition)",
+        "gg": "pp. 476-479",
+        "porter": "Ch. 16; Ch. 14",
+        "refs": [
+          "WALLACE:subj_cond",
+          "GD:subj_cond",
+          "PORTER:subj_cond"
+        ]
+      },
+      {
+        "id": "imp_command",
+        "name": "Imperative of Command",
+        "zh": "直接命令語氣",
+        "key": "Direct directive command.",
+        "gd": "Ch. 6 (Imperative of Command)",
+        "gg": "pp. 485-487",
+        "porter": "Ch. 2 §2.1; Ch. 13 §1.1",
+        "refs": [
+          "WALLACE:imp_command",
+          "GD:imp_command",
+          "PORTER:imp_command"
+        ]
+      },
+      {
+        "id": "imp_prohib",
+        "name": "Imperative of Prohibition (μή + Present Imp)",
+        "zh": "禁止命令語氣",
+        "key": "Negated imperative commanding avoidance or cessation of an action.",
+        "gd": "Ch. 6 (Prohibition)",
+        "gg": "pp. 487-489",
+        "porter": "Ch. 13 §1.1.2",
+        "refs": [
+          "WALLACE:imp_prohib",
+          "GD:imp_prohib",
+          "PORTER:imp_prohib"
+        ]
+      },
+      {
+        "id": "imp_entreaty",
+        "name": "Imperative of Entreaty / Request",
+        "zh": "懇求命令語氣",
+        "key": "Plea or prayer directed from an inferior to a superior (e.g., to God).",
+        "gd": "Ch. 6 (Entreaty / Request)",
+        "gg": "pp. 487-488",
+        "porter": "Ch. 13 §1.1",
+        "refs": [
+          "WALLACE:imp_entreaty",
+          "GD:imp_entreaty",
+          "PORTER:imp_entreaty"
+        ]
+      },
+      {
+        "id": "imp_permissive",
+        "name": "Permissive / Conditional Imperative",
+        "zh": "允許／條件命令語氣",
+        "key": "Grants permission (\"let him...\") or implies a condition.",
+        "gd": "Ch. 6 (Permissive Imperative)",
+        "gg": "pp. 489-490",
+        "porter": "Ch. 13 §1.1",
+        "refs": [
+          "WALLACE:imp_permissive",
+          "GD:imp_permissive",
+          "PORTER:imp_permissive"
+        ]
+      },
+      {
+        "id": "opt_voluntative",
+        "name": "Voluntative Optative (Wish / Prayer / Benediction)",
+        "zh": "祈願語氣（祝福／禱告）",
+        "key": "Expresses a wish, prayer, or epistolary benediction.",
+        "gd": "Ch. 6 (Optative: Voluntative)",
+        "gg": "pp. 481-483",
+        "porter": "Ch. 2 §2.3; Ch. 13 §1.3",
+        "refs": [
+          "WALLACE:opt_voluntative",
+          "GD:opt_voluntative",
+          "PORTER:opt_voluntative"
+        ]
+      },
+      {
+        "id": "opt_potential",
+        "name": "Potential / Deliberative Optative",
+        "zh": "可能／商議祈願語氣",
+        "key": "Expresses a conceivable possibility or indirect question.",
+        "gd": "Ch. 6 (Optative)",
+        "gg": "pp. 483-484",
+        "porter": "Ch. 2 §2.3",
+        "refs": [
+          "WALLACE:opt_potential",
+          "GD:opt_potential",
+          "PORTER:opt_potential"
+        ]
+      }
+    ]
+  },
+  "participle": {
+    "label": "Participles",
+    "zh": "分詞 (Participle)",
+    "gdntg": "Going Deeper, Ch. 10 (Participles)",
+    "ggbb": "Wallace GGBB, Part II: The Participle (pp. 612-655)",
+    "porter": "Porter, Idioms Ch. 10",
+    "items": [
+      {
+        "id": "ptc_attrib",
+        "name": "Adjectival: Attributive Participle",
+        "zh": "形容詞性：定語分詞",
+        "key": "Directly modifies an expressed head noun.",
+        "gd": "Ch. 10 (Attributive Participle)",
+        "gg": "pp. 617-619",
+        "porter": "Ch. 10 §1.1",
+        "refs": [
+          "WALLACE:ptc_attrib",
+          "GD:ptc_attrib",
+          "PORTER:ptc_attrib"
+        ]
+      },
+      {
+        "id": "ptc_subst",
+        "name": "Adjectival: Substantival Participle",
+        "zh": "形容詞性：名詞化分詞",
+        "key": "Functions independently in a noun slot (\"the one who...\").",
+        "gd": "Ch. 10 (Substantival Participle)",
+        "gg": "pp. 619-621",
+        "porter": "Ch. 10 §1.2",
+        "refs": [
+          "WALLACE:ptc_subst",
+          "GD:ptc_subst",
+          "PORTER:ptc_subst"
+        ]
+      },
+      {
+        "id": "ptc_temporal",
+        "name": "Adverbial: Temporal Participle",
+        "zh": "副詞性：時間分詞",
+        "key": "Specifies temporal circumstance relative to the main verb.",
+        "gd": "Ch. 10 (Temporal Participle)",
+        "gg": "pp. 623-625",
+        "porter": "Ch. 10 §5.1",
+        "refs": [
+          "WALLACE:ptc_temporal",
+          "GD:ptc_temporal",
+          "PORTER:ptc_temporal"
+        ]
+      },
+      {
+        "id": "ptc_manner",
+        "name": "Adverbial: Participle of Manner",
+        "zh": "副詞性：方式分詞",
+        "key": "Describes the manner or attitude accompanying the main verb.",
+        "gd": "Ch. 10 (Participle of Manner)",
+        "gg": "pp. 627-628",
+        "porter": "Ch. 10 §5",
+        "refs": [
+          "WALLACE:ptc_manner",
+          "GD:ptc_manner",
+          "PORTER:ptc_manner"
+        ]
+      },
+      {
+        "id": "ptc_means",
+        "name": "Adverbial: Participle of Means",
+        "zh": "副詞性：手段分詞",
+        "key": "Indicates the means by which the main verb is accomplished.",
+        "gd": "Ch. 10 (Participle of Means)",
+        "gg": "pp. 628-630",
+        "porter": "Ch. 10 §5.3",
+        "refs": [
+          "WALLACE:ptc_means",
+          "GD:ptc_means",
+          "PORTER:ptc_means"
+        ]
+      },
+      {
+        "id": "ptc_cause",
+        "name": "Adverbial: Causal Participle",
+        "zh": "副詞性：原因分詞",
+        "key": "Gives the reason or ground for the main verb (\"because...\").",
+        "gd": "Ch. 10 (Causal Participle)",
+        "gg": "pp. 631-632",
+        "porter": "Ch. 10 §5.2",
+        "refs": [
+          "WALLACE:ptc_cause",
+          "GD:ptc_cause",
+          "PORTER:ptc_cause"
+        ]
+      },
+      {
+        "id": "ptc_condition",
+        "name": "Adverbial: Conditional Participle",
+        "zh": "副詞性：條件分詞",
+        "key": "Functions as the protasis of a condition (\"if...\").",
+        "gd": "Ch. 10 (Conditional Participle)",
+        "gg": "pp. 632-634",
+        "porter": "Ch. 10 §5.4",
+        "refs": [
+          "WALLACE:ptc_condition",
+          "GD:ptc_condition",
+          "PORTER:ptc_condition"
+        ]
+      },
+      {
+        "id": "ptc_concession",
+        "name": "Adverbial: Concessive Participle",
+        "zh": "副詞性：讓步分詞",
+        "key": "Expresses contrast despite the action (\"although...\").",
+        "gd": "Ch. 10 (Concessive Participle)",
+        "gg": "pp. 634-635",
+        "porter": "Ch. 10 §5.5",
+        "refs": [
+          "WALLACE:ptc_concession",
+          "GD:ptc_concession",
+          "PORTER:ptc_concession"
+        ]
+      },
+      {
+        "id": "ptc_purpose",
+        "name": "Adverbial: Participle of Purpose",
+        "zh": "副詞性：目的分詞",
+        "key": "Indicates intended goal (often future or present participle after a verb of motion).",
+        "gd": "Ch. 10 (Purpose Participle)",
+        "gg": "pp. 635-637",
+        "porter": "Ch. 10 §5",
+        "refs": [
+          "WALLACE:ptc_purpose",
+          "GD:ptc_purpose",
+          "PORTER:ptc_purpose"
+        ]
+      },
+      {
+        "id": "ptc_result",
+        "name": "Adverbial: Participle of Result",
+        "zh": "副詞性：結果分詞",
+        "key": "Indicates the outcome of the main verb.",
+        "gd": "Ch. 10 (Result Participle)",
+        "gg": "pp. 637-639",
+        "porter": "Ch. 10 §5",
+        "refs": [
+          "WALLACE:ptc_result",
+          "GD:ptc_result",
+          "PORTER:ptc_result"
+        ]
+      },
+      {
+        "id": "ptc_attendant",
+        "name": "Attendant Circumstance Participle",
+        "zh": "伴隨情況分詞",
+        "key": "Coordinate action (often aorist participle preceding aorist/imperative verb) sharing the main verb's mood.",
+        "gd": "Ch. 10 (Attendant Circumstance)",
+        "gg": "pp. 640-645",
+        "porter": "Campbell Ch. 10",
+        "refs": [
+          "WALLACE:ptc_attendant",
+          "GD:ptc_attendant",
+          "PORTER:ptc_attendant"
+        ]
+      },
+      {
+        "id": "ptc_periphrastic",
+        "name": "Periphrastic Participle (with εἰμί)",
+        "zh": "迂迴式分詞",
+        "key": "Present or perfect participle combined with finite εἰμί to form one verbal idea.",
+        "gd": "Ch. 10 (Periphrastic Participle)",
+        "gg": "pp. 647-649",
+        "porter": "Porter Glossary; Campbell Ch. 10",
+        "refs": [
+          "WALLACE:ptc_periphrastic",
+          "GD:ptc_periphrastic",
+          "PORTER:ptc_periphrastic"
+        ]
+      },
+      {
+        "id": "ptc_imperatival",
+        "name": "Imperatival Participle",
+        "zh": "命令分詞",
+        "key": "Functions independently as an exhortation or command.",
+        "gd": "Ch. 10 (Imperatival Participle)",
+        "gg": "pp. 650-652",
+        "porter": "Ch. 10 §2",
+        "refs": [
+          "WALLACE:ptc_imperatival",
+          "GD:ptc_imperatival",
+          "PORTER:ptc_imperatival"
+        ]
+      },
+      {
+        "id": "ptc_gen_abs",
+        "name": "Genitive Absolute Participle",
+        "zh": "獨立屬格分詞",
+        "key": "Genitive participle with a genitive subject syntactically independent of the main clause.",
+        "gd": "Ch. 10 (Genitive Absolute)",
+        "gg": "pp. 654-655",
+        "porter": "Ch. 10 §2; Runge Ch. 12",
+        "refs": [
+          "WALLACE:ptc_gen_abs",
+          "GD:ptc_gen_abs",
+          "PORTER:ptc_gen_abs"
+        ]
+      }
+    ]
+  },
+  "infinitive": {
+    "label": "Infinitives",
+    "zh": "不定詞 (Infinitive)",
+    "gdntg": "Going Deeper, Ch. 11 (Infinitives)",
+    "ggbb": "Wallace GGBB, Part II: The Infinitive (pp. 587-611)",
+    "porter": "Porter, Idioms Ch. 11",
+    "items": [
+      {
+        "id": "inf_purpose",
+        "name": "Adverbial: Infinitive of Purpose (simple, τοῦ, εἰς τό, πρὸς τό)",
+        "zh": "副詞性：目的不定詞",
+        "key": "Expresses intended goal (\"in order to...\").",
+        "gd": "Ch. 11 (Infinitive of Purpose)",
+        "gg": "pp. 590-592",
+        "porter": "Ch. 11 §2",
+        "refs": [
+          "WALLACE:inf_purpose",
+          "GD:inf_purpose",
+          "PORTER:inf_purpose"
+        ]
+      },
+      {
+        "id": "inf_result",
+        "name": "Adverbial: Infinitive of Result (ὥστε / simple)",
+        "zh": "副詞性：結果不定詞",
+        "key": "Expresses actual or intended consequence (\"so as to...\").",
+        "gd": "Ch. 11 (Infinitive of Result)",
+        "gg": "pp. 592-594",
+        "porter": "Ch. 11 §2; Ch. 14 §2",
+        "refs": [
+          "WALLACE:inf_result",
+          "GD:inf_result",
+          "PORTER:inf_result"
+        ]
+      },
+      {
+        "id": "inf_temporal",
+        "name": "Adverbial: Temporal Infinitive (πρίν, ἐν τῷ, μετὰ τό)",
+        "zh": "副詞性：時間不定詞",
+        "key": "Marks antecedent (μετὰ τό), contemporaneous (ἐν τῷ), or subsequent (πρίν / πρὸ τοῦ) time.",
+        "gd": "Ch. 11 (Temporal Infinitive)",
+        "gg": "pp. 594-596",
+        "porter": "Ch. 11 §2",
+        "refs": [
+          "WALLACE:inf_temporal",
+          "GD:inf_temporal",
+          "PORTER:inf_temporal"
+        ]
+      },
+      {
+        "id": "inf_cause",
+        "name": "Adverbial: Causal Infinitive (διὰ τό)",
+        "zh": "副詞性：原因不定詞",
+        "key": "States the cause (\"because...\").",
+        "gd": "Ch. 11 (Causal Infinitive)",
+        "gg": "pp. 596-597",
+        "porter": "Ch. 11 §2",
+        "refs": [
+          "WALLACE:inf_cause",
+          "GD:inf_cause",
+          "PORTER:inf_cause"
+        ]
+      },
+      {
+        "id": "inf_complementary",
+        "name": "Complementary Infinitive",
+        "zh": "補足不定詞",
+        "key": "Completes the verbal idea of a helper verb (δύναμαι, θέλω, ἄρχομαι, μέλλω, etc.).",
+        "gd": "Ch. 11 (Complementary Infinitive)",
+        "gg": "pp. 598-599",
+        "porter": "Ch. 11 §1.2",
+        "refs": [
+          "WALLACE:inf_complementary",
+          "GD:inf_complementary",
+          "PORTER:inf_complementary"
+        ]
+      },
+      {
+        "id": "inf_subst_subj",
+        "name": "Substantival: Infinitive as Subject",
+        "zh": "名詞性：主語不定詞",
+        "key": "Functions as the subject of an impersonal or equative verb (δεῖ, ἔξεστιν, etc.).",
+        "gd": "Ch. 11 (Subject Infinitive)",
+        "gg": "pp. 600-602",
+        "porter": "Ch. 11 §1.1",
+        "refs": [
+          "WALLACE:inf_subst_subj",
+          "GD:inf_subst_subj",
+          "PORTER:inf_subst_subj"
+        ]
+      },
+      {
+        "id": "inf_subst_obj",
+        "name": "Substantival: Direct Object / Indirect Discourse",
+        "zh": "名詞性：賓語／間接引語不定詞",
+        "key": "Serves as the direct object of verbs of speaking, thinking, or commanding.",
+        "gd": "Ch. 11 (Object / Indirect Discourse)",
+        "gg": "pp. 603-605",
+        "porter": "Ch. 11 §1.2; Ch. 17",
+        "refs": [
+          "WALLACE:inf_subst_obj",
+          "GD:inf_subst_obj",
+          "PORTER:inf_subst_obj"
+        ]
+      },
+      {
+        "id": "inf_epexegetical",
+        "name": "Epexegetical / Appositional Infinitive",
+        "zh": "解釋性／同位語不定詞",
+        "key": "Clarifies or defines a preceding noun or adjective.",
+        "gd": "Ch. 11 (Epexegetical / Appositional)",
+        "gg": "pp. 607-609",
+        "porter": "Ch. 11 §1",
+        "refs": [
+          "WALLACE:inf_epexegetical",
+          "GD:inf_epexegetical",
+          "PORTER:inf_epexegetical"
+        ]
+      }
+    ]
+  }
+}

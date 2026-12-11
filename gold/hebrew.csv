@@ -1,0 +1,23 @@
+ref,token_index,word,expected_id,acceptable_ids,source_ref,note,entered_by
+Ruth 1:1,1,וַיְהִי,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Opening narrative wayyiqtol setting temporal frame",SG
+Ruth 1:1,3,שְׁפֹט,verb_inf_cs_temp,verb_inf_cs_purpose,AC:verb_inf_cs_temp,"Infinitive construct governed by בִּימֵי",SG
+Ruth 1:1,5,וַיְהִי,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Sequential narrative wayyiqtol",SG
+Ruth 1:1,6,רָעָב,nom_subject,,AC:nom_subject,"Subject of וַיְהִי",SG
+Ruth 1:1,8,וַיֵּלֶךְ,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Main narrative action verb",SG
+Ruth 1:1,9,אִישׁ,nom_subject,,AC:nom_subject,"Subject of וַיֵּלֶךְ",SG
+Ruth 1:1,13,לָגוּר,verb_inf_cs_purpose,verb_inf_cs_temp,AC:verb_inf_cs_purpose,"לְ + infinitive construct expressing purpose",SG
+Ruth 1:1,15,מוֹאָב,nom_cs_loc,nom_cs_poss|nom_cs_attrib,AC:nom_cs_loc,"Bound absolute noun in construct chain שְׂדֵי מוֹאָב",SG
+Ruth 1:2,1,וְשֵׁם,nom_subject,,AC:nom_subject,"Subject of verbless clause",SG
+Ruth 1:2,2,הָאִישׁ,nom_cs_poss,nom_cs_attrib,AC:nom_cs_poss,"Bound absolute noun in construct chain שֵׁם הָאִישׁ",SG
+Ruth 1:2,3,אֱלִימֶלֶךְ,nom_predicate,,AC:nom_predicate,"Predicate of verbless clause",SG
+Ruth 1:2,4,וְשֵׁם,nom_subject,,AC:nom_subject,"Subject of second verbless clause",SG
+Ruth 1:2,5,אִשְׁתּוֹ,nom_cs_poss,nom_cs_attrib,AC:nom_cs_poss,"Bound noun in construct chain שֵׁם אִשְׁתּוֹ",SG
+Ruth 1:2,6,נָעֳמִי,nom_predicate,,AC:nom_predicate,"Predicate of second verbless clause",SG
+Ruth 1:2,16,וַיָּבֹאוּ,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Narrative wayyiqtol",SG
+Gen 1:1,2,בָּרָא,verb_qatal_perf,verb_qatal_stative,AC:verb_qatal_perf,"Opening qatal perfective verb",SG
+Gen 1:1,3,אֱלֹהִים,nom_subject,,AC:nom_subject,"Subject of בָּרָא",SG
+Gen 1:1,5,הַשָּׁמַיִם,nom_obj_et,,AC:nom_obj_et,"Definite direct object marked by אֵת",SG
+Gen 1:1,7,הָאָרֶץ,nom_obj_et,,AC:nom_obj_et,"Coordinated definite direct object",SG
+Gen 1:3,1,וַיֹּאמֶר,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Narrative speech formula",SG
+Gen 1:3,3,יְהִי,verb_volitional,,AC:verb_volitional,"Third-person verb_volitional fiat",SG
+Gen 1:3,5,וַיְהִי,verb_wayyiqtol_nar,,AC:verb_wayyiqtol_nar,"Fulfillment narrative wayyiqtol",SG

@@ -1,0 +1,522 @@
+{
+  "60:1:1:0": {
+    "primary": "nom_absolute",
+    "alts": [
+      "nom_appellative"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 49-51; Porter Idioms Ch. 4 §2.1.4",
+    "note": "Epistolary prescript sender standing in a verbless nominal clause.",
+    "refs": [
+      "WALLACE:cur_60_1_1_0",
+      "PORTER:cur_60_1_1_0"
+    ]
+  },
+  "60:1:1:1": {
+    "primary": "nom_apposition",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 48-49; GDNTG Ch. 2",
+    "note": "Simple apposition renaming Πέτρος (\"Peter, an apostle\").",
+    "refs": [
+      "WALLACE:cur_60_1_1_1",
+      "GD:cur_60_1_1_1"
+    ]
+  },
+  "60:1:1:2": {
+    "primary": "gen_subjective",
+    "alts": [
+      "gen_relationship",
+      "gen_possessive"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 81-84, 113-116; Porter Idioms Ch. 4 §2.4.3, §2.4.6",
+    "note": "Grammarians accept Subjective (\"sent by Jesus Christ\"), Relationship, or Possessive (\"belonging to Jesus Christ\").",
+    "refs": [
+      "WALLACE:cur_60_1_1_2",
+      "PORTER:cur_60_1_1_2"
+    ]
+  },
+  "60:1:1:3": {
+    "primary": "gen_apposition",
+    "alts": [
+      "gen_subjective",
+      "gen_possessive"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 95-100; Porter Idioms Ch. 4 §2.4.4",
+    "note": "Simple apposition in the genitive with Ἰησοῦ.",
+    "refs": [
+      "WALLACE:cur_60_1_1_3",
+      "PORTER:cur_60_1_1_3"
+    ]
+  },
+  "60:1:1:4": {
+    "primary": "adj_substantival",
+    "alts": [
+      "dat_indirect",
+      "adj_attributive"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 294-296, 305-306; Porter Idioms Ch. 6 §1.1",
+    "note": "Either substantival (\"to the elect\") with παρεπιδήμοις in apposition, or attributive modifying παρεπιδήμοις (\"to the elect exiles\").",
+    "refs": [
+      "WALLACE:cur_60_1_1_4",
+      "PORTER:cur_60_1_1_4"
+    ]
+  },
+  "60:1:1:5": {
+    "primary": "dat_apposition",
+    "alts": [
+      "adj_substantival",
+      "dat_indirect"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 173, 294-296; GDNTG Ch. 4",
+    "note": "Dative of apposition to ἐκλεκτοῖς (or head substantive if ἐκλεκτοῖς is attributive).",
+    "refs": [
+      "WALLACE:cur_60_1_1_5",
+      "GD:cur_60_1_1_5"
+    ]
+  },
+  "60:1:1:6": {
+    "primary": "gen_descriptive",
+    "alts": [
+      "gen_partitive",
+      "gen_place"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 79-86; Porter Idioms Ch. 4 §2.4.1",
+    "note": "Descriptive or partitive genitive (\"exiles of the Dispersion\").",
+    "refs": [
+      "WALLACE:cur_60_1_1_6",
+      "PORTER:cur_60_1_1_6"
+    ]
+  },
+  "60:1:1:7": {
+    "primary": "gen_place",
+    "alts": [
+      "gen_apposition"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 122-124; Porter Idioms Ch. 4 §2.4.9",
+    "note": "Genitive of place locating the Dispersion in Pontus.",
+    "refs": [
+      "WALLACE:cur_60_1_1_7",
+      "PORTER:cur_60_1_1_7"
+    ]
+  },
+  "60:1:1:8": {
+    "primary": "gen_place",
+    "alts": [
+      "gen_apposition"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 122-124; Porter Idioms Ch. 4 §2.4.9",
+    "note": "Genitive of place locating the Dispersion in Galatia.",
+    "refs": [
+      "WALLACE:cur_60_1_1_8",
+      "PORTER:cur_60_1_1_8"
+    ]
+  },
+  "60:1:1:9": {
+    "primary": "gen_place",
+    "alts": [
+      "gen_apposition"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 122-124; Porter Idioms Ch. 4 §2.4.9",
+    "note": "Genitive of place locating the Dispersion in Cappadocia.",
+    "refs": [
+      "WALLACE:cur_60_1_1_9",
+      "PORTER:cur_60_1_1_9"
+    ]
+  },
+  "60:1:1:10": {
+    "primary": "gen_place",
+    "alts": [
+      "gen_apposition"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 122-124; Porter Idioms Ch. 4 §2.4.9",
+    "note": "Genitive of place locating the Dispersion in Asia.",
+    "refs": [
+      "WALLACE:cur_60_1_1_10",
+      "PORTER:cur_60_1_1_10"
+    ]
+  },
+  "60:1:1:11": {
+    "primary": "conj_connective",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "GDNTG Ch. 12; Porter Idioms Ch. 12 §2.17",
+    "note": "Coordinate conjunction linking the final province in the list.",
+    "refs": [
+      "GD:cur_60_1_1_11",
+      "PORTER:cur_60_1_1_11"
+    ]
+  },
+  "60:1:1:12": {
+    "primary": "gen_place",
+    "alts": [
+      "gen_apposition"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 122-124; Porter Idioms Ch. 4 §2.4.9",
+    "note": "Genitive of place locating the Dispersion in Bithynia.",
+    "refs": [
+      "WALLACE:cur_60_1_1_12",
+      "PORTER:cur_60_1_1_12"
+    ]
+  },
+  "60:1:2:0": {
+    "primary": "prep_standard",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB p. 377; Porter Idioms Ch. 9 §4.10",
+    "note": "κατά + accusative expressing standard/accordance (\"according to foreknowledge\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_0",
+      "PORTER:cur_60_1_2_0"
+    ]
+  },
+  "60:1:2:1": {
+    "primary": "acc_prep",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 204-205; GDNTG Ch. 2",
+    "note": "Accusative object of κατά.",
+    "refs": [
+      "WALLACE:cur_60_1_2_1",
+      "GD:cur_60_1_2_1"
+    ]
+  },
+  "60:1:2:2": {
+    "primary": "gen_subjective",
+    "alts": [
+      "gen_possessive"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 113-116; Porter Idioms Ch. 4 §2.4.6",
+    "note": "Subjective genitive: God is the one who foreknows.",
+    "refs": [
+      "WALLACE:cur_60_1_2_2",
+      "PORTER:cur_60_1_2_2"
+    ]
+  },
+  "60:1:2:3": {
+    "primary": "gen_apposition",
+    "alts": [
+      "gen_subjective"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 95-100; Porter Idioms Ch. 4 §2.4.4",
+    "note": "Simple apposition to θεοῦ (\"God the Father\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_3",
+      "PORTER:cur_60_1_2_3"
+    ]
+  },
+  "60:1:2:4": {
+    "primary": "prep_means",
+    "alts": [
+      "prep_spatial"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 372-375; Porter Idioms Ch. 9 §4.8.5",
+    "note": "Instrumental or spherical ἐν (\"by means of\" or \"in the sphere of sanctification\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_4",
+      "PORTER:cur_60_1_2_4"
+    ]
+  },
+  "60:1:2:5": {
+    "primary": "dat_prep",
+    "alts": [
+      "dat_means",
+      "dat_sphere"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 162-163, 173-175; Porter Idioms Ch. 4 §2.5.3",
+    "note": "Object of ἐν expressing instrumental means or sphere.",
+    "refs": [
+      "WALLACE:cur_60_1_2_5",
+      "PORTER:cur_60_1_2_5"
+    ]
+  },
+  "60:1:2:6": {
+    "primary": "gen_subjective",
+    "alts": [
+      "gen_agency"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 113-116, 125-127; Porter Idioms Ch. 4 §2.4.6",
+    "note": "Subjective genitive (or genitive of agency): the Spirit carries out the sanctifying.",
+    "refs": [
+      "WALLACE:cur_60_1_2_6",
+      "PORTER:cur_60_1_2_6"
+    ]
+  },
+  "60:1:2:7": {
+    "primary": "prep_purpose",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 369-371; Porter Idioms Ch. 9 §4.6",
+    "note": "εἰς + accusative marking goal/purpose.",
+    "refs": [
+      "WALLACE:cur_60_1_2_7",
+      "PORTER:cur_60_1_2_7"
+    ]
+  },
+  "60:1:2:8": {
+    "primary": "acc_prep",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 204-205; GDNTG Ch. 2",
+    "note": "Accusative object of εἰς.",
+    "refs": [
+      "WALLACE:cur_60_1_2_8",
+      "GD:cur_60_1_2_8"
+    ]
+  },
+  "60:1:2:9": {
+    "primary": "conj_connective",
+    "alts": [
+      "conj_epexegetical"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "GDNTG Ch. 12; Porter Idioms Ch. 12 §2.17",
+    "note": "Coordinate (or epexegetical) καί linking obedience and sprinkling.",
+    "refs": [
+      "GD:cur_60_1_2_9",
+      "PORTER:cur_60_1_2_9"
+    ]
+  },
+  "60:1:2:10": {
+    "primary": "acc_prep",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 204-205; GDNTG Ch. 2",
+    "note": "Second accusative object of εἰς.",
+    "refs": [
+      "WALLACE:cur_60_1_2_10",
+      "GD:cur_60_1_2_10"
+    ]
+  },
+  "60:1:2:11": {
+    "primary": "gen_objective",
+    "alts": [
+      "gen_content"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 92-94, 116-119; Porter Idioms Ch. 4 §2.4.5",
+    "note": "Objective genitive or genitive of content (\"sprinkling of/with blood\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_11",
+      "PORTER:cur_60_1_2_11"
+    ]
+  },
+  "60:1:2:12": {
+    "primary": "gen_possessive",
+    "alts": [
+      "gen_objective",
+      "gen_subjective"
+    ],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 81-83, 113-119; Porter Idioms Ch. 4 §2.4.3",
+    "note": "Possessive with αἵματος; commentators also debate whether it governs ὑπακοήν as objective or subjective.",
+    "refs": [
+      "WALLACE:cur_60_1_2_12",
+      "PORTER:cur_60_1_2_12"
+    ]
+  },
+  "60:1:2:13": {
+    "primary": "gen_apposition",
+    "alts": [
+      "gen_possessive"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 95-100; Porter Idioms Ch. 4 §2.4.4",
+    "note": "Simple apposition with Ἰησοῦ.",
+    "refs": [
+      "WALLACE:cur_60_1_2_13",
+      "PORTER:cur_60_1_2_13"
+    ]
+  },
+  "60:1:2:14": {
+    "primary": "nom_subject",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 38-40; Porter Idioms Ch. 4 §2.1.1",
+    "note": "First compound subject of the optative verb πληθυνθείη.",
+    "refs": [
+      "WALLACE:cur_60_1_2_14",
+      "PORTER:cur_60_1_2_14"
+    ]
+  },
+  "60:1:2:15": {
+    "primary": "dat_advantage",
+    "alts": [
+      "dat_indirect"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 140-144; Porter Idioms Ch. 4 §2.5.2",
+    "note": "Dative of advantage or indirect object (\"to/for you\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_15",
+      "PORTER:cur_60_1_2_15"
+    ]
+  },
+  "60:1:2:16": {
+    "primary": "conj_connective",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "GDNTG Ch. 12; Porter Idioms Ch. 12 §2.17",
+    "note": "Coordinate conjunction joining χάρις and εἰρήνη.",
+    "refs": [
+      "GD:cur_60_1_2_16",
+      "PORTER:cur_60_1_2_16"
+    ]
+  },
+  "60:1:2:17": {
+    "primary": "nom_subject",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 38-40; Porter Idioms Ch. 4 §2.1.1",
+    "note": "Second compound subject of πληθυνθείη.",
+    "refs": [
+      "WALLACE:cur_60_1_2_17",
+      "PORTER:cur_60_1_2_17"
+    ]
+  },
+  "60:1:2:18": {
+    "primary": "opt_voluntative",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 481-483; Porter Idioms Ch. 2 §2.3, Ch. 13 §1.3",
+    "note": "Voluntative optative in an epistolary benediction (\"may grace and peace be multiplied\").",
+    "refs": [
+      "WALLACE:cur_60_1_2_18",
+      "PORTER:cur_60_1_2_18"
+    ]
+  },
+  "43:1:1:2": {
+    "primary": "ind_impf_prog",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 540-544; Porter Idioms Ch. 1 §2.3",
+    "note": "Descriptive imperfect of εἰμί portraying continuous existence in the beginning.",
+    "refs": [
+      "WALLACE:cur_43_1_1_2",
+      "PORTER:cur_43_1_1_2"
+    ]
+  },
+  "43:1:1:4": {
+    "primary": "nom_subject",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 38-40; Porter Idioms Ch. 4 §2.1.1",
+    "note": "Articular subject of ἦν.",
+    "refs": [
+      "WALLACE:cur_43_1_1_4",
+      "PORTER:cur_43_1_1_4"
+    ]
+  },
+  "43:1:1:13": {
+    "primary": "nom_predicate",
+    "alts": [],
+    "disputed": true,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 256-269; Porter Idioms Ch. 5 §1.2.1, §2.5",
+    "note": "Pre-verbal anarthrous Predicate Nominative (ὁ λόγος is the articular subject). Note two distinct issues: (1) Colwell observed that definite predicate nouns before a linking verb usually lack the article, but his rule cannot prove definiteness on its own (Porter Idioms Ch. 5 §2.5); (2) the separate argument for a qualitative θεός rests on the anarthrous pre-verbal construction plus Johannine context distinguishing the Word from ὁ θεός (v. 1b) while affirming full divine nature (Wallace GGBB pp. 266-269).",
+    "refs": [
+      "WALLACE:cur_43_1_1_13",
+      "PORTER:cur_43_1_1_13"
+    ]
+  },
+  "43:1:1:16": {
+    "primary": "nom_subject",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 42-45; Porter Idioms Ch. 5 §2.5",
+    "note": "Articular subject of ἦν in the third clause (καὶ θεὸς ἦν ὁ λόγος).",
+    "refs": [
+      "WALLACE:cur_43_1_1_16",
+      "PORTER:cur_43_1_1_16"
+    ]
+  },
+  "49:2:8:2": {
+    "primary": "dat_means",
+    "alts": [
+      "dat_cause"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 162-163; Porter Idioms Ch. 4 §2.5.3",
+    "note": "Instrumental dative of means (\"by grace\").",
+    "refs": [
+      "WALLACE:cur_49_2_8_2",
+      "PORTER:cur_49_2_8_2"
+    ]
+  },
+  "49:2:8:4": {
+    "primary": "ptc_periphrastic",
+    "alts": [],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 647-649; Campbell Basics of Verbal Aspect Ch. 10",
+    "note": "Perfect passive participle paired with present indicative ἐστε to form a perfect periphrastic (\"you have been saved\").",
+    "refs": [
+      "WALLACE:cur_49_2_8_4"
+    ]
+  },
+  "49:2:8:6": {
+    "primary": "gen_prep",
+    "alts": [
+      "gen_agency"
+    ],
+    "disputed": false,
+    "reviewer": "SYNTAXIS Editorial Review",
+    "textbookRef": "Wallace GGBB pp. 134-136, 368-369; Porter Idioms Ch. 9 §4.5.3",
+    "note": "Genitive object of διά expressing intermediate means (\"through faith\").",
+    "refs": [
+      "WALLACE:cur_49_2_8_6",
+      "PORTER:cur_49_2_8_6"
+    ]
+  }
+}

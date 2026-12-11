@@ -1,0 +1,201 @@
+{
+  "8:1:1:1": {
+    "syntaxId": "verb_wayyiqtol_frame",
+    "note": "Opens the Book of Ruth with the classic macrosyntactic temporal frame וַיְהִי + בִּימֵי (\"Now it happened in the days of...\"), setting the socio-historical backdrop before the famine and migration.",
+    "alt": [
+      "verb_wayyiqtol_nar"
+    ],
+    "refs": [
+      "AC:verb_wayyiqtol_frame"
+    ]
+  },
+  "8:1:1:2": {
+    "syntaxId": "prep_b_loc_temp",
+    "note": "Construct chain בִּימֵי שְׁפֹט הַשֹּׁפְטִים (\"in the days of the judging of the judges\"): בְּ + plural construct יְמֵי anchors the episode in the chaotic Judges era.",
+    "alt": [
+      "nom_cs_subj_obj"
+    ],
+    "refs": [
+      "AC:prep_b_loc_temp"
+    ]
+  },
+  "8:1:1:3": {
+    "syntaxId": "verb_inf_cs_temp",
+    "note": "Qal Infinitive Construct שְׁפֹט stands as the bound element after בִּימֵי, with הַשֹּׁפְטִים functioning as its subjective genitive (\"when the judges judged\").",
+    "alt": [
+      "nom_cs_subj_obj"
+    ],
+    "refs": [
+      "AC:verb_inf_cs_temp"
+    ]
+  },
+  "8:1:1:4": {
+    "syntaxId": "verb_ptc_subst",
+    "note": "Definite Qal Active Participle הַשֹּׁפְטִים functions substantivally (\"the judges\") and serves as the subjective genitive of the infinitive construct שְׁפֹט.",
+    "alt": [
+      "nom_cs_subj_obj"
+    ],
+    "refs": [
+      "AC:verb_ptc_subst"
+    ]
+  },
+  "8:1:1:5": {
+    "syntaxId": "verb_wayyiqtol_nar",
+    "note": "Second וַיְהִי advances from temporal setting to the crisis event itself: \"and there was a famine in the land.\"",
+    "alt": [
+      "verb_wayyiqtol_frame"
+    ],
+    "refs": [
+      "AC:verb_wayyiqtol_nar"
+    ]
+  },
+  "8:1:1:8": {
+    "syntaxId": "verb_wayyiqtol_nar",
+    "note": "Wayyiqtol וַיֵּלֶךְ (from הָלַךְ, I-Yod/הלך pattern) carries the narrative mainline from the famine to Elimelech's departure.",
+    "alt": [],
+    "refs": [
+      "AC:verb_wayyiqtol_nar"
+    ]
+  },
+  "8:1:1:10": {
+    "syntaxId": "nom_cs_loc",
+    "note": "Double construct chain מִבֵּית לֶחֶם יְהוּדָה (\"from Bethlehem of Judah\"): מִן marks source/departure, while יְהוּדָה specifies the tribal location (ironically \"House of Bread\" during a famine!).",
+    "alt": [
+      "prep_min_sep"
+    ],
+    "refs": [
+      "AC:nom_cs_loc"
+    ]
+  },
+  "8:1:1:13": {
+    "syntaxId": "verb_inf_cs_purpose",
+    "note": "Qal Infinitive Construct with לְ (לָגוּר from גּוּר, hollow root) states the purpose of the journey: \"in order to sojourn (as a resident alien)\"—implying a temporary stay that tragically stretches to ten years.",
+    "alt": [],
+    "refs": [
+      "AC:verb_inf_cs_purpose"
+    ]
+  },
+  "8:1:1:14": {
+    "syntaxId": "nom_cs_loc",
+    "note": "Construct chain בִּשְׂדֵי מוֹאָב (\"in the country/fields of Moab\"): geographic genitive naming the territory where they sojourned.",
+    "alt": [
+      "prep_b_loc_temp"
+    ],
+    "refs": [
+      "AC:nom_cs_loc"
+    ]
+  },
+  "8:1:2:1": {
+    "syntaxId": "clause_verbless",
+    "note": "Disjunctive וְ + construct noun וְשֵׁם הָאִישׁ אֱלִימֶלֶךְ opens a verbless identification clause (\"And the name of the man was Elimelech\"), pausing the action to introduce the family.",
+    "alt": [
+      "conj_disj_waw",
+      "nom_cs_poss"
+    ],
+    "refs": [
+      "AC:clause_verbless"
+    ]
+  },
+  "8:1:8:5": {
+    "syntaxId": "verb_volitional",
+    "note": "Qal Imperative 2fp לֵכְנָה (from הָלַךְ) followed immediately by שֹׁבְנָה (\"Go, return!\"): two asyndetic imperatives launching Naomi's urgent plea.",
+    "alt": [],
+    "refs": [
+      "AC:verb_volitional"
+    ]
+  },
+  "8:1:8:10": {
+    "syntaxId": "verb_volitional",
+    "note": "Ketiv/Qere note! Written consonantal text (Ketiv) is יעשה (standard imperfect), while the Masoretic reading tradition (Qere) points it as shortened Qal Jussive 3ms יַעַשׂ (\"May YHWH deal kindly with you\"). Clause-initial position strongly confirms the jussive wish reading.",
+    "alt": [
+      "verb_yiqtol_impf"
+    ],
+    "disputedMorph": [
+      "HVqi3ms",
+      "HVqj3ms"
+    ],
+    "refs": [
+      "AC:verb_volitional"
+    ]
+  },
+  "8:1:16:1": {
+    "syntaxId": "verb_wayyiqtol_nar",
+    "note": "Wayyiqtol וַתֹּאמֶר introduces Ruth's famous oath of covenant loyalty (vv. 16–17).",
+    "alt": [],
+    "refs": [
+      "AC:verb_wayyiqtol_nar"
+    ]
+  },
+  "8:1:16:4": {
+    "syntaxId": "verb_volitional",
+    "note": "Immediate prohibition אַל־תִּפְגְּעִי־בִי (\"Do not urge/press me!\"): אַל + 2fs jussive/imperfect form of פָּגַע.",
+    "alt": [],
+    "refs": [
+      "AC:verb_volitional"
+    ]
+  },
+  "8:1:16:8": {
+    "syntaxId": "part_ki",
+    "note": "Causal כִּי (\"for/because\") grounds Ruth's refusal to turn back in her solemn vow of lifelong solidarity.",
+    "alt": [],
+    "refs": [
+      "AC:part_ki"
+    ]
+  },
+  "1:1:1:1": {
+    "syntaxId": "prep_b_loc_temp",
+    "note": "Famous debated construct/temporal opening בְּרֵאשִׁית: anarthrous רֵאשִׁית may be read in construct before the finite verb בָּרָא (\"When God began to create...\", cf. IBHS §19.3) or as an absolute temporal phrase (\"In the beginning God created...\").",
+    "alt": [
+      "nom_cs_subj_obj"
+    ],
+    "refs": [
+      "AC:prep_b_loc_temp"
+    ]
+  },
+  "1:1:1:2": {
+    "syntaxId": "verb_qatal_perf",
+    "note": "Qal Perfect 3ms בָּרָא (\"created\"): stands in non-initial position after בְּרֵאשִׁית, summarizing the foundational act of creation.",
+    "alt": [],
+    "refs": [
+      "AC:verb_qatal_perf"
+    ]
+  },
+  "1:1:1:3": {
+    "syntaxId": "nom_subject",
+    "note": "אֱלֹהִים is plural in form (plural of majesty/intensity) yet governs the singular verb בָּרָא (3ms), functioning as the grammatical subject.",
+    "alt": [],
+    "refs": [
+      "AC:nom_subject"
+    ]
+  },
+  "1:1:2:1": {
+    "syntaxId": "conj_disj_waw",
+    "note": "Classic disjunctive Waw (וְהָאָרֶץ הָיְתָה): וְ + subject noun breaks the narrative chain to supply circumstantial background describing the state of the earth before the first creative word.",
+    "alt": [
+      "nom_subject"
+    ],
+    "refs": [
+      "AC:conj_disj_waw"
+    ]
+  },
+  "19:23:1:3": {
+    "syntaxId": "clause_verbless",
+    "note": "Verbless metaphor clause יְהוָה רֹעִי (\"YHWH is my shepherd\"): רֹעִי is a Qal Active Participle ms with 1cs suffix functioning substantivally as the predicate.",
+    "alt": [
+      "verb_ptc_subst"
+    ],
+    "refs": [
+      "AC:clause_verbless"
+    ]
+  },
+  "32:1:1:1": {
+    "syntaxId": "verb_wayyiqtol_nar",
+    "note": "Prophetic word-event formula וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה (\"Now the word of YHWH came to Jonah\"), launching the narrative.",
+    "alt": [
+      "verb_wayyiqtol_frame"
+    ],
+    "refs": [
+      "AC:verb_wayyiqtol_nar"
+    ]
+  }
+}

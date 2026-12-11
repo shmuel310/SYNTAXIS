@@ -1,0 +1,142 @@
+[
+  {
+    "lang": "grc",
+    "field": "tense",
+    "expected": "Future",
+    "got": "Aorist",
+    "when": { "voice": "Passive" },
+    "hint_en": "θη + σ + primary passive ending = Future Passive (λυθήσομαι); Aorist Passive has θη without σ and secondary active endings (ἐλύθην).",
+    "hint_zh": "θη + σ + 主要被動詞尾是未來被動（λυθήσομαι）；不定過去被動只有 θη（無 σ）加次要主動詞尾（ἐλύθην）。",
+    "ref": "MOUNCE:ch24"
+  },
+  {
+    "lang": "grc",
+    "field": "tense",
+    "expected": "Aorist",
+    "got": "Future",
+    "when": { "voice": "Passive" },
+    "hint_en": "Aorist Passive uses augment + θη + secondary active endings (ἐλύθην) without the future σ.",
+    "hint_zh": "不定過去被動有前增 + θη + 次要主動詞尾（ἐλύθην），沒有未來式的 σ。",
+    "ref": "MOUNCE:ch24"
+  },
+  {
+    "lang": "grc",
+    "field": "tense",
+    "expected": "Imperfect",
+    "got": "Aorist",
+    "when": { "mood": "Indicative" },
+    "hint_en": "Imperfect is built on the Present stem with augment (ἔλυον); First Aorist uses σα (ἔλυσα) and Second Aorist changes the verbal stem (ἔλαβον vs ἐλάμβανον).",
+    "hint_zh": "未完成式以現在式詞幹加前增構成（ἔλυον）；第一不定過去有 σα（ἔλυσα），第二不定過去詞幹會改變（ἔλαβον 對比 ἐλάμβανον）。",
+    "ref": "MOUNCE:ch21"
+  },
+  {
+    "lang": "grc",
+    "field": "tense",
+    "expected": "Aorist",
+    "got": "Imperfect",
+    "when": { "mood": "Indicative" },
+    "hint_en": "Check the stem and tense formative: σα signals 1st Aorist; a shortened/altered stem with secondary endings signals 2nd Aorist rather than Imperfect.",
+    "hint_zh": "檢查詞幹與時態標記：σα 為第一不定過去；若詞幹縮短或改變配次要詞尾，則為第二不定過去而非未完成式。",
+    "ref": "MOUNCE:ch22"
+  },
+  {
+    "lang": "grc",
+    "field": "tense",
+    "expected": "Perfect",
+    "got": "Aorist",
+    "when": {},
+    "hint_en": "Perfect shows reduplication (λε-/γε-/πε-) + κα (active) or reduplication + primary middle/passive endings (λέλυμαι), rather than an augment.",
+    "hint_zh": "完成式特徵為重疊音節（λε-/γε-/πε-）加 κα（主動）或加主要中／被動詞尾（λέλυμαι），而非前增。",
+    "ref": "MOUNCE:ch25"
+  },
+  {
+    "lang": "grc",
+    "field": "mood",
+    "expected": "Subjunctive",
+    "got": "Indicative",
+    "when": {},
+    "hint_en": "Subjunctive lengthens the connecting vowel (ο→ω, ε→η), has no augment in the aorist, and frequently follows ἵνα, ἐάν, or ὅταν.",
+    "hint_zh": "假設語氣會將連接元音拉長（ο→ω, ε→η），不定過去沒有前增，常見於 ἵνα、ἐάν、ὅταν 之後。",
+    "ref": "MOUNCE:ch31"
+  },
+  {
+    "lang": "grc",
+    "field": "caseVal",
+    "expected": "Nominative",
+    "got": "Accusative",
+    "when": { "gender": "Neuter" },
+    "hint_en": "Neuter Nominative and Accusative are always identical in form (-ον / -α). Check the article, verb agreement, and clause role (subject vs direct object).",
+    "hint_zh": "中性主格與受格字形永遠相同（-ον / -α），須依冠詞、動詞人稱數一致與子句角色判斷主詞或受詞。",
+    "ref": "MOUNCE:ch6"
+  },
+  {
+    "lang": "grc",
+    "field": "caseVal",
+    "expected": "Accusative",
+    "got": "Nominative",
+    "when": { "gender": "Neuter" },
+    "hint_en": "Neuter Nominative and Accusative share the same ending (-ον / -α). If the clause already has a subject or a preposition taking Accusative, this is Accusative.",
+    "hint_zh": "中性主格與受格字尾相同（-ον / -α）。若子句已有主詞或前方有接受格的介系詞，則為受格。",
+    "ref": "MOUNCE:ch6"
+  },
+  {
+    "lang": "hbo",
+    "field": "binyan",
+    "expected": "q",
+    "got": "h",
+    "when": {},
+    "hint_en": "In hollow/weak roots, Qal forms can resemble Hiphil. Check for the Hiphil prefix vowel (patach under prefix preformative) and characteristic hireq-yod theme vowel.",
+    "hint_zh": "在中弱詞根中，Qal 與 Hiphil 容易混淆；Hiphil 的特徵是前綴下的 patach（a 音）及長 i（hireq-yod）主題元音。",
+    "ref": "PV:ch24"
+  },
+  {
+    "lang": "hbo",
+    "field": "binyan",
+    "expected": "p",
+    "got": "q",
+    "when": {},
+    "hint_en": "Piel is marked by a dagesh forte in the middle root consonant (unless guttural/resh) and a vocal shewa under the prefix in imperfect/participle (מְ־ / יְ־).",
+    "hint_zh": "Piel 的標誌是第二詞根輔音內的強點（喉音/ר 除外），以及未完成式／分詞前綴下的發音 shewa（מְ־ / יְ־）。",
+    "ref": "PV:ch26"
+  },
+  {
+    "lang": "hbo",
+    "field": "binyan",
+    "expected": "N",
+    "got": "q",
+    "when": {},
+    "hint_en": "Niphal perfect/participle starts with נִ־; Niphal imperfect shows hireq under the prefix, qamets under R1, and a dagesh forte in R1 (assimilated nun).",
+    "hint_zh": "Niphal 完成式／分詞以 נִ־ 開頭；未完成式前綴下為 hireq、第一詞根有強點（同化的 נ）及 qamets。",
+    "ref": "PV:ch25"
+  },
+  {
+    "lang": "hbo",
+    "field": "conj",
+    "expected": "w",
+    "got": "i",
+    "when": {},
+    "hint_en": "Wayyiqtol (waw-consecutive imperfect) has וַ + dagesh forte in the prefix consonant (e.g., וַיֹּאמֶר), unlike simple waw + yiqtol (וְיֹאמֶר).",
+    "hint_zh": "Wayyiqtol（連續 waw 未完成式）具 וַ 加前綴輔音強點（如 וַיֹּאמֶר），不同於一般連接詞加未完成式（וְיֹאמֶר）。",
+    "ref": "PV:ch17"
+  },
+  {
+    "lang": "hbo",
+    "field": "conj",
+    "expected": "j",
+    "got": "i",
+    "when": {},
+    "hint_en": "Jussive often appears clause-initial with a shortened vowel/form (e.g., יְהִי vs יִהְיֶה, יָשֹׁב vs יָשׁוּב) expressing a wish or command.",
+    "hint_zh": "祈使式（Jussive）常置於句首並呈縮短字形（如 יְהִי 對比 יִהְיֶה），表達命令或願望。",
+    "ref": "PV:ch18"
+  },
+  {
+    "lang": "hbo",
+    "field": "state",
+    "expected": "c",
+    "got": "a",
+    "when": {},
+    "hint_en": "Construct nouns never take the definite article, often shorten vowels, and change fem. sg. ־ָה → ־ַת or masc. pl. ־ִים → ־ֵי.",
+    "hint_zh": "附屬態（Construct）名詞不帶定冠詞、元音常縮短，陰性單數 ־ָה 變為 ־ַת，陽性複數 ־ִים 變為 ־ֵי。",
+    "ref": "PV:ch10"
+  }
+]

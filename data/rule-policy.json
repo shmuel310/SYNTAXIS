@@ -1,0 +1,146 @@
+{
+  "acc_direct_obj": {
+    "mode": "single",
+    "precision": 1,
+    "n": 3,
+    "lowEvidence": true
+  },
+  "acc_obj_prep": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "acc_with_inf_options": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "dat_bare_options": {
+    "mode": "single",
+    "precision": 0,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "dat_obj_prep": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "gen_obj_prep": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "heb_dep_gen_construct": {
+    "mode": "single",
+    "precision": 1,
+    "n": 3,
+    "lowEvidence": true
+  },
+  "heb_nom_construct": {
+    "mode": "single",
+    "precision": 0,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "heb_nom_obj": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "heb_nom_subject": {
+    "mode": "single",
+    "precision": 1,
+    "n": 3,
+    "lowEvidence": true
+  },
+  "heb_pred_verbless": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "heb_verb_inf_cs": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "heb_verb_qatal": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "heb_verb_volitional": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "heb_verb_wayyiqtol": {
+    "mode": "single",
+    "precision": 0.8333,
+    "n": 6,
+    "lowEvidence": false
+  },
+  "macula_acc_direct": {
+    "mode": "derived",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "macula_nom_predicate": {
+    "mode": "derived",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "macula_nom_subject": {
+    "mode": "derived",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "nom_clause_subject": {
+    "mode": "single",
+    "precision": 1,
+    "n": 3,
+    "lowEvidence": true
+  },
+  "nom_equative_predicate": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "nom_equative_subject": {
+    "mode": "single",
+    "precision": 1,
+    "n": 1,
+    "lowEvidence": true
+  },
+  "pro_personal_rule": {
+    "mode": "single",
+    "precision": 0,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "ptc_articular_subst": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  },
+  "subj_hina_clause": {
+    "mode": "single",
+    "precision": 1,
+    "n": 2,
+    "lowEvidence": true
+  }
+}

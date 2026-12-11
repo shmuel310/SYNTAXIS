@@ -1,0 +1,25 @@
+{
+  "id": "pratico-vanpelt-3",
+  "title": "Pratico & Van Pelt — Basics of Biblical Hebrew (3rd ed.)",
+  "titleZh": "Pratico & Van Pelt《聖經希伯來文基礎》（第三版）",
+  "lang": "hbo",
+  "chapters": [
+    { "n": 4, "title": "Hebrew Nouns", "features": [{ "pos": "N", "state": "a" }, { "pos": "N", "state": "" }] },
+    { "n": 5, "title": "Definite Article & Conjunction Waw", "features": [{ "pos": "T" }, { "pos": "C" }] },
+    { "n": 6, "title": "Prepositions", "features": [{ "pos": "R" }] },
+    { "n": 7, "title": "Adjectives", "features": [{ "pos": "A" }] },
+    { "n": 8, "title": "Pronouns", "features": [{ "pos": "P" }] },
+    { "n": 9, "title": "Pronominal Suffixes", "features": [{ "pos": "S" }, { "pos": "D" }] },
+    { "n": 10, "title": "Construct Chain", "features": [{ "pos": "N", "state": "c" }] },
+    { "n": 13, "title": "Qal Perfect", "features": [{ "pos": "V", "binyan": "q", "conj": "p" }] },
+    { "n": 15, "title": "Qal Imperfect", "features": [{ "pos": "V", "binyan": "q", "conj": "i" }] },
+    { "n": 17, "title": "Waw Consecutive (Wayyiqtol & Weqatal)", "features": [{ "pos": "V", "binyan": "q", "conj": "w" }] },
+    { "n": 18, "title": "Qal Imperative, Cohortative & Jussive", "features": [{ "pos": "V", "binyan": "q", "conj": "v" }, { "pos": "V", "binyan": "q", "conj": "h" }, { "pos": "V", "binyan": "q", "conj": "j" }] },
+    { "n": 20, "title": "Qal Infinitive Construct & Absolute", "features": [{ "pos": "V", "binyan": "q", "conj": "c" }, { "pos": "V", "binyan": "q", "conj": "a" }] },
+    { "n": 22, "title": "Qal Participle", "features": [{ "pos": "V", "binyan": "q", "conj": "r" }, { "pos": "V", "binyan": "q", "conj": "s" }] },
+    { "n": 25, "title": "Niphal Stem", "features": [{ "pos": "V", "binyan": "N", "conj": "*" }] },
+    { "n": 26, "title": "Piel Stem", "features": [{ "pos": "V", "binyan": "p", "conj": "*" }] },
+    { "n": 28, "title": "Pual & Hitpael Stems", "features": [{ "pos": "V", "binyan": "P", "conj": "*" }, { "pos": "V", "binyan": "t", "conj": "*" }] },
+    { "n": 31, "title": "Hiphil & Hophal Stems", "features": [{ "pos": "V", "binyan": "h", "conj": "*" }, { "pos": "V", "binyan": "H", "conj": "*" }] }
+  ]
+}

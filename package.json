@@ -1,0 +1,17 @@
+{
+  "name": "syntaxis",
+  "version": "2.0.0",
+  "description": "SYNTAXIS — Deterministic Biblical Hebrew & Koine Greek Morphosyntax Workbench",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "npx http-server .",
+    "refs": "node scripts/check-refs.mjs",
+    "eval": "node scripts/eval-gold.mjs",
+    "promote-gold": "node scripts/promote-gold.mjs",
+    "validate-curricula": "node scripts/validate-curricula.mjs"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "^0.9.12"
+  }
+}

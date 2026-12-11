@@ -1,0 +1,3816 @@
+{
+  "works": {
+    "WALLACE": {
+      "title": "Greek Grammar Beyond the Basics",
+      "author": "Wallace",
+      "edition": "1996"
+    },
+    "GD": {
+      "title": "Going Deeper with New Testament Greek",
+      "author": "Köstenberger, Merkle, Plummer",
+      "edition": "2nd, 2020"
+    },
+    "PORTER": {
+      "title": "Idioms of the Greek New Testament",
+      "author": "Porter",
+      "edition": "2nd, 1994"
+    },
+    "AC": {
+      "title": "A Guide to Biblical Hebrew Syntax",
+      "author": "Arnold & Choi",
+      "edition": "2nd, 2018"
+    },
+    "IBHS": {
+      "title": "An Introduction to Biblical Hebrew Syntax",
+      "author": "Waltke & O'Connor",
+      "edition": "1990"
+    },
+    "JM": {
+      "title": "A Grammar of Biblical Hebrew",
+      "author": "Joüon–Muraoka",
+      "edition": "2006"
+    },
+    "MOUNCE": {
+      "title": "Basics of Biblical Greek Grammar",
+      "author": "Mounce",
+      "edition": "4th, 2019"
+    },
+    "PV": {
+      "title": "Basics of Biblical Hebrew Grammar",
+      "author": "Pratico & Van Pelt",
+      "edition": "3rd, 2019"
+    }
+  },
+  "refs": {
+    "WALLACE:nom_subject": {
+      "work": "WALLACE",
+      "loc": "pp. 38-40",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_subject": {
+      "work": "GD",
+      "loc": "Ch. 2 (Nominative: Subject)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_subject": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_predicate": {
+      "work": "WALLACE",
+      "loc": "pp. 40-48",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_predicate": {
+      "work": "GD",
+      "loc": "Ch. 2 (Predicate Nominative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_predicate": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.2; Ch. 5 §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_apposition": {
+      "work": "WALLACE",
+      "loc": "pp. 48-49",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_apposition": {
+      "work": "GD",
+      "loc": "Ch. 2 (Apposition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_apposition": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_appellative": {
+      "work": "WALLACE",
+      "loc": "pp. 49-50",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_appellative": {
+      "work": "GD",
+      "loc": "Ch. 2 (Nominative of Appellation)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_appellative": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_absolute": {
+      "work": "WALLACE",
+      "loc": "pp. 50-51",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_absolute": {
+      "work": "GD",
+      "loc": "Ch. 2 (Independent Nominative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_absolute": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_pendent": {
+      "work": "WALLACE",
+      "loc": "pp. 51-53",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_pendent": {
+      "work": "GD",
+      "loc": "Ch. 2 (Pendent Nominative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_pendent": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_parenthetic": {
+      "work": "WALLACE",
+      "loc": "pp. 53-54",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_parenthetic": {
+      "work": "GD",
+      "loc": "Ch. 2 (Independent Nominative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_parenthetic": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_vocative": {
+      "work": "WALLACE",
+      "loc": "pp. 56-59",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_vocative": {
+      "work": "GD",
+      "loc": "Ch. 2 (Nominative for Vocative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_vocative": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:nom_exclamation": {
+      "work": "WALLACE",
+      "loc": "pp. 59-60",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:nom_exclamation": {
+      "work": "GD",
+      "loc": "Ch. 2 (Independent Nominative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:nom_exclamation": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.1.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:voc_simple": {
+      "work": "WALLACE",
+      "loc": "pp. 67-68",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:voc_simple": {
+      "work": "GD",
+      "loc": "Ch. 2 (Vocative: Simple Address)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:voc_simple": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:voc_emphatic": {
+      "work": "WALLACE",
+      "loc": "pp. 68-70",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:voc_emphatic": {
+      "work": "GD",
+      "loc": "Ch. 2 (Vocative: Emphatic Address)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:voc_emphatic": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:voc_exclamation": {
+      "work": "WALLACE",
+      "loc": "pp. 70-71",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:voc_exclamation": {
+      "work": "GD",
+      "loc": "Ch. 2 (Vocative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:voc_exclamation": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_descriptive": {
+      "work": "WALLACE",
+      "loc": "pp. 79-81",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_descriptive": {
+      "work": "GD",
+      "loc": "Ch. 3 (Descriptive Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_descriptive": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_possessive": {
+      "work": "WALLACE",
+      "loc": "pp. 81-83",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_possessive": {
+      "work": "GD",
+      "loc": "Ch. 3 (Possessive Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_possessive": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_relationship": {
+      "work": "WALLACE",
+      "loc": "pp. 83-84",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_relationship": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Relationship)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_relationship": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_partitive": {
+      "work": "WALLACE",
+      "loc": "pp. 84-86",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_partitive": {
+      "work": "GD",
+      "loc": "Ch. 3 (Partitive Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_partitive": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_attributive": {
+      "work": "WALLACE",
+      "loc": "pp. 86-88",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_attributive": {
+      "work": "GD",
+      "loc": "Ch. 3 (Attributive Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_attributive": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_attributed": {
+      "work": "WALLACE",
+      "loc": "pp. 89-91",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_attributed": {
+      "work": "GD",
+      "loc": "Ch. 3 (Attributed Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_attributed": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_content": {
+      "work": "WALLACE",
+      "loc": "pp. 92-94",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_content": {
+      "work": "GD",
+      "loc": "Ch. 3 (Content / Material)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_content": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_apposition": {
+      "work": "WALLACE",
+      "loc": "pp. 95-100",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_apposition": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Apposition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_apposition": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_place": {
+      "work": "WALLACE",
+      "loc": "pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_place": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Place)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_place": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_time": {
+      "work": "WALLACE",
+      "loc": "pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_time": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Time)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_time": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_source": {
+      "work": "WALLACE",
+      "loc": "pp. 109-110",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_source": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Source)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_source": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_separation": {
+      "work": "WALLACE",
+      "loc": "pp. 107-109",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_separation": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Separation)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_separation": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_subjective": {
+      "work": "WALLACE",
+      "loc": "pp. 113-116",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_subjective": {
+      "work": "GD",
+      "loc": "Ch. 3 (Subjective Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_subjective": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_objective": {
+      "work": "WALLACE",
+      "loc": "pp. 116-119",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_objective": {
+      "work": "GD",
+      "loc": "Ch. 3 (Objective Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_objective": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_plenary": {
+      "work": "WALLACE",
+      "loc": "pp. 119-121",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_plenary": {
+      "work": "GD",
+      "loc": "Ch. 3 (Plenary Genitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_plenary": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.5-6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_agency": {
+      "work": "WALLACE",
+      "loc": "pp. 125-127",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_agency": {
+      "work": "GD",
+      "loc": "Ch. 3 (Agency / Means)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_agency": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.5.3, §4.18.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_comparison": {
+      "work": "WALLACE",
+      "loc": "pp. 111-112",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_comparison": {
+      "work": "GD",
+      "loc": "Ch. 3 (Genitive of Comparison)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_comparison": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.8",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_direct_obj": {
+      "work": "WALLACE",
+      "loc": "pp. 131-133",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_direct_obj": {
+      "work": "GD",
+      "loc": "Ch. 3 (Direct Object)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_direct_obj": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.4.10",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_prep": {
+      "work": "WALLACE",
+      "loc": "pp. 134-136, 355-389",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_prep": {
+      "work": "GD",
+      "loc": "Ch. 3 & Ch. 12 (Prepositions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_prep": {
+      "work": "PORTER",
+      "loc": "Ch. 9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:gen_absolute": {
+      "work": "WALLACE",
+      "loc": "pp. 134, 654-655",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:gen_absolute": {
+      "work": "GD",
+      "loc": "Ch. 3 & Ch. 10 (Genitive Absolute)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:gen_absolute": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_indirect": {
+      "work": "WALLACE",
+      "loc": "pp. 140-141",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_indirect": {
+      "work": "GD",
+      "loc": "Ch. 4 (Indirect Object)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_indirect": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_advantage": {
+      "work": "WALLACE",
+      "loc": "pp. 142-144",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_advantage": {
+      "work": "GD",
+      "loc": "Ch. 4 (Advantage / Disadvantage)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_advantage": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_reference": {
+      "work": "WALLACE",
+      "loc": "pp. 144-146",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_reference": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Reference)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_reference": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_possession": {
+      "work": "WALLACE",
+      "loc": "pp. 149-150",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_possession": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Possession)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_possession": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_sphere": {
+      "work": "WALLACE",
+      "loc": "pp. 153-155",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_sphere": {
+      "work": "GD",
+      "loc": "Ch. 4 (Sphere / Place)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_sphere": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.1, §2.5.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_time": {
+      "work": "WALLACE",
+      "loc": "pp. 155-157",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_time": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Time)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_time": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_association": {
+      "work": "WALLACE",
+      "loc": "pp. 159-161",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_association": {
+      "work": "GD",
+      "loc": "Ch. 4 (Association)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_association": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_manner": {
+      "work": "WALLACE",
+      "loc": "pp. 161-162",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_manner": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Manner)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_manner": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_means": {
+      "work": "WALLACE",
+      "loc": "pp. 162-163",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_means": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Means)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_means": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_agency": {
+      "work": "WALLACE",
+      "loc": "pp. 163-166",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_agency": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Agency)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_agency": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_cause": {
+      "work": "WALLACE",
+      "loc": "pp. 166-167",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_cause": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Cause)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_cause": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_direct_obj": {
+      "work": "WALLACE",
+      "loc": "pp. 171-172",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_direct_obj": {
+      "work": "GD",
+      "loc": "Ch. 4 (Direct Object)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_direct_obj": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_apposition": {
+      "work": "WALLACE",
+      "loc": "pp. 173",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_apposition": {
+      "work": "GD",
+      "loc": "Ch. 4 (Dative of Apposition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_apposition": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:dat_prep": {
+      "work": "WALLACE",
+      "loc": "pp. 173-175, 355-389",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:dat_prep": {
+      "work": "GD",
+      "loc": "Ch. 4 & Ch. 12 (Prepositions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:dat_prep": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.8",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_direct": {
+      "work": "WALLACE",
+      "loc": "pp. 179-181",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_direct": {
+      "work": "GD",
+      "loc": "Ch. 2 (Direct Object)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_direct": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_double": {
+      "work": "WALLACE",
+      "loc": "pp. 181-189",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_double": {
+      "work": "GD",
+      "loc": "Ch. 2 (Double Accusative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_double": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_subject_inf": {
+      "work": "WALLACE",
+      "loc": "pp. 191-193",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_subject_inf": {
+      "work": "GD",
+      "loc": "Ch. 2 & Ch. 11 (Subject of Infinitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_subject_inf": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3.3; Ch. 11",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_cognate": {
+      "work": "WALLACE",
+      "loc": "pp. 189-191",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_cognate": {
+      "work": "GD",
+      "loc": "Ch. 2 (Cognate Accusative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_cognate": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_extent": {
+      "work": "WALLACE",
+      "loc": "pp. 201-203",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_extent": {
+      "work": "GD",
+      "loc": "Ch. 2 (Extent of Time/Space)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_extent": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_manner": {
+      "work": "WALLACE",
+      "loc": "pp. 200-204",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_manner": {
+      "work": "GD",
+      "loc": "Ch. 2 (Adverbial / Respect)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_manner": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_apposition": {
+      "work": "WALLACE",
+      "loc": "pp. 198-199",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_apposition": {
+      "work": "GD",
+      "loc": "Ch. 2 (Apposition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_apposition": {
+      "work": "PORTER",
+      "loc": "Ch. 4 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:acc_prep": {
+      "work": "WALLACE",
+      "loc": "pp. 204-205, 355-389",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:acc_prep": {
+      "work": "GD",
+      "loc": "Ch. 2 & Ch. 12 (Prepositions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:acc_prep": {
+      "work": "PORTER",
+      "loc": "Ch. 9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_individual": {
+      "work": "WALLACE",
+      "loc": "pp. 216-217",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_individual": {
+      "work": "GD",
+      "loc": "Ch. 5 (Individualizing Article)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_individual": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_anaphoric": {
+      "work": "WALLACE",
+      "loc": "pp. 217-220",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_anaphoric": {
+      "work": "GD",
+      "loc": "Ch. 5 (Anaphoric Article)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_anaphoric": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_par_excellence": {
+      "work": "WALLACE",
+      "loc": "pp. 222-223",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_par_excellence": {
+      "work": "GD",
+      "loc": "Ch. 5 (Par Excellence)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_par_excellence": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_monadic": {
+      "work": "WALLACE",
+      "loc": "pp. 223-224",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_monadic": {
+      "work": "GD",
+      "loc": "Ch. 5 (Monadic Article)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_monadic": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_substantiver": {
+      "work": "WALLACE",
+      "loc": "pp. 231-238",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_substantiver": {
+      "work": "GD",
+      "loc": "Ch. 5 (Substantiver)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_substantiver": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §2.1-2.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_sharp": {
+      "work": "WALLACE",
+      "loc": "pp. 270-290",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_sharp": {
+      "work": "GD",
+      "loc": "Ch. 5 (Granville Sharp)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_sharp": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §2.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_possessive": {
+      "work": "WALLACE",
+      "loc": "pp. 215-216",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_possessive": {
+      "work": "GD",
+      "loc": "Ch. 5 (Possessive Article)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_possessive": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:art_generic": {
+      "work": "WALLACE",
+      "loc": "pp. 227-228",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:art_generic": {
+      "work": "GD",
+      "loc": "Ch. 5 (Generic Article)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:art_generic": {
+      "work": "PORTER",
+      "loc": "Ch. 5 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adj_attributive": {
+      "work": "WALLACE",
+      "loc": "pp. 305-306",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adj_attributive": {
+      "work": "GD",
+      "loc": "Ch. 5 (Attributive Position)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adj_attributive": {
+      "work": "PORTER",
+      "loc": "Ch. 6 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adj_predicate": {
+      "work": "WALLACE",
+      "loc": "pp. 306-308",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adj_predicate": {
+      "work": "GD",
+      "loc": "Ch. 5 (Predicate Position)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adj_predicate": {
+      "work": "PORTER",
+      "loc": "Ch. 6 §1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adj_substantival": {
+      "work": "WALLACE",
+      "loc": "pp. 294-296",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adj_substantival": {
+      "work": "GD",
+      "loc": "Ch. 5 (Substantival Use)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adj_substantival": {
+      "work": "PORTER",
+      "loc": "Ch. 6 §1.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adj_adverbial": {
+      "work": "WALLACE",
+      "loc": "pp. 296-297",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adj_adverbial": {
+      "work": "GD",
+      "loc": "Ch. 5 (Adverbial Adjective)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adj_adverbial": {
+      "work": "PORTER",
+      "loc": "Ch. 6 §1.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adj_comparative": {
+      "work": "WALLACE",
+      "loc": "pp. 298-303",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adj_comparative": {
+      "work": "GD",
+      "loc": "Ch. 5 (Degrees of Comparison)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adj_comparative": {
+      "work": "PORTER",
+      "loc": "Ch. 6 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_personal": {
+      "work": "WALLACE",
+      "loc": "pp. 320-324",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_personal": {
+      "work": "GD",
+      "loc": "Ch. 12 (Personal Pronouns)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_personal": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_relative": {
+      "work": "WALLACE",
+      "loc": "pp. 335-343",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_relative": {
+      "work": "GD",
+      "loc": "Ch. 12 (Relative Pronouns)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_relative": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.4; Ch. 15",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_demonstrative": {
+      "work": "WALLACE",
+      "loc": "pp. 325-335",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_demonstrative": {
+      "work": "GD",
+      "loc": "Ch. 12 (Demonstratives)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_demonstrative": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_intensive": {
+      "work": "WALLACE",
+      "loc": "pp. 348-350",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_intensive": {
+      "work": "GD",
+      "loc": "Ch. 12 (Uses of αὐτός)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_intensive": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_identical": {
+      "work": "WALLACE",
+      "loc": "pp. 350",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_identical": {
+      "work": "GD",
+      "loc": "Ch. 12 (Uses of αὐτός)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_identical": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_reflexive": {
+      "work": "WALLACE",
+      "loc": "pp. 350-352",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_reflexive": {
+      "work": "GD",
+      "loc": "Ch. 12 (Reflexive / Reciprocal)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_reflexive": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.5-2.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:pro_interrogative": {
+      "work": "WALLACE",
+      "loc": "pp. 343-348",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:pro_interrogative": {
+      "work": "GD",
+      "loc": "Ch. 12 (Interrogative / Indefinite)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:pro_interrogative": {
+      "work": "PORTER",
+      "loc": "Ch. 8 §2.7-2.8",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_spatial": {
+      "work": "WALLACE",
+      "loc": "pp. 357-385",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_spatial": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_spatial": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_temporal": {
+      "work": "WALLACE",
+      "loc": "pp. 357-385",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_temporal": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_temporal": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_means": {
+      "work": "WALLACE",
+      "loc": "pp. 368-375",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_means": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions: Agency/Means)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_means": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.5.3, §4.8.5, §4.18.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_purpose": {
+      "work": "WALLACE",
+      "loc": "pp. 369-371",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_purpose": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions: εἰς)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_purpose": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_standard": {
+      "work": "WALLACE",
+      "loc": "pp. 377",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_standard": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions: κατά)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_standard": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.10",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_causal": {
+      "work": "WALLACE",
+      "loc": "pp. 368-369",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_causal": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions: διά)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_causal": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prep_advantage": {
+      "work": "WALLACE",
+      "loc": "pp. 383-389",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prep_advantage": {
+      "work": "GD",
+      "loc": "Ch. 12 (Prepositions: ὑπέρ)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prep_advantage": {
+      "work": "PORTER",
+      "loc": "Ch. 9 §4.17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_connective": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (καί)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_connective": {
+      "work": "GD",
+      "loc": "Ch. 12 (Coordinate Conjunctions)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_connective": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_epexegetical": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (καί)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_epexegetical": {
+      "work": "GD",
+      "loc": "Ch. 12 (Epexegetical / Ascensive καί)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_epexegetical": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.17; Runge p. 272",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_adversative": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (δέ, ἀλλά)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_adversative": {
+      "work": "GD",
+      "loc": "Ch. 12 (Adversative / Continuative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_adversative": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.1, §2.7",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_causal": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (γάρ, ὅτι)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_causal": {
+      "work": "GD",
+      "loc": "Ch. 12 (Causal / Explanatory)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_causal": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_inferential": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (οὖν)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_inferential": {
+      "work": "GD",
+      "loc": "Ch. 12 (Inferential)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_inferential": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.26; Runge p. 31",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_purpose": {
+      "work": "WALLACE",
+      "loc": "Part III: Clauses (ἵνα)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_purpose": {
+      "work": "GD",
+      "loc": "Ch. 12 & Ch. 13 (ἵνα Clauses)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_purpose": {
+      "work": "PORTER",
+      "loc": "Ch. 14 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_conditional": {
+      "work": "WALLACE",
+      "loc": "Part III: Conditional Sentences",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_conditional": {
+      "work": "GD",
+      "loc": "Ch. 13 (Conditional Sentences)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_conditional": {
+      "work": "PORTER",
+      "loc": "Ch. 16",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:conj_content": {
+      "work": "WALLACE",
+      "loc": "Part III: Conjunctions (ὅτι)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:conj_content": {
+      "work": "GD",
+      "loc": "Ch. 12 & Ch. 13 (ὅτι Clauses)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:conj_content": {
+      "work": "PORTER",
+      "loc": "Ch. 14 §3; Ch. 17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:prt_affirmation": {
+      "work": "WALLACE",
+      "loc": "Part III: Particles",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:prt_affirmation": {
+      "work": "GD",
+      "loc": "Ch. 12 (Particles)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:prt_affirmation": {
+      "work": "PORTER",
+      "loc": "Ch. 12 §2.2, §2.22",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:adv_modifier": {
+      "work": "WALLACE",
+      "loc": "Part III: Negatives & Adverbs",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:adv_modifier": {
+      "work": "GD",
+      "loc": "Ch. 12 (Adverbs & Negatives)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:adv_modifier": {
+      "work": "PORTER",
+      "loc": "Ch. 7; Ch. 19",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_pres_prog": {
+      "work": "WALLACE",
+      "loc": "pp. 518-521",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_pres_prog": {
+      "work": "GD",
+      "loc": "Ch. 8 (Present: Progressive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_pres_prog": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_pres_iter": {
+      "work": "WALLACE",
+      "loc": "pp. 521-525",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_pres_iter": {
+      "work": "GD",
+      "loc": "Ch. 8 (Present: Customary / Gnomic)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_pres_iter": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_pres_hist": {
+      "work": "WALLACE",
+      "loc": "pp. 526-532",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_pres_hist": {
+      "work": "GD",
+      "loc": "Ch. 8 (Historical Present)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_pres_hist": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_impf_prog": {
+      "work": "WALLACE",
+      "loc": "pp. 540-544",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_impf_prog": {
+      "work": "GD",
+      "loc": "Ch. 8 (Imperfect: Progressive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_impf_prog": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_impf_incept": {
+      "work": "WALLACE",
+      "loc": "pp. 544-553",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_impf_incept": {
+      "work": "GD",
+      "loc": "Ch. 8 (Imperfect: Inceptive/Iterative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_impf_incept": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_aor_const": {
+      "work": "WALLACE",
+      "loc": "pp. 557-558",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_aor_const": {
+      "work": "GD",
+      "loc": "Ch. 9 (Constative Aorist)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_aor_const": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_aor_ingr": {
+      "work": "WALLACE",
+      "loc": "pp. 558-559",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_aor_ingr": {
+      "work": "GD",
+      "loc": "Ch. 9 (Ingressive Aorist)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_aor_ingr": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_aor_cons": {
+      "work": "WALLACE",
+      "loc": "pp. 559-560",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_aor_cons": {
+      "work": "GD",
+      "loc": "Ch. 9 (Consummative Aorist)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_aor_cons": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_aor_epist": {
+      "work": "WALLACE",
+      "loc": "pp. 562-563",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_aor_epist": {
+      "work": "GD",
+      "loc": "Ch. 9 (Epistolary / Gnomic Aorist)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_aor_epist": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_fut_pred": {
+      "work": "WALLACE",
+      "loc": "pp. 568-569",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_fut_pred": {
+      "work": "GD",
+      "loc": "Ch. 8 (Predictive Future)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_fut_pred": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_fut_imp": {
+      "work": "WALLACE",
+      "loc": "pp. 569-571",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_fut_imp": {
+      "work": "GD",
+      "loc": "Ch. 8 (Imperatival Future)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_fut_imp": {
+      "work": "PORTER",
+      "loc": "Ch. 19 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_perf_int": {
+      "work": "WALLACE",
+      "loc": "pp. 573-578",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_perf_int": {
+      "work": "GD",
+      "loc": "Ch. 9 (Perfect Indicative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_perf_int": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ind_plup_int": {
+      "work": "WALLACE",
+      "loc": "pp. 583-586",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ind_plup_int": {
+      "work": "GD",
+      "loc": "Ch. 9 (Pluperfect Indicative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ind_plup_int": {
+      "work": "PORTER",
+      "loc": "Ch. 1 §2.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_hort": {
+      "work": "WALLACE",
+      "loc": "pp. 464-465",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_hort": {
+      "work": "GD",
+      "loc": "Ch. 6 (Hortatory Subjunctive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_hort": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.2.3; Ch. 13 §1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_delib": {
+      "work": "WALLACE",
+      "loc": "pp. 465-466",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_delib": {
+      "work": "GD",
+      "loc": "Ch. 6 (Deliberative Subjunctive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_delib": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_prohib": {
+      "work": "WALLACE",
+      "loc": "pp. 468-469",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_prohib": {
+      "work": "GD",
+      "loc": "Ch. 6 (Prohibition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_prohib": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.2.2; Ch. 13 §1.1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_emph_neg": {
+      "work": "WALLACE",
+      "loc": "pp. 468",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_emph_neg": {
+      "work": "GD",
+      "loc": "Ch. 6 (Emphatic Negation)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_emph_neg": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.2.4; Ch. 19 §2.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_purpose": {
+      "work": "WALLACE",
+      "loc": "pp. 471-476",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_purpose": {
+      "work": "GD",
+      "loc": "Ch. 6 & Ch. 13 (Subjunctive in Dependent Clauses)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_purpose": {
+      "work": "PORTER",
+      "loc": "Ch. 14 §2.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:subj_cond": {
+      "work": "WALLACE",
+      "loc": "pp. 476-479",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:subj_cond": {
+      "work": "GD",
+      "loc": "Ch. 6 & Ch. 13 (3rd Class Condition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:subj_cond": {
+      "work": "PORTER",
+      "loc": "Ch. 16; Ch. 14",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:imp_command": {
+      "work": "WALLACE",
+      "loc": "pp. 485-487",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:imp_command": {
+      "work": "GD",
+      "loc": "Ch. 6 (Imperative of Command)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:imp_command": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.1; Ch. 13 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:imp_prohib": {
+      "work": "WALLACE",
+      "loc": "pp. 487-489",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:imp_prohib": {
+      "work": "GD",
+      "loc": "Ch. 6 (Prohibition)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:imp_prohib": {
+      "work": "PORTER",
+      "loc": "Ch. 13 §1.1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:imp_entreaty": {
+      "work": "WALLACE",
+      "loc": "pp. 487-488",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:imp_entreaty": {
+      "work": "GD",
+      "loc": "Ch. 6 (Entreaty / Request)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:imp_entreaty": {
+      "work": "PORTER",
+      "loc": "Ch. 13 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:imp_permissive": {
+      "work": "WALLACE",
+      "loc": "pp. 489-490",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:imp_permissive": {
+      "work": "GD",
+      "loc": "Ch. 6 (Permissive Imperative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:imp_permissive": {
+      "work": "PORTER",
+      "loc": "Ch. 13 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:opt_voluntative": {
+      "work": "WALLACE",
+      "loc": "pp. 481-483",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:opt_voluntative": {
+      "work": "GD",
+      "loc": "Ch. 6 (Optative: Voluntative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:opt_voluntative": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.3; Ch. 13 §1.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:opt_potential": {
+      "work": "WALLACE",
+      "loc": "pp. 483-484",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:opt_potential": {
+      "work": "GD",
+      "loc": "Ch. 6 (Optative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:opt_potential": {
+      "work": "PORTER",
+      "loc": "Ch. 2 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_attrib": {
+      "work": "WALLACE",
+      "loc": "pp. 617-619",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_attrib": {
+      "work": "GD",
+      "loc": "Ch. 10 (Attributive Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_attrib": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_subst": {
+      "work": "WALLACE",
+      "loc": "pp. 619-621",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_subst": {
+      "work": "GD",
+      "loc": "Ch. 10 (Substantival Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_subst": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_temporal": {
+      "work": "WALLACE",
+      "loc": "pp. 623-625",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_temporal": {
+      "work": "GD",
+      "loc": "Ch. 10 (Temporal Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_temporal": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_manner": {
+      "work": "WALLACE",
+      "loc": "pp. 627-628",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_manner": {
+      "work": "GD",
+      "loc": "Ch. 10 (Participle of Manner)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_manner": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_means": {
+      "work": "WALLACE",
+      "loc": "pp. 628-630",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_means": {
+      "work": "GD",
+      "loc": "Ch. 10 (Participle of Means)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_means": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_cause": {
+      "work": "WALLACE",
+      "loc": "pp. 631-632",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_cause": {
+      "work": "GD",
+      "loc": "Ch. 10 (Causal Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_cause": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_condition": {
+      "work": "WALLACE",
+      "loc": "pp. 632-634",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_condition": {
+      "work": "GD",
+      "loc": "Ch. 10 (Conditional Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_condition": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_concession": {
+      "work": "WALLACE",
+      "loc": "pp. 634-635",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_concession": {
+      "work": "GD",
+      "loc": "Ch. 10 (Concessive Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_concession": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_purpose": {
+      "work": "WALLACE",
+      "loc": "pp. 635-637",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_purpose": {
+      "work": "GD",
+      "loc": "Ch. 10 (Purpose Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_purpose": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_result": {
+      "work": "WALLACE",
+      "loc": "pp. 637-639",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_result": {
+      "work": "GD",
+      "loc": "Ch. 10 (Result Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_result": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_attendant": {
+      "work": "WALLACE",
+      "loc": "pp. 640-645",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_attendant": {
+      "work": "GD",
+      "loc": "Ch. 10 (Attendant Circumstance)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_attendant": {
+      "work": "PORTER",
+      "loc": "Campbell Ch. 10",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_periphrastic": {
+      "work": "WALLACE",
+      "loc": "pp. 647-649",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_periphrastic": {
+      "work": "GD",
+      "loc": "Ch. 10 (Periphrastic Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_periphrastic": {
+      "work": "PORTER",
+      "loc": "Porter Glossary; Campbell Ch. 10",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_imperatival": {
+      "work": "WALLACE",
+      "loc": "pp. 650-652",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_imperatival": {
+      "work": "GD",
+      "loc": "Ch. 10 (Imperatival Participle)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_imperatival": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:ptc_gen_abs": {
+      "work": "WALLACE",
+      "loc": "pp. 654-655",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:ptc_gen_abs": {
+      "work": "GD",
+      "loc": "Ch. 10 (Genitive Absolute)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:ptc_gen_abs": {
+      "work": "PORTER",
+      "loc": "Ch. 10 §2; Runge Ch. 12",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_purpose": {
+      "work": "WALLACE",
+      "loc": "pp. 590-592",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_purpose": {
+      "work": "GD",
+      "loc": "Ch. 11 (Infinitive of Purpose)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_purpose": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_result": {
+      "work": "WALLACE",
+      "loc": "pp. 592-594",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_result": {
+      "work": "GD",
+      "loc": "Ch. 11 (Infinitive of Result)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_result": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §2; Ch. 14 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_temporal": {
+      "work": "WALLACE",
+      "loc": "pp. 594-596",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_temporal": {
+      "work": "GD",
+      "loc": "Ch. 11 (Temporal Infinitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_temporal": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_cause": {
+      "work": "WALLACE",
+      "loc": "pp. 596-597",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_cause": {
+      "work": "GD",
+      "loc": "Ch. 11 (Causal Infinitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_cause": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_complementary": {
+      "work": "WALLACE",
+      "loc": "pp. 598-599",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_complementary": {
+      "work": "GD",
+      "loc": "Ch. 11 (Complementary Infinitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_complementary": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §1.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_subst_subj": {
+      "work": "WALLACE",
+      "loc": "pp. 600-602",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_subst_subj": {
+      "work": "GD",
+      "loc": "Ch. 11 (Subject Infinitive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_subst_subj": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_subst_obj": {
+      "work": "WALLACE",
+      "loc": "pp. 603-605",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_subst_obj": {
+      "work": "GD",
+      "loc": "Ch. 11 (Object / Indirect Discourse)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_subst_obj": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §1.2; Ch. 17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:inf_epexegetical": {
+      "work": "WALLACE",
+      "loc": "pp. 607-609",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:inf_epexegetical": {
+      "work": "GD",
+      "loc": "Ch. 11 (Epexegetical / Appositional)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:inf_epexegetical": {
+      "work": "PORTER",
+      "loc": "Ch. 11 §1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_0": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 49-51",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_0": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.1.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_1": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 48-49",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_1_1": {
+      "work": "GD",
+      "loc": "Ch. 2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_2": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 81-84, 113-116",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_2": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.3, §2.4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_3": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 95-100",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_3": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_4": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 294-296, 305-306",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_4": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 6 §1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_5": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 173, 294-296",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_1_5": {
+      "work": "GD",
+      "loc": "Ch. 4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_6": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 79-86",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_6": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_7": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_7": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_8": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_8": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_9": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_9": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_10": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_10": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_1_11": {
+      "work": "GD",
+      "loc": "Ch. 12",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_11": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 12 §2.17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_1_12": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 122-124",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_1_12": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.9",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_0": {
+      "work": "WALLACE",
+      "loc": "GGBB p. 377",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_0": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 9 §4.10",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_1": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 204-205",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_2_1": {
+      "work": "GD",
+      "loc": "Ch. 2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_2": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 113-116",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_2": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_3": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 95-100",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_3": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_4": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 372-375",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_4": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 9 §4.8.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_5": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 162-163, 173-175",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_5": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_6": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 113-116, 125-127",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_6": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_7": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 369-371",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_7": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 9 §4.6",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_8": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 204-205",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_2_8": {
+      "work": "GD",
+      "loc": "Ch. 2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_2_9": {
+      "work": "GD",
+      "loc": "Ch. 12",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_9": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 12 §2.17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_10": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 204-205",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_2_10": {
+      "work": "GD",
+      "loc": "Ch. 2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_11": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 92-94, 116-119",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_11": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_12": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 81-83, 113-119",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_12": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_13": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 95-100",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_13": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.4.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_14": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 38-40",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_14": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_15": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 140-144",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_15": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.5.2",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "GD:cur_60_1_2_16": {
+      "work": "GD",
+      "loc": "Ch. 12",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_16": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 12 §2.17",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_17": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 38-40",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_17": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_60_1_2_18": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 481-483",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_60_1_2_18": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 2 §2.3, Ch. 13 §1.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_43_1_1_2": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 540-544",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_43_1_1_2": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 1 §2.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_43_1_1_4": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 38-40",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_43_1_1_4": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_43_1_1_13": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 256-269",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_43_1_1_13": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 5 §1.2.1, §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_43_1_1_16": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 42-45",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_43_1_1_16": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 5 §2.5",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_49_2_8_2": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 162-163",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_49_2_8_2": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 4 §2.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_49_2_8_4": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 647-649",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "WALLACE:cur_49_2_8_6": {
+      "work": "WALLACE",
+      "loc": "GGBB pp. 134-136, 368-369",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PORTER:cur_49_2_8_6": {
+      "work": "PORTER",
+      "loc": "Idioms Ch. 9 §4.5.3",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_wayyiqtol_nar": {
+      "work": "AC",
+      "loc": "§3.5.1 · IBHS §33.2 · JM §118c",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_wayyiqtol_frame": {
+      "work": "AC",
+      "loc": "§3.5.1.c · IBHS §33.2.5 · JM §118k",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_qatal_perf": {
+      "work": "AC",
+      "loc": "§3.2.1 · IBHS §30.5 · JM §112a",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_qatal_stative": {
+      "work": "AC",
+      "loc": "§3.2.1.b · IBHS §30.5.3 · JM §112a",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_yiqtol_impf": {
+      "work": "AC",
+      "loc": "§3.2.2 · IBHS §31.3–4 · JM §113b–m",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_weqatal": {
+      "work": "AC",
+      "loc": "§3.5.2 · IBHS §32.2 · JM §119",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_volitional": {
+      "work": "AC",
+      "loc": "§3.3 · IBHS §34.2–5 · JM §114",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_inf_cs_purpose": {
+      "work": "AC",
+      "loc": "§3.4.1.b · IBHS §36.2.3d · JM §124l",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_inf_cs_temp": {
+      "work": "AC",
+      "loc": "§3.4.1.c · IBHS §36.2.2 · JM §124s",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_inf_abs": {
+      "work": "AC",
+      "loc": "§3.4.2.a · IBHS §35.3.1 · JM §123e",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_ptc_pred": {
+      "work": "AC",
+      "loc": "§3.4.3.c · IBHS §37.6 · JM §121c",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:verb_ptc_subst": {
+      "work": "AC",
+      "loc": "§3.4.3.b · IBHS §37.5 · JM §121b",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_cs_poss": {
+      "work": "AC",
+      "loc": "§2.2.2 · IBHS §9.5.1 · JM §129d",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_cs_loc": {
+      "work": "AC",
+      "loc": "§2.2.7 · IBHS §9.5.2 · JM §129f",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_cs_attrib": {
+      "work": "AC",
+      "loc": "§2.2.6 · IBHS §9.5.3 · JM §129f",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_cs_subj_obj": {
+      "work": "AC",
+      "loc": "§2.2.3–4 · IBHS §9.5.1 · JM §129e",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_subject": {
+      "work": "AC",
+      "loc": "§2.1.1 · IBHS §8.3 · JM §154",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_predicate": {
+      "work": "AC",
+      "loc": "§5.1.1",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "IBHS:nom_predicate": {
+      "work": "IBHS",
+      "loc": "§8.4",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "JM:nom_predicate": {
+      "work": "JM",
+      "loc": "§154",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_obj_et": {
+      "work": "AC",
+      "loc": "§2.3.1 · IBHS §10.2.1 · JM §125",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_adv_acc": {
+      "work": "AC",
+      "loc": "§2.3.2 · IBHS §10.2.2 · JM §126",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:nom_vocative": {
+      "work": "AC",
+      "loc": "§2.1.3 · IBHS §13.5.2 · JM §137g",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:prep_b_loc_temp": {
+      "work": "AC",
+      "loc": "§4.1.5 · IBHS §11.2.5 · JM §133c",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:prep_l_dat": {
+      "work": "AC",
+      "loc": "§4.1.10 · IBHS §11.2.10 · JM §133d",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:prep_min_sep": {
+      "work": "AC",
+      "loc": "§4.1.11 · IBHS §11.2.11 · JM §133e",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:part_ki": {
+      "work": "AC",
+      "loc": "§4.3.4 · IBHS §38.4 · JM §157c, §170",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:part_asher": {
+      "work": "AC",
+      "loc": "§4.5.2 · IBHS §19.3 · JM §158",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:conj_disj_waw": {
+      "work": "AC",
+      "loc": "§4.3.3.b · IBHS §39.2.3 · JM §155nb",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "AC:clause_verbless": {
+      "work": "AC",
+      "loc": "§5.1.1 · IBHS §8.4 · JM §154",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch16": {
+      "work": "MOUNCE",
+      "loc": "Ch. 16 (Present Active Indicative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch21": {
+      "work": "MOUNCE",
+      "loc": "Ch. 21 (Imperfect Indicative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch22": {
+      "work": "MOUNCE",
+      "loc": "Ch. 22 (Second Aorist)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch23": {
+      "work": "MOUNCE",
+      "loc": "Ch. 23 (First Aorist & Future Passive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch24": {
+      "work": "MOUNCE",
+      "loc": "Ch. 24 (Aorist & Future Passive)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch25": {
+      "work": "MOUNCE",
+      "loc": "Ch. 25 (Perfect Indicative)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch31": {
+      "work": "MOUNCE",
+      "loc": "Ch. 31 (Subjunctive Mood)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch10": {
+      "work": "PV",
+      "loc": "Ch. 10 (Construct Chain)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch13": {
+      "work": "PV",
+      "loc": "Ch. 13 (Qal Perfect)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch15": {
+      "work": "PV",
+      "loc": "Ch. 15 (Qal Imperfect)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch17": {
+      "work": "PV",
+      "loc": "Ch. 17 (Wayyiqtol)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch24": {
+      "work": "PV",
+      "loc": "Ch. 24 (Niphal Stem)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch26": {
+      "work": "PV",
+      "loc": "Ch. 26 (Piel Stem)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch28": {
+      "work": "PV",
+      "loc": "Ch. 28 (Hiphil Stem)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "PV:ch33": {
+      "work": "PV",
+      "loc": "Ch. 33 (Hollow / Weak Verbs)",
+      "verified": false,
+      "verifiedBy": "",
+      "verifiedOn": ""
+    },
+    "MOUNCE:ch6": {
+      "work": "MOUNCE",
+      "loc": "ch. 6",
+      "verified": false,
+      "note": "Nominative and Accusative; definite article"
+    },
+    "PV:ch18": {
+      "work": "PV",
+      "loc": "ch. 18",
+      "verified": false,
+      "note": "Qal Imperfect and Waw Consecutive"
+    },
+    "PV:ch25": {
+      "work": "PV",
+      "loc": "ch. 25",
+      "verified": false,
+      "note": "Niphal stem"
+    }
+  }
+}
