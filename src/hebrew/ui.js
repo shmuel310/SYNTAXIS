@@ -19,8 +19,9 @@ import { getUncoveredFields, rankSuggestedVerses } from '../shared/curriculum.js
 import { renderClauseView as renderSharedClauseView } from '../shared/clause-view.js';
 import { openParadigmModal } from '../shared/learning-ui.js';
 import {
-  POS_OPTIONS,
-  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart
+  BINYAN_MAP, CONJ_MAP, NOUN_TYPE_MAP, ADJ_TYPE_MAP, PRON_TYPE_MAP, PART_TYPE_MAP,
+  PERSON_MAP, GENDER_MAP, NUMBER_MAP, STATE_MAP, SPLIT_OPTIONS, POS_OPTIONS, ROLE_META,
+  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart, cleanTranslit, cleanZh
 } from './morph.js';
 import { parseOshbXmlBook, parseMaculaXmlChapter, mergeOshbAndMacula } from './data-load.js';
 import { coachSyntaxForToken, setHebrewCurated, setHebrewRulePolicy } from './coach.js';
@@ -580,7 +581,7 @@ export function initHebrewApp(ctx) {
         prev.classList.remove('hidden');
         prev.innerHTML = `<div class="font-medium text-ink">${escapeHtml(state.lang === 'zh' ? s.zh : s.en)}</div>
           <div class="mt-0.5">${escapeHtml(s.desc)}</div>
-          <div class="mt-1 font-mono text-[10px] text-accent">${escapeHtml(s.refs)}</div>`;
+          <div class="mt-1 font-mono text-[10px] text-accent">${formatRefsListHtml(s.refs)}</div>`;
       } else {
         prev.classList.add('hidden');
       }
@@ -696,13 +697,6 @@ export function initHebrewApp(ctx) {
         box.classList.add('hidden');
         return;
       }
-      if (__extraBadges.length) {
-        box.insertAdjacentHTML('beforeend', __extraBadges.join(''));
-        box.querySelector('[data-copy-gold]')?.addEventListener('click', (e) => {
-          navigator.clipboard?.writeText(e.currentTarget.getAttribute('data-copy-gold') || '');
-          showToast('Copied gold CSV row!', 'ok');
-        });
-      }
       box.classList.remove('hidden');
 
       const evalRes = evaluateWordWork(tok, decoded, ww, coachSyntaxForToken(verseKey(), tok, decoded));
@@ -781,13 +775,17 @@ export function initHebrewApp(ctx) {
               </div>
               <p class="text-muted">${escapeHtml(s.desc)}</p>
               <p class="text-accentDark bg-accentSoft/70 px-2 py-1 rounded text-[11px]"><strong>Diagnostic Question:</strong> ${escapeHtml(s.question)}</p>
-              <div class="text-[10px] font-mono text-muted">${escapeHtml(s.refs)}</div>
+              <div class="text-[10px] font-mono text-muted">${formatRefsListHtml(s.refs)}</div>
             </div>`;
           }).join('')}
         </div>` : ''}
       </div>`;
 
-      box.innerHTML = html;
+      box.innerHTML = html + (__extraBadges.length ? __extraBadges.join('') : '');
+      box.querySelector('[data-copy-gold]')?.addEventListener('click', (e) => {
+        navigator.clipboard?.writeText(e.currentTarget.getAttribute('data-copy-gold') || '');
+        showToast('Copied gold CSV row!', 'ok');
+      });
       box.querySelectorAll('[data-apply-syntax]').forEach(btn => {
         btn.addEventListener('click', () => {
           const sid = btn.getAttribute('data-apply-syntax');
@@ -907,12 +905,12 @@ export function initHebrewApp(ctx) {
     }
 
     function renderClauseView() {
-      const host = __byId('heb-', 'clauseViewHost');
+      const host = __byId('heb-', 'clauseViewContainer');
       const vo = getCurrentVerseObj();
       if (!host || !vo) return;
       const normToks = (vo.t || []).map((t, idx) => ({
         idx,
-        displayWord: displayHeb(t.w),
+        displayWord: stripHebrewMarks(t.w, state.showVowels, state.showAccents),
         gloss: t.g || '',
         role: t.rl || '',
         dep: t.dep || '',
@@ -982,7 +980,7 @@ export function initHebrewApp(ctx) {
         renderClauseView();
       }
       renderNotes();
-      if (window.lucide) lucide.createIcons();
+      if (window.lucide) window.lucide?.createIcons?.();
     }
 
     /* =========================================================================
@@ -1052,8 +1050,7 @@ export function initHebrewApp(ctx) {
       const q = filter.trim().toLowerCase();
       const body = __byId('heb-', 'refModalBody');
       const items = SYNTAX_TAXONOMY.filter(s =>
-        !q || s.en.toLowerCase().includes(q) || s.zh.toLowerCase().includes(q) ||
-        s.domain.toLowerCase().includes(q) || s.refs.toLowerCase().includes(q) || s.desc.toLowerCase().includes(q)
+        !q || String(s.en || '').toLowerCase().includes(q) || String(s.zh || '').toLowerCase().includes(q) || String(s.domain || '').toLowerCase().includes(q) || (Array.isArray(s.refs) ? s.refs.join(' ') : String(s.refs || '')).toLowerCase().includes(q) || String(s.desc || '').toLowerCase().includes(q)
       );
       if (items.length === 0) {
         body.innerHTML = `<p class="text-sm text-muted text-center py-8">No matching syntax entries.</p>`;
@@ -1071,7 +1068,7 @@ export function initHebrewApp(ctx) {
               <div class="text-xs text-accentDark">${escapeHtml(s.zh)}</div>
               <p class="text-xs text-muted leading-relaxed">${escapeHtml(s.desc)}</p>
               <p class="text-[11px] text-ink bg-white border border-hairline rounded px-2 py-1"><strong>Ask:</strong> ${escapeHtml(s.question)}</p>
-              <div class="text-[10px] font-mono text-muted pt-0.5">${escapeHtml(s.refs)}</div>
+              <div class="text-[10px] font-mono text-muted pt-0.5">${formatRefsListHtml(s.refs)}</div>
             </div>`).join('')}
           </div>
         </div>

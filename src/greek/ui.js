@@ -971,7 +971,7 @@ export function initGreekApp(ctx) {
 
       const repBtn = __byId('grk-', 'btnReportSuggestion');
       if (repBtn) repBtn.addEventListener('click', () => openReportModal(tok, sug, wState));
-      lucide.createIcons();
+      window.lucide?.createIcons?.();
     }
 
     // =========================================================================
@@ -1242,7 +1242,7 @@ export function initGreekApp(ctx) {
       renderInspector(tokens);
       renderMorphChart();
       renderNotes();
-      lucide.createIcons();
+      window.lucide?.createIcons?.();
     }
 
     // =========================================================================
