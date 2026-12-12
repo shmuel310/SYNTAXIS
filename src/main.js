@@ -3,7 +3,9 @@
  * Loads all JSON data files via fetch(), initializes Hebrew (OT) & Greek (NT) modules,
  * manages testament switching, hash routing, language toggle, and P3-admin / P5 / P6 overlays.
  */
-import { setReferencesData } from './shared/refs.js';
+import { setReferencesData, parseDeepLinkParams } from './shared/refs.js';
+import { getDisplayDepth, setDisplayDepth } from './shared/storage.js';
+import { closeTheologicalDrawer } from './shared/clause-view.js';
 import { setConfusionsData } from './shared/confusions.js';
 import {
   openProgressModal,
@@ -27,7 +29,8 @@ async function fetchJson(url, fallback = null) {
 }
 
 async function boot() {
-  const isAdmin = new URLSearchParams(window.location.search).get('admin') === '1';
+  const deepLink = parseDeepLinkParams(window.location.search);
+  const isAdmin = deepLink.isAdmin;
 
   const loadingBanner = document.getElementById('syntaxis-boot-banner');
   if (loadingBanner) loadingBanner.classList.remove('hidden');
@@ -355,10 +358,84 @@ async function boot() {
 
   adminBtn?.addEventListener('click', () => openAdminRefsModal());
 
-  // Hash routing (#ot / #nt)
-  if (window.location.hash === '#nt') activeTestament = 'nt';
-  else if (window.location.hash === '#ot') activeTestament = 'ot';
-  switchTestament(activeTestament, true);
+  // 3-Tier Display Density ("Depth Slider")
+  let activeDepth = deepLink.mode || getDisplayDepth();
+  const depthBtns = Array.from(document.querySelectorAll('#depthSlider [data-depth-val]'));
+
+  function applyDepthMode(mode, { persist = false } = {}) {
+    if (!['structure', 'preacher', 'student'].includes(mode)) return;
+    activeDepth = mode;
+    document.body.dataset.depth = mode;
+    if (persist) setDisplayDepth(mode);
+    depthBtns.forEach(btn => {
+      const isAct = btn.getAttribute('data-depth-val') === mode;
+      btn.classList.toggle('is-active', isAct);
+      btn.setAttribute('aria-selected', String(isAct));
+    });
+    if (mode === 'student') closeTheologicalDrawer();
+    otApi.setDepth(mode);
+    ntApi.setDepth(mode);
+  }
+
+  depthBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = btn.getAttribute('data-depth-val');
+      applyDepthMode(val, { persist: true });
+    });
+  });
+
+  // Pericope range slice bar for deep-links (e.g., ?ref=Eph.2.8-10&mode=preacher)
+  const rangeBar = document.getElementById('unifiedRangeBar');
+  const rangeLabel = document.getElementById('unifiedRangeLabel');
+  const rangePills = document.getElementById('unifiedRangePills');
+  const rangeClear = document.getElementById('unifiedRangeClear');
+
+  function renderRangeBar(parsedRef, currentVerse) {
+    if (!rangeBar || !rangeLabel || !rangePills) return;
+    if (!parsedRef || parsedRef.verseEnd <= parsedRef.verseStart) {
+      rangeBar.classList.add('hidden');
+      return;
+    }
+    rangeBar.classList.remove('hidden');
+    rangeLabel.textContent = `${parsedRef.bookName} ${parsedRef.chapter}:${parsedRef.verseStart}–${parsedRef.verseEnd}`;
+    rangePills.innerHTML = '';
+    for (let v = parsedRef.verseStart; v <= parsedRef.verseEnd; v++) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const isCur = v === currentVerse;
+      btn.className = `px-2 py-0.5 rounded font-mono text-[11px] border transition-colors ${isCur ? 'bg-accent text-white border-accent font-semibold' : 'bg-white text-ink border-hairline hover:border-accent hover:text-accent'}`;
+      btn.textContent = `v.${v}`;
+      btn.addEventListener('click', async () => {
+        const api = getActiveApi();
+        if (api) await api.navigate(parsedRef.bookId, parsedRef.chapter, v);
+        renderRangeBar(parsedRef, v);
+      });
+      rangePills.appendChild(btn);
+    }
+  }
+
+  rangeClear?.addEventListener('click', () => {
+    rangeBar?.classList.add('hidden');
+  });
+
+  // Apply initial depth mode (deep-link does NOT overwrite localStorage!)
+  applyDepthMode(activeDepth, { persist: false });
+
+  // Deep-link passage routing (?ref=1Jn.4.7-10&mode=preacher) takes precedence over hash
+  if (deepLink.ref) {
+    activeTestament = deepLink.ref.testament;
+    switchTestament(activeTestament, true);
+    const api = getActiveApi();
+    if (api) {
+      await api.navigate(deepLink.ref.bookId, deepLink.ref.chapter, deepLink.ref.verseStart);
+    }
+    renderRangeBar(deepLink.ref, deepLink.ref.verseStart);
+  } else {
+    // Hash routing (#ot / #nt)
+    if (window.location.hash === '#nt') activeTestament = 'nt';
+    else if (window.location.hash === '#ot') activeTestament = 'ot';
+    switchTestament(activeTestament, true);
+  }
 
   if (window.lucide && typeof window.lucide.createIcons === 'function') {
     window.lucide.createIcons();

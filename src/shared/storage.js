@@ -15,8 +15,34 @@ export const STORAGE_KEYS = {
   LEITNER: 'syntaxis_leitner_v1',
   CURRICULUM: 'syntaxis_curriculum_v1',
   UNIFIED_TESTAMENT: 'syntaxis_unified_testament_v1',
-  UNIFIED_LANG: 'syntaxis_unified_lang_v1'
+  UNIFIED_LANG: 'syntaxis_unified_lang_v1',
+  DISPLAY_DEPTH: 'syntaxis_display_depth_v1'
 };
+
+export const DISPLAY_DEPTHS = ['structure', 'preacher', 'student'];
+
+export function getDisplayDepth(customStorage = null) {
+  const store = getStore(customStorage);
+  if (!store) return 'student';
+  try {
+    const val = store.getItem(STORAGE_KEYS.DISPLAY_DEPTH);
+    return DISPLAY_DEPTHS.includes(val) ? val : 'student';
+  } catch {
+    return 'student';
+  }
+}
+
+export function setDisplayDepth(mode, customStorage = null) {
+  if (!DISPLAY_DEPTHS.includes(mode)) return false;
+  const store = getStore(customStorage);
+  if (!store) return false;
+  try {
+    store.setItem(STORAGE_KEYS.DISPLAY_DEPTH, mode);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 export const LEITNER_INTERVALS_DAYS = [1, 2, 4, 8, 16];
 export const MAX_EVENTS = 20000;

@@ -18,7 +18,10 @@
           "WALLACE:nom_subject",
           "GD:nom_subject",
           "PORTER:nom_subject"
-        ]
+        ],
+        "theological_stakes": "Identifies the grammatical actor driving the main clause—often distinguishing divine initiative from human response.",
+        "interpretive_fork": "Is the subject explicitly expressed (pronoun or fronted noun) for contrast or emphasis, or simply carried by the verb ending?",
+        "homiletical_prompt": "Who is the true primary actor in this sentence, and how does keeping them at the center prevent moralism?"
       },
       {
         "id": "nom_predicate",
@@ -32,7 +35,10 @@
           "WALLACE:nom_predicate",
           "GD:nom_predicate",
           "PORTER:nom_predicate"
-        ]
+        ],
+        "theological_stakes": "Asserts identity or essential quality of the subject (e.g., 'the Word was God' or 'God is love'), often via an anarthrous pre-verbal noun.",
+        "interpretive_fork": "Compare definite identification (convertible equation) vs. qualitative predication (characterizing the subject's nature without collapsing the two terms).",
+        "homiletical_prompt": "How does distinguishing between identity and essential character sharpen your theological claim here?"
       },
       {
         "id": "nom_apposition",
@@ -46,7 +52,10 @@
           "WALLACE:nom_apposition",
           "GD:nom_apposition",
           "PORTER:nom_apposition"
-        ]
+        ],
+        "theological_stakes": "Renames or defines an adjacent noun with an explanatory title, frequently unpacking Christological or ecclesial identity.",
+        "interpretive_fork": "Does the appositional phrase narrow a broad title or expand its covenantal meaning?",
+        "homiletical_prompt": "Why did the author pause to define this person or reality with a second title right here?"
       },
       {
         "id": "nom_appellative",
@@ -204,7 +213,10 @@
           "WALLACE:gen_descriptive",
           "GD:gen_descriptive",
           "PORTER:gen_descriptive"
-        ]
+        ],
+        "theological_stakes": "Qualifies the head noun by specifying its character or sphere (often equivalent to a weighty Hebraic adjective, e.g., 'body of sin').",
+        "interpretive_fork": "Compare Attributive/Descriptive Genitive vs. Genitive of Content or Source: is it naming a defining trait or an origin?",
+        "homiletical_prompt": "What vivid quality or atmosphere does this descriptive genitive add to the core reality?"
       },
       {
         "id": "gen_possessive",
@@ -218,7 +230,10 @@
           "WALLACE:gen_possessive",
           "GD:gen_possessive",
           "PORTER:gen_possessive"
-        ]
+        ],
+        "theological_stakes": "Marks belonging, ownership, or covenantal relationship—defining whose people, temple, or word is in view.",
+        "interpretive_fork": "Is this simple ownership, covenantal belonging, or a genitive of source/origin?",
+        "homiletical_prompt": "What changes in a believer's security and identity when they realize they belong to this owner?"
       },
       {
         "id": "gen_relationship",
@@ -246,7 +261,10 @@
           "WALLACE:gen_partitive",
           "GD:gen_partitive",
           "PORTER:gen_partitive"
-        ]
+        ],
+        "theological_stakes": "Identifies a subset drawn out of a larger whole, often marking the remnant, the elect, or one member within the body.",
+        "interpretive_fork": "Is the whole group included, or is a specific portion being singled out for attention or warning?",
+        "homiletical_prompt": "How does belonging to—or being set apart from—this larger group frame the passage's call?"
       },
       {
         "id": "gen_attributive",
@@ -344,7 +362,10 @@
           "WALLACE:gen_source",
           "GD:gen_source",
           "PORTER:gen_source"
-        ]
+        ],
+        "theological_stakes": "Traces the ultimate origin or fountainhead of a gift, righteousness, or call (e.g., 'righteousness from God').",
+        "interpretive_fork": "Compare Source vs. Possessive Genitive: is the text emphasizing an attribute God possesses, or a gift God gives out from himself?",
+        "homiletical_prompt": "Where are your listeners tempted to manufacture this on their own instead of receiving it from its true source?"
       },
       {
         "id": "gen_separation",
@@ -372,7 +393,10 @@
           "WALLACE:gen_subjective",
           "GD:gen_subjective",
           "PORTER:gen_subjective"
-        ]
+        ],
+        "theological_stakes": "The genitive noun performs the action implied by the head noun (e.g., 'the love of God' = God loving us; 'faithfulness of Christ' = Christ's own faithfulness).",
+        "interpretive_fork": "Compare with Objective Genitive: does this mean God's/Christ's action toward us, or our human action directed toward God?",
+        "homiletical_prompt": "How does shifting the actor from human effort to divine initiative transform your application?"
       },
       {
         "id": "gen_objective",
@@ -386,7 +410,10 @@
           "WALLACE:gen_objective",
           "GD:gen_objective",
           "PORTER:gen_objective"
-        ]
+        ],
+        "theological_stakes": "The genitive noun receives the action implied by the head noun (e.g., 'faith in Christ' or 'knowledge of God').",
+        "interpretive_fork": "Compare with Subjective Genitive or Plenary Genitive: is the context stressing human allegiance/response, or God's faithfulness?",
+        "homiletical_prompt": "What concrete posture of trust, obedience, or devotion does this call forth from the congregation?"
       },
       {
         "id": "gen_plenary",
@@ -400,7 +427,10 @@
           "WALLACE:gen_plenary",
           "GD:gen_plenary",
           "PORTER:gen_plenary"
-        ]
+        ],
+        "theological_stakes": "Deliberately holds both subjective and objective senses together—divine initiative and human response mutually reinforcing one another.",
+        "interpretive_fork": "Does the author intend deliberate richness (both senses active) or should context narrow it to one primary sense?",
+        "homiletical_prompt": "How can you preach both God's initiating grace and our answering devotion without blurring the foundation?"
       },
       {
         "id": "gen_agency",
@@ -493,7 +523,10 @@
           "WALLACE:dat_indirect",
           "GD:dat_indirect",
           "PORTER:dat_indirect"
-        ]
+        ],
+        "theological_stakes": "Marks the recipient to whom grace, speech, or revelation is directed.",
+        "interpretive_fork": "Compare Indirect Object vs. Dative of Advantage/Disadvantage: is the person simply receiving, or being benefited/harmed?",
+        "homiletical_prompt": "Who is on the receiving end of this action, and do your listeners recognize themselves as the intended recipients?"
       },
       {
         "id": "dat_advantage",
@@ -507,7 +540,10 @@
           "WALLACE:dat_advantage",
           "GD:dat_advantage",
           "PORTER:dat_advantage"
-        ]
+        ],
+        "theological_stakes": "Highlights for whose benefit—or to whose detriment—an act occurs (e.g., living 'for God', dying 'to sin').",
+        "interpretive_fork": "Compare Advantage/Disadvantage ('for the sake of') vs. Reference/Respect ('with regard to').",
+        "homiletical_prompt": "Whose glory or good is this action oriented toward?"
       },
       {
         "id": "dat_reference",
@@ -521,7 +557,10 @@
           "WALLACE:dat_reference",
           "GD:dat_reference",
           "PORTER:dat_reference"
-        ]
+        ],
+        "theological_stakes": "Limits or qualifies a claim to a specific arena ('dead to sin, alive to God').",
+        "interpretive_fork": "Compare Reference ('with respect to') vs. Advantage ('for') or Sphere ('in').",
+        "homiletical_prompt": "In what exact dimension of life does this spiritual reality take effect?"
       },
       {
         "id": "dat_possession",
@@ -549,7 +588,10 @@
           "WALLACE:dat_sphere",
           "GD:dat_sphere",
           "PORTER:dat_sphere"
-        ]
+        ],
+        "theological_stakes": "Locates the believer's existence or action inside a spiritual realm (especially Pauline 'in Christ' or 'in the Spirit').",
+        "interpretive_fork": "Compare Sphere/Locative ('within the realm of') vs. Instrumental ('by means of') or Associative ('together with').",
+        "homiletical_prompt": "How does living inside this spiritual environment reshape daily identity rather than just adding a new rule?"
       },
       {
         "id": "dat_time",
@@ -698,7 +740,10 @@
           "WALLACE:acc_direct",
           "GD:acc_direct",
           "PORTER:acc_direct"
-        ]
+        ],
+        "theological_stakes": "Identifies the concrete target directly affected by the verbal action.",
+        "interpretive_fork": "Check whether the object is fronted before the verb for emphasis or contrast.",
+        "homiletical_prompt": "What specific person, reality, or barrier is directly impacted by this verb?"
       },
       {
         "id": "acc_double",
@@ -712,7 +757,10 @@
           "WALLACE:acc_double",
           "GD:acc_double",
           "PORTER:acc_double"
-        ]
+        ],
+        "theological_stakes": "Connects a person/thing with a second accusative that renames, equips, or transforms its status (e.g., 'called you friends', 'made him sin').",
+        "interpretive_fork": "Is the second accusative an Object-Complement (status/identity change) or a Person-Thing (two distinct objects)?",
+        "homiletical_prompt": "What new status or identity is being conferred on the object of this action?"
       },
       {
         "id": "acc_subject_inf",
@@ -833,7 +881,10 @@
           "WALLACE:art_anaphoric",
           "GD:art_anaphoric",
           "PORTER:art_anaphoric"
-        ]
+        ],
+        "theological_stakes": "Points back to a previously introduced person, promise, or theme, binding the discourse into a coherent argument.",
+        "interpretive_fork": "Does the article recall an earlier mention in the passage ('that aforementioned...') or simply mark a well-known entity?",
+        "homiletical_prompt": "What earlier thread in the passage is the author pulling forward with this 'the'?"
       },
       {
         "id": "art_par_excellence",
@@ -1126,7 +1177,10 @@
           "WALLACE:prep_spatial",
           "GD:prep_spatial",
           "PORTER:prep_spatial"
-        ]
+        ],
+        "theological_stakes": "Maps movement, proximity, or union—which in NT theology often carries relational and covenantal weight.",
+        "interpretive_fork": "Is the preposition literal spatial location, metaphorical sphere ('in Christ'), or instrumental means?",
+        "homiletical_prompt": "What relational picture (toward, into, within, through) helps listeners feel the theology here?"
       },
       {
         "id": "prep_temporal",
@@ -1154,7 +1208,10 @@
           "WALLACE:prep_means",
           "GD:prep_means",
           "PORTER:prep_means"
-        ]
+        ],
+        "theological_stakes": "Identifies the channel or agency (e.g., διά + genitive 'through Christ') through which divine action reaches humanity.",
+        "interpretive_fork": "Compare Intermediate Agency ('through') vs. Ultimate Cause (διά + accusative 'because of').",
+        "homiletical_prompt": "How does honoring Christ's mediating role ('through him') shape prayer and worship?"
       },
       {
         "id": "prep_purpose",
@@ -1261,7 +1318,10 @@
           "WALLACE:conj_adversative",
           "GD:conj_adversative",
           "PORTER:conj_adversative"
-        ]
+        ],
+        "theological_stakes": "Signals a sharp theological reversal—often the gospel pivot ('but God...', 'not X, but Y').",
+        "interpretive_fork": "Is ἀλλά/δέ introducing a stark negation-and-replacement contrast, or a milder narrative transition?",
+        "homiletical_prompt": "What false expectation or human dead-end is being overturned at this exact hinge?"
       },
       {
         "id": "conj_causal",
@@ -1275,7 +1335,10 @@
           "WALLACE:conj_causal",
           "GD:conj_causal",
           "PORTER:conj_causal"
-        ]
+        ],
+        "theological_stakes": "Exposes the load-bearing theological foundation ('for / because') supporting the preceding claim or command.",
+        "interpretive_fork": "Does γάρ/ὅτι ground the immediate prior clause, or provide an explanatory parenthesis for a whole paragraph?",
+        "homiletical_prompt": "What deeper gospel truth is holding up the claim right above this conjunction?"
       },
       {
         "id": "conj_inferential",
@@ -1289,7 +1352,10 @@
           "WALLACE:conj_inferential",
           "GD:conj_inferential",
           "PORTER:conj_inferential"
-        ]
+        ],
+        "theological_stakes": "Marks the hinge from theology to ethics or from premise to conclusion ('therefore / consequently').",
+        "interpretive_fork": "Trace how far back the 'therefore' reaches—just the previous verse, or an entire preceding section?",
+        "homiletical_prompt": "What is the 'therefore' built upon, and what happens if you preach the conclusion without its foundation?"
       },
       {
         "id": "conj_purpose",
@@ -1382,7 +1448,10 @@
           "WALLACE:ind_pres_prog",
           "GD:ind_pres_prog",
           "PORTER:ind_pres_prog"
-        ]
+        ],
+        "theological_stakes": "Portrays an action in progress or unfolding from the inside (imperfective aspect), highlighting ongoing spiritual reality or struggle.",
+        "interpretive_fork": "Compare Progressive/Iterative vs. Gnomic/Customary: beware over-claiming 'unbroken continuous action' without lexical and contextual support.",
+        "homiletical_prompt": "What ongoing reality or present habit is being portrayed in motion right now?"
       },
       {
         "id": "ind_pres_iter",
@@ -1424,7 +1493,10 @@
           "WALLACE:ind_impf_prog",
           "GD:ind_impf_prog",
           "PORTER:ind_impf_prog"
-        ]
+        ],
+        "theological_stakes": "Draws the listener inside a past scene as it unfolded, often providing narrative backdrop or repeated past resistance/faithfulness.",
+        "interpretive_fork": "Compare Progressive/Iterative vs. Inceptive ('began to') or Conative ('tried to').",
+        "homiletical_prompt": "Why did the narrator slow the camera down to show this past action unfolding?"
       },
       {
         "id": "ind_impf_incept",
@@ -1573,7 +1645,10 @@
           "WALLACE:subj_hort",
           "GD:subj_hort",
           "PORTER:subj_hort"
-        ]
+        ],
+        "theological_stakes": "Enlists the speaker together with the audience in a shared call to covenant action ('let us...').",
+        "interpretive_fork": "Notice the 1st-person plural solidarity: the author stands under the same exhortation as the congregation.",
+        "homiletical_prompt": "How does preaching in 'we/us' solidarity rather than 'you' distance change the pastoral tone?"
       },
       {
         "id": "subj_delib",
@@ -1629,7 +1704,10 @@
           "WALLACE:subj_purpose",
           "GD:subj_purpose",
           "PORTER:subj_purpose"
-        ]
+        ],
+        "theological_stakes": "Reveals the intended goal or telos behind God's act or an ethical command (typically after ἵνα / ὅπως).",
+        "interpretive_fork": "Compare Purpose ('in order that') vs. Result ('with the result that') vs. Content ('that' after verbs of asking/praying).",
+        "homiletical_prompt": "What ultimate goal is God aiming at—and are your listeners stopping short at the means?"
       },
       {
         "id": "subj_cond",
@@ -1778,7 +1856,10 @@
           "WALLACE:ptc_temporal",
           "GD:ptc_temporal",
           "PORTER:ptc_temporal"
-        ]
+        ],
+        "theological_stakes": "Anchors the timing of the main action relative to a preceding or concurrent event.",
+        "interpretive_fork": "Does the participle merely set time ('when/after') or also imply cause ('because') or condition ('if')?",
+        "homiletical_prompt": "How does the sequence of events clarify what must come first in spiritual experience?"
       },
       {
         "id": "ptc_manner",
@@ -1806,7 +1887,10 @@
           "WALLACE:ptc_means",
           "GD:ptc_means",
           "PORTER:ptc_means"
-        ]
+        ],
+        "theological_stakes": "Explains the concrete 'how' by which a main verb or imperative is carried out.",
+        "interpretive_fork": "Compare Means ('by doing X') vs. Manner ('in X way') vs. Temporal ('while doing X').",
+        "homiletical_prompt": "What practical pathway does this participle give your congregation to obey the main verb?"
       },
       {
         "id": "ptc_cause",
@@ -1890,7 +1974,10 @@
           "WALLACE:ptc_attendant",
           "GD:ptc_attendant",
           "PORTER:ptc_attendant"
-        ]
+        ],
+        "theological_stakes": "Pairs with an imperative or narrative verb to share its mood/force as a coordinated step (e.g., 'go and make disciples' in Matt 28:19).",
+        "interpretive_fork": "Verify attendant-circumstance criteria (aorist participle preceding an aorist/imperative main verb) vs. simple temporal or means participle.",
+        "homiletical_prompt": "Is this participle an auxiliary step or a co-equal part of the mission being commanded?"
       },
       {
         "id": "ptc_periphrastic",
@@ -1955,7 +2042,10 @@
           "WALLACE:inf_purpose",
           "GD:inf_purpose",
           "PORTER:inf_purpose"
-        ]
+        ],
+        "theological_stakes": "States the mission or goal for which someone came, was sent, or acts ('in order to...').",
+        "interpretive_fork": "Compare Purpose ('in order to') vs. Result ('so that') vs. Complementary (completing a helper verb).",
+        "homiletical_prompt": "What clear mission statement does this infinitive hand you for the passage?"
       },
       {
         "id": "inf_result",
@@ -1969,7 +2059,10 @@
           "WALLACE:inf_result",
           "GD:inf_result",
           "PORTER:inf_result"
-        ]
+        ],
+        "theological_stakes": "Highlights the actual or inevitable outcome flowing from the main clause (often with ὥστε).",
+        "interpretive_fork": "Compare Actual Result ('with the result that') vs. Intended Purpose ('in order that').",
+        "homiletical_prompt": "What visible fruit or consequence inevitably follows when the main clause is true?"
       },
       {
         "id": "inf_temporal",

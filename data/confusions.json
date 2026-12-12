@@ -4,7 +4,9 @@
     "field": "tense",
     "expected": "Future",
     "got": "Aorist",
-    "when": { "voice": "Passive" },
+    "when": {
+      "voice": "Passive"
+    },
     "hint_en": "θη + σ + primary passive ending = Future Passive (λυθήσομαι); Aorist Passive has θη without σ and secondary active endings (ἐλύθην).",
     "hint_zh": "θη + σ + 主要被動詞尾是未來被動（λυθήσομαι）；不定過去被動只有 θη（無 σ）加次要主動詞尾（ἐλύθην）。",
     "ref": "MOUNCE:ch24"
@@ -14,7 +16,9 @@
     "field": "tense",
     "expected": "Aorist",
     "got": "Future",
-    "when": { "voice": "Passive" },
+    "when": {
+      "voice": "Passive"
+    },
     "hint_en": "Aorist Passive uses augment + θη + secondary active endings (ἐλύθην) without the future σ.",
     "hint_zh": "不定過去被動有前增 + θη + 次要主動詞尾（ἐλύθην），沒有未來式的 σ。",
     "ref": "MOUNCE:ch24"
@@ -24,7 +28,9 @@
     "field": "tense",
     "expected": "Imperfect",
     "got": "Aorist",
-    "when": { "mood": "Indicative" },
+    "when": {
+      "mood": "Indicative"
+    },
     "hint_en": "Imperfect is built on the Present stem with augment (ἔλυον); First Aorist uses σα (ἔλυσα) and Second Aorist changes the verbal stem (ἔλαβον vs ἐλάμβανον).",
     "hint_zh": "未完成式以現在式詞幹加前增構成（ἔλυον）；第一不定過去有 σα（ἔλυσα），第二不定過去詞幹會改變（ἔλαβον 對比 ἐλάμβανον）。",
     "ref": "MOUNCE:ch21"
@@ -34,7 +40,9 @@
     "field": "tense",
     "expected": "Aorist",
     "got": "Imperfect",
-    "when": { "mood": "Indicative" },
+    "when": {
+      "mood": "Indicative"
+    },
     "hint_en": "Check the stem and tense formative: σα signals 1st Aorist; a shortened/altered stem with secondary endings signals 2nd Aorist rather than Imperfect.",
     "hint_zh": "檢查詞幹與時態標記：σα 為第一不定過去；若詞幹縮短或改變配次要詞尾，則為第二不定過去而非未完成式。",
     "ref": "MOUNCE:ch22"
@@ -64,7 +72,9 @@
     "field": "caseVal",
     "expected": "Nominative",
     "got": "Accusative",
-    "when": { "gender": "Neuter" },
+    "when": {
+      "gender": "Neuter"
+    },
     "hint_en": "Neuter Nominative and Accusative are always identical in form (-ον / -α). Check the article, verb agreement, and clause role (subject vs direct object).",
     "hint_zh": "中性主格與受格字形永遠相同（-ον / -α），須依冠詞、動詞人稱數一致與子句角色判斷主詞或受詞。",
     "ref": "MOUNCE:ch6"
@@ -74,7 +84,9 @@
     "field": "caseVal",
     "expected": "Accusative",
     "got": "Nominative",
-    "when": { "gender": "Neuter" },
+    "when": {
+      "gender": "Neuter"
+    },
     "hint_en": "Neuter Nominative and Accusative share the same ending (-ον / -α). If the clause already has a subject or a preposition taking Accusative, this is Accusative.",
     "hint_zh": "中性主格與受格字尾相同（-ον / -α）。若子句已有主詞或前方有接受格的介系詞，則為受格。",
     "ref": "MOUNCE:ch6"
@@ -138,5 +150,138 @@
     "hint_en": "Construct nouns never take the definite article, often shorten vowels, and change fem. sg. ־ָה → ־ַת or masc. pl. ־ִים → ־ֵי.",
     "hint_zh": "附屬態（Construct）名詞不帶定冠詞、元音常縮短，陰性單數 ־ָה 變為 ־ַת，陽性複數 ־ִים 變為 ־ֵי。",
     "ref": "PV:ch10"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_aorist_once_for_all",
+    "lang": "grc",
+    "title": "Aorist Tense Over-Interpretation",
+    "match": {
+      "pos": "Verb",
+      "tense": "Aorist"
+    },
+    "warning_en": "Do not preach the Aorist as 'once-for-all' or 'punctiliar' action by default. The Aorist is the unmarked perfective aspect—it views an action as a whole, regardless of actual duration (Carson, Exegetical Fallacies; Wallace, GGBB pp. 554–558).",
+    "warning_zh": "切勿單憑不定過去式（Aorist）就宣講「一次永遠完成」或「瞬間動作」。不定過去式是希臘文的預設完整體（perfective aspect），只將事件視為整體，不論實際持續時間（Carson《釋經謬誤》）。",
+    "ref": "WALLACE:ind_aor_constative"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_present_continuous",
+    "lang": "grc",
+    "title": "Present Tense 'Always Continuous' Fallacy",
+    "match": {
+      "pos": "Verb",
+      "tense": "Present"
+    },
+    "warning_en": "Avoid assuming every Present verb means 'unbroken, habitual lifestyle'. Present encodes imperfective aspect, which can also be gnomic, historical, conative, or simply the author's default lens.",
+    "warning_zh": "避免假設所有現在式動詞都代表「持續不斷的習慣性行為」。現在式表達未完成體，也可能是格言式、歷史現在式或一般敘述視角。",
+    "ref": "WALLACE:ind_pres_prog"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_perfect_stative",
+    "lang": "grc",
+    "title": "Perfect Tense Over-Reading",
+    "match": {
+      "pos": "Verb",
+      "tense": "Perfect"
+    },
+    "warning_en": "Verify whether the Perfect highlights ongoing results of a past act or simply expresses a lexical state (e.g., οἶδα, ἵστημι, γέγραπται) before building a major sermon point on 'permanent results'.",
+    "warning_zh": "在以「過去完成且結果永存」作為講道重點前，請先確認該動詞是否本質上為狀態動詞（如 οἶδα、ἵστημι）。",
+    "ref": "WALLACE:ind_perf_intensive"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_anarthrous_noun",
+    "lang": "grc",
+    "title": "Anarthrous Noun ≠ Indefinite ('a')",
+    "match": {
+      "pos": "Noun",
+      "anarthrous": true
+    },
+    "warning_en": "An anarthrous Greek noun (without the article) is NOT automatically indefinite ('a...'). It frequently signals qualitative emphasis, definiteness (e.g., after prepositions or as a pre-verbal predicate nominative), or abstraction.",
+    "warning_zh": "無冠詞（anarthrous）希臘文名詞不等於不定冠詞（a/an）；它常表達「質性強調」（qualitative）或在介詞後、動詞前謂語位置仍具定指性。",
+    "ref": "WALLACE:nom_predicate"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_middle_deponent",
+    "lang": "grc",
+    "title": "Middle / Deponent Voice Over-Reading",
+    "match": {
+      "pos": "Verb",
+      "voice": "Middle"
+    },
+    "warning_en": "Do not force a reflexive 'for oneself' meaning onto every Middle/Deponent verb. Check whether the verb is lexically middle-only or expresses subject-affectedness rather than literal self-action.",
+    "warning_zh": "切勿對所有關身語態（Middle）或異相動詞（Deponent）硬套「為自己做」的反身意義，須檢視其詞彙本義與主詞涉入度。",
+    "ref": "GD:voice_middle"
+  },
+  {
+    "kind": "fallacy",
+    "id": "grc_genitive_ambiguity",
+    "lang": "grc",
+    "title": "Genitive Ambiguity (Subjective vs. Objective)",
+    "match": {
+      "pos": "Noun",
+      "caseVal": "Genitive"
+    },
+    "warning_en": "A Greek genitive modifying an action/verbal noun can often be read either subjectively (the genitive acts) or objectively (the genitive receives the action). Test both readings against the broader argument before deciding.",
+    "warning_zh": "修飾動作名詞的屬格常存在主詞屬格（屬格發動動作）與受詞屬格（屬格承受動作）之分歧，須依上下文論證檢驗。",
+    "ref": "WALLACE:gen_subjective"
+  },
+  {
+    "kind": "fallacy",
+    "id": "hbo_piel_intensive",
+    "lang": "hbo",
+    "title": "Piel 'Intensification' Fallacy",
+    "match": {
+      "pos": "V",
+      "binyan": "p"
+    },
+    "warning_en": "Avoid claiming the Piel stem simply means 'intensive/violent action'. In modern Hebrew linguistics (IBHS §24), Piel is primarily factitive, resultative, or denominative—check the lexicon for the root's actual Piel nuance.",
+    "warning_zh": "切勿籠統宣稱 Piel 詞幹代表「強烈／加劇動作」。現代希伯來文語法（IBHS §24）指出 Piel 主要表致使狀態（factitive）、結果或名詞派生義。",
+    "ref": "PV:ch26"
+  },
+  {
+    "kind": "fallacy",
+    "id": "hbo_qatal_yiqtol_tense",
+    "lang": "hbo",
+    "title": "Hebrew Conjugation ≠ English Tense",
+    "match": {
+      "pos": "V",
+      "conjIn": [
+        "p",
+        "i"
+      ]
+    },
+    "warning_en": "Hebrew Qatal and Yiqtol encode aspect, modality, and discourse prominence (offline vs. mainline)—not rigid English past/future tense. Always read the verb within its clause sequence (wayyiqtol / weqatal).",
+    "warning_zh": "希伯來文 Qatal 與 Yiqtol 標記體貌、語氣與篇章前景／背景，而非僵化的英文過去／未來時態，務必放在子句序列中判讀。",
+    "ref": "AC:verb_qatal_perf"
+  },
+  {
+    "kind": "fallacy",
+    "id": "hbo_construct_ambiguity",
+    "lang": "hbo",
+    "title": "Construct Chain Over-Simplification",
+    "match": {
+      "pos": "N",
+      "state": "c"
+    },
+    "warning_en": "A Hebrew construct chain ('X of Y') is rarely just simple possession. Check whether the relation is attributive ('righteous paths'), epexegetical, subjective, or objective before preaching.",
+    "warning_zh": "希伯來文附屬結構（Construct Chain）常不僅是所有格，也可能是形容詞修飾、同位解釋、主詞或受詞屬格。",
+    "ref": "AC:nom_cs_attrib"
+  },
+  {
+    "kind": "fallacy",
+    "id": "hbo_inf_abs_certainty",
+    "lang": "hbo",
+    "title": "Infinitive Absolute Nuance",
+    "match": {
+      "pos": "V",
+      "conj": "a"
+    },
+    "warning_en": "When paired with a cognate finite verb, the Infinitive Absolute stresses verbal certainty or modality ('surely/indeed'), not necessarily emotional intensity—check whether it precedes (certainty) or follows (continuation).",
+    "warning_zh": "絕對不定詞與同根限定動詞並用時，置於前方多強調確定性或語氣，置於後方則表持續動作，不宜一概過度渲染。",
+    "ref": "AC:verb_inf_abs"
   }
 ]

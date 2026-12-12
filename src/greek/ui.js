@@ -12,9 +12,9 @@ import {
   idbPutKey,
   idbPruneStaleKeys
 } from '../shared/storage.js';
-import { collectConfusionHints } from '../shared/confusions.js';
+import { collectConfusionHints, findExegeticalGuardrails } from '../shared/confusions.js';
 import { getUncoveredFields, rankSuggestedVerses } from '../shared/curriculum.js';
-import { renderClauseView as renderSharedClauseView } from '../shared/clause-view.js';
+import { renderClauseView as renderSharedClauseView, openTheologicalDrawer } from '../shared/clause-view.js';
 import { openParadigmModal } from '../shared/learning-ui.js';
 import { decodeRMAC } from './rmac.js';
 import {
@@ -31,7 +31,9 @@ import {
   setGreekTaxonomy,
   setGreekCurated,
   setGreekRulePolicy,
-  suggestSyntaxForToken
+  suggestSyntaxForToken,
+  classifyGreekSalience,
+  hasPrecedingArticle
 } from './engine.js';
 import { evaluateMorphMatch, evaluateGreekSyntaxMatch } from './grade.js';
 
@@ -211,6 +213,7 @@ export function initGreekApp(ctx) {
 
     const state = {
       lang: 'en',
+      depth: 'student',
       book: 60,      // Default: 1 Peter 1:1 (matches attached 1 Peter Morph Chart!)
       chapter: 1,
       verse: 1,
@@ -1752,32 +1755,100 @@ export function initGreekApp(ctx) {
       __origPopulateVerses();
       onSyncSelectors('nt');
     };
+    function buildFallbackGreekClauses(tokens) {
+      if (!Array.isArray(tokens) || tokens.length === 0) return [];
+      const groups = [];
+      let cur = null;
+      tokens.forEach((t, idx) => {
+        const cid = t.clause || 'c1';
+        if (!cur || cur.id !== cid) {
+          cur = { id: cid, rule: 'clause', w: [] };
+          groups.push(cur);
+        }
+        cur.w.push(idx + 1);
+      });
+      return groups;
+    }
+
+    function computeGreekClauseBundle(tokens) {
+      const vk = `${state.book}:${state.chapter}:${state.verse}`;
+      const aligned = verseAlignmentCache[vk];
+      const clauses = (aligned && aligned.clauses?.length) ? aligned.clauses : buildFallbackGreekClauses(tokens);
+      const clauseMap = aligned?.clauseMap || MACULA_CLAUSE_TRIAL[vk] || null;
+      const salienceMap = classifyGreekSalience(tokens, clauses, clauseMap);
+      const guardrailMap = {};
+      tokens.forEach((t, idx) => {
+        const anarthrous = t.morph?.pos === 'Noun' && !hasPrecedingArticle(tokens, idx);
+        const gs = findExegeticalGuardrails('grc', t.morph, { anarthrous });
+        if (gs.length) guardrailMap[idx] = gs;
+      });
+      const normToks = tokens.map((t, idx) => {
+        const mc = clauseMap?.[String(idx)] || {};
+        const m = t.morph || {};
+        const mSummary = [m.pos, m.tense, m.voice, m.mood, m.caseVal, m.number, m.gender].filter(x => x && x !== '-').join(' · ');
+        return {
+          idx,
+          displayWord: t.word,
+          lemma: t.lemma || '',
+          gloss: t.gloss || t.itGloss || '',
+          role: mc.role || '',
+          dep: mc.dep || '',
+          morphSummary: mSummary,
+          unaligned: Boolean(mc.unaligned)
+        };
+      });
+      return { clauses, clauseMap, salienceMap, guardrailMap, normToks };
+    }
+
+    function openGreekTokenDrawer(idx) {
+      const tokens = getCurrentTokens();
+      if (!tokens || !tokens[idx]) return;
+      const { clauses, clauseMap, salienceMap, guardrailMap, normToks } = computeGreekClauseBundle(tokens);
+      const bookObj = NT_BOOKS.find(b => b.id === state.book);
+      const verseRef = `${bookObj ? bookObj.en : state.book} ${state.chapter}:${state.verse}`;
+      const sug = suggestSyntaxForToken(tokens, idx, state.book, state.chapter, state.verse, { clauseMap });
+      const primaryId = sug?.primary?.id || sug?.options?.[0]?.id || '';
+      const taxEntry = primaryId ? SYNTAX_BY_ID[primaryId] : null;
+      const cl = clauses.find(c => (c.w || []).includes(idx + 1)) || null;
+      const refIds = taxEntry?.refs || [];
+      openTheologicalDrawer({
+        verseRef,
+        lang: 'grc',
+        uiLang: state.lang,
+        token: normToks[idx],
+        clause: cl,
+        tokens: normToks,
+        salience: salienceMap[idx] || null,
+        taxonomyEntry: taxEntry,
+        textbookRefsHtml: refIds.length ? formatRefsListHtml(refIds) : '',
+        guardrails: guardrailMap[idx] || [],
+        onToast: showToast
+      });
+    }
+
     const __origRenderAll = renderAll;
     renderAll = function() {
       __origRenderAll();
       onSyncSelectors('nt');
       const host = __byId('grk-', 'clauseViewHost');
-      const vk = `${state.book}:${state.chapter}:${state.verse}`;
       const tokens = getCurrentTokens();
-      const aligned = verseAlignmentCache[vk];
-      if (host && tokens && aligned && aligned.clauses?.length) {
-        const normToks = tokens.map((t, idx) => {
-          const mc = aligned.clauseMap?.[String(idx)] || {};
-          return {
-            idx,
-            displayWord: t.word,
-            gloss: t.gloss || '',
-            role: mc.role || '',
-            dep: mc.dep || '',
-            unaligned: Boolean(mc.unaligned)
-          };
-        });
+      if (host && tokens && tokens.length) {
+        const { clauses, salienceMap, guardrailMap, normToks } = computeGreekClauseBundle(tokens);
+        const bookObj = NT_BOOKS.find(b => b.id === state.book);
+        const verseRef = `${bookObj ? bookObj.en : state.book} ${state.chapter}:${state.verse}`;
         renderSharedClauseView(host, {
           lang: 'grc',
-          clauses: aligned.clauses,
+          clauses,
           tokens: normToks,
           selectedIdx: state.selectedWordIdx,
-          onSelect: (idx) => { state.selectedWordIdx = idx; renderAll(); }
+          depth: state.depth,
+          salienceMap,
+          guardrailMap,
+          verseRef,
+          uiLang: state.lang,
+          onToast: showToast,
+          onSelect: (idx) => { state.selectedWordIdx = idx; renderAll(); },
+          onInspect: (idx) => openGreekTokenDrawer(idx)
         });
       }
     };
@@ -1807,6 +1878,12 @@ export function initGreekApp(ctx) {
           state.selectedWordIdx = Number(tokIdx) || 0;
           renderAll();
           hydrateAuxDataForCurrentVerse();
+        }
+      },
+      setDepth: (d) => {
+        if (state.depth !== d) {
+          state.depth = d;
+          renderAll();
         }
       },
       setLang: (l) => {

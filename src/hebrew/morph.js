@@ -243,6 +243,144 @@ export { OT_BOOKS };
     }
 
 
+
+const HEBREW_DISCOURSE_BADGES = {
+  'כי':   { badge: 'GROUND',    tone: 'amber' },
+  'למען': { badge: 'PURPOSE',   tone: 'blue' },
+  'לכן':  { badge: 'RESULT',    tone: 'emerald' },
+  'אך':   { badge: 'CONTRAST',  tone: 'rose' },
+  'רק':   { badge: 'CONTRAST',  tone: 'rose' },
+  'אולם': { badge: 'CONTRAST',  tone: 'rose' },
+  'אבל':  { badge: 'CONTRAST',  tone: 'rose' },
+  'אם':   { badge: 'CONDITION', tone: 'purple' },
+  'הנה':  { badge: 'ATTENTION', tone: 'indigo' },
+  'אשר':  { badge: 'RELATIVE',  tone: 'zinc' }
+};
+
+function stripToConsonants(str) {
+  return String(str || '').replace(/[\u0591-\u05C7\u05BE\s]/g, '');
+}
+
+/**
+ * Pure salience classification pass for Biblical Hebrew tokens (Phase 2.2).
+ * High-signal: narrative foreground (wayyiqtol), background/offline shifts (qatal, participles,
+ * nominal/verbless clauses), volitionals, infinitive absolutes, casus pendens / fronted constituents,
+ * and discourse particles.
+ * Returns a map keyed by 0-based token index.
+ */
+export function classifyHebrewSalience(tokens = [], clauses = []) {
+  const result = {};
+  if (!Array.isArray(tokens) || tokens.length === 0) return result;
+
+  const decoded = tokens.map(t => decodeOshbMorph(t.m || ''));
+
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    const dec = decoded[i];
+    const core = dec.core || {};
+    const cons = stripToConsonants(tok.hl || tok.l || tok.w || '');
+    const reasons = [];
+    let badge = null;
+    let badgeTone = null;
+
+    // 1. Discourse particles/conjunctions
+    if (HEBREW_DISCOURSE_BADGES[cons]) {
+      reasons.push('discourse_marker');
+      badge = HEBREW_DISCOURSE_BADGES[cons].badge;
+      badgeTone = HEBREW_DISCOURSE_BADGES[cons].tone;
+    }
+
+    // 2. Verbal foreground vs offline/background vs volitional vs infinitive absolute
+    if (core.pos === 'V') {
+      if (core.conj === 'w') {
+        reasons.push('wayyiqtol_foreground');
+        badge = 'FOREGROUND';
+        badgeTone = 'accent';
+      } else if (core.conj === 'p') {
+        reasons.push('qatal_offline');
+        badge = 'OFFLINE';
+        badgeTone = 'indigo';
+      } else if (core.conj === 'r' || core.conj === 's') {
+        reasons.push('participle_offline');
+        badge = 'OFFLINE';
+        badgeTone = 'teal';
+      } else if (core.conj === 'a') {
+        reasons.push('infinitive_absolute');
+        badge = 'EMPHASIS';
+        badgeTone = 'orange';
+      } else if (core.conj === 'v' || core.conj === 'j' || core.conj === 'h') {
+        reasons.push('volitional');
+        badge = 'COMMAND';
+        badgeTone = 'rose';
+      } else if (core.conj === 'q' || core.conj === 'i') {
+        reasons.push('finite_verb');
+      }
+    }
+
+    result[i] = {
+      level: reasons.length > 0 ? 'high' : 'low',
+      reasons,
+      badge,
+      badgeTone
+    };
+  }
+
+  // 3. Clause-level passes: nominal/verbless clauses & casus pendens / fronted constituents
+  const clauseGroups = Array.isArray(clauses) && clauses.length > 0
+    ? clauses.map(cl => ({
+        rule: String(cl.rule || ''),
+        idxs: (cl.w || []).map(seq => seq - 1).filter(i => i >= 0 && i < tokens.length)
+      }))
+    : [{ rule: '', idxs: tokens.map((_, i) => i) }];
+
+  for (const grp of clauseGroups) {
+    const { rule, idxs } = grp;
+    if (idxs.length === 0) continue;
+
+    const firstVerbPos = idxs.findIndex(i => {
+      const c = decoded[i]?.core;
+      return c?.pos === 'V' && !['a', 'c'].includes(c.conj);
+    });
+
+    // Verbless / Nominal clause -> mark predicate/subject as OFFLINE/NOMINAL
+    if (firstVerbPos === -1) {
+      for (const i of idxs) {
+        const rl = tokens[i]?.rl || '';
+        if (rl === 'p' || rl === 's') {
+          result[i].level = 'high';
+          if (!result[i].reasons.includes('nominal_clause')) result[i].reasons.push('nominal_clause');
+          if (rl === 'p' && !result[i].badge) {
+            result[i].badge = 'NOMINAL';
+            result[i].badgeTone = 'purple';
+          }
+        }
+      }
+      continue;
+    }
+
+    // Casus pendens or fronted constituent before verb (disjunctive waw + non-verb, or S/O/PP before V)
+    const isPendensRule = /pendens/i.test(rule);
+    if (isPendensRule || firstVerbPos > 0) {
+      for (let k = 0; k < firstVerbPos; k++) {
+        const i = idxs[k];
+        const rl = tokens[i]?.rl || '';
+        const dec = decoded[i];
+        const isNominalFront = ['s', 'o', 'p', 'pp'].includes(rl) || (dec.splits?.includes('C') && ['N', 'P'].includes(dec.core?.pos));
+        if (isPendensRule || isNominalFront) {
+          result[i].level = 'high';
+          if (!result[i].reasons.includes('casus_pendens_fronted')) result[i].reasons.push('casus_pendens_fronted');
+          if (!result[i].badge) {
+            result[i].badge = isPendensRule ? 'CASUS PENDENS' : 'FRONTED';
+            result[i].badgeTone = 'orange';
+          }
+        }
+      }
+    }
+  }
+
+  return result;
+}
+
 export {
   BINYAN_MAP, CONJ_MAP, NOUN_TYPE_MAP, ADJ_TYPE_MAP, PRON_TYPE_MAP, PART_TYPE_MAP,
   PERSON_MAP, GENDER_MAP, NUMBER_MAP, STATE_MAP, SPLIT_OPTIONS, POS_OPTIONS, ROLE_META,

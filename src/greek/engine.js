@@ -3,6 +3,7 @@
  */
 let CURATED_SYNTAX = {};
 let SYNTAX_BY_ID = {};
+let GREEK_THEOLOGY_BY_ID = {};
 let RULE_POLICY = {};
 
 export function setGreekCurated(data) {
@@ -15,21 +16,34 @@ export function getGreekCurated() {
 
 export function setGreekTaxonomy(tax) {
   SYNTAX_BY_ID = {};
+  GREEK_THEOLOGY_BY_ID = {};
   if (tax && typeof tax === 'object') {
     for (const [domKey, domObj] of Object.entries(tax)) {
       for (const item of (domObj.items || [])) {
+        const { theological_stakes, interpretive_fork, homiletical_prompt, ...baseItem } = item;
         SYNTAX_BY_ID[item.id] = {
-        ...item,
-        domainKey: domKey,
-        domainLabel: domObj.label,
-        domainZh: domObj.zh,
-        gdntg: domObj.gdntg,
-        ggbb: domObj.ggbb,
-        porterDomain: domObj.porter
-      };
+          ...baseItem,
+          domainKey: domKey,
+          domainLabel: domObj.label,
+          domainZh: domObj.zh,
+          gdntg: domObj.gdntg,
+          ggbb: domObj.ggbb,
+          porterDomain: domObj.porter
+        };
+        if (theological_stakes || interpretive_fork || homiletical_prompt) {
+          GREEK_THEOLOGY_BY_ID[item.id] = {
+            theological_stakes: theological_stakes || '',
+            interpretive_fork: interpretive_fork || '',
+            homiletical_prompt: homiletical_prompt || ''
+          };
+        }
       }
     }
   }
+}
+
+export function getGreekTheologyMeta(id) {
+  return GREEK_THEOLOGY_BY_ID[id] || null;
 }
 
 export function setGreekRulePolicy(policy) {
@@ -1340,6 +1354,119 @@ export function getGreekRulePolicy() {
     // -----------------------------------------------------------------------
     return null;
   }
+
+
+const GREEK_DISCOURSE_BADGES = {
+  'γάρ':   { badge: 'GROUND',    tone: 'amber' },
+  'διότι': { badge: 'GROUND',    tone: 'amber' },
+  'ὅτι':   { badge: 'GROUND',    tone: 'amber' },
+  'ἐπεί':  { badge: 'GROUND',    tone: 'amber' },
+  'οὖν':   { badge: 'INFERENCE', tone: 'indigo' },
+  'ἄρα':   { badge: 'INFERENCE', tone: 'indigo' },
+  'τοίνυν':{ badge: 'INFERENCE', tone: 'indigo' },
+  'διό':   { badge: 'RESULT',    tone: 'emerald' },
+  'ὥστε':  { badge: 'RESULT',    tone: 'emerald' },
+  'ἵνα':   { badge: 'PURPOSE',   tone: 'blue' },
+  'ὅπως':  { badge: 'PURPOSE',   tone: 'blue' },
+  'ἀλλά':  { badge: 'CONTRAST',  tone: 'rose' },
+  'πλήν':  { badge: 'CONTRAST',  tone: 'rose' },
+  'μέντοι':{ badge: 'CONTRAST',  tone: 'rose' },
+  'εἰ':    { badge: 'CONDITION', tone: 'purple' },
+  'ἐάν':   { badge: 'CONDITION', tone: 'purple' },
+  'καθώς': { badge: 'COMPARISON',tone: 'zinc' }
+};
+
+/**
+ * Pure salience classification pass for Koine Greek tokens (Phase 2.2).
+ * High-signal: main finite verbs, fronted constituents, adverbial participles modifying imperatives,
+ * and discourse conjunctions (γάρ, οὖν, ἵνα, ἀλλά, διό, etc.).
+ * Returns a map keyed by 0-based token index.
+ */
+export function classifyGreekSalience(tokens = [], clauses = [], clauseMap = null) {
+  const result = {};
+  if (!Array.isArray(tokens) || tokens.length === 0) return result;
+
+  // Build clause groups (1-based token indices in cl.w, or fallback to single clause)
+  const clauseGroups = Array.isArray(clauses) && clauses.length > 0
+    ? clauses.map(cl => (cl.w || []).map(seq => seq - 1).filter(i => i >= 0 && i < tokens.length))
+    : [tokens.map((_, i) => i)];
+
+  const hasImperativeInVerse = tokens.some(t => t?.morph?.pos === 'Verb' && t?.morph?.mood === 'Imperative');
+
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    const m = tok?.morph || {};
+    const lemma = normLemma(tok);
+    const reasons = [];
+    let badge = null;
+    let badgeTone = null;
+
+    // 1. Discourse conjunctions
+    if (GREEK_DISCOURSE_BADGES[lemma]) {
+      reasons.push('discourse_conj');
+      badge = GREEK_DISCOURSE_BADGES[lemma].badge;
+      badgeTone = GREEK_DISCOURSE_BADGES[lemma].tone;
+    }
+
+    // 2. Main finite verbs (Indicative, Imperative, Subjunctive)
+    if (m.pos === 'Verb' && (m.mood === 'Indicative' || m.mood === 'Imperative' || m.mood === 'Subjunctive')) {
+      reasons.push('finite_verb');
+      if (m.mood === 'Imperative' && !badge) {
+        badge = 'COMMAND';
+        badgeTone = 'accent';
+      }
+    }
+
+    // 3. Adverbial participles modifying imperatives
+    if (m.pos === 'Verb' && m.mood === 'Participle') {
+      const prevArt = hasPrecedingArticle(tokens, i);
+      if (!prevArt && hasImperativeInVerse) {
+        reasons.push('adv_ptc_impv');
+        if (!badge) {
+          badge = 'MODIFIER';
+          badgeTone = 'teal';
+        }
+      }
+    }
+
+    result[i] = {
+      level: reasons.length > 0 ? 'high' : 'low',
+      reasons,
+      badge,
+      badgeTone
+    };
+  }
+
+  // 4. Fronted constituents (non-default word order: O/P/Adv/PP placed before the clause's first finite verb)
+  for (const idxs of clauseGroups) {
+    if (idxs.length < 2) continue;
+    const firstVerbPos = idxs.findIndex(i => {
+      const m = tokens[i]?.morph || {};
+      const mc = clauseMap?.[String(i)];
+      return (m.pos === 'Verb' && ['Indicative', 'Imperative', 'Subjunctive'].includes(m.mood)) || mc?.role === 'v' || mc?.role === 'vc';
+    });
+    if (firstVerbPos <= 0) continue;
+    for (let k = 0; k < firstVerbPos; k++) {
+      const i = idxs[k];
+      const tok = tokens[i];
+      const m = tok?.morph || {};
+      const mc = clauseMap?.[String(i)];
+      const role = mc?.role || '';
+      const isFrontedRole = ['o', 'o2', 'io', 'p', 'pp'].includes(role);
+      const isFrontedObjCase = !role && (m.pos === 'Noun' || m.pos === 'Pronoun' || m.pos === 'Adjective') && (m.caseVal === 'Accusative' || m.caseVal === 'Dative');
+      if (isFrontedRole || isFrontedObjCase) {
+        result[i].level = 'high';
+        if (!result[i].reasons.includes('fronted')) result[i].reasons.push('fronted');
+        if (!result[i].badge) {
+          result[i].badge = 'FRONTED';
+          result[i].badgeTone = 'orange';
+        }
+      }
+    }
+  }
+
+  return result;
+}
 
 export {
   normLemma, hasHardPunctAfter, hasAnyPunctAfter, getClauseBounds,

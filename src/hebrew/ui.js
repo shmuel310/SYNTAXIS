@@ -14,14 +14,14 @@ import {
   idbPruneStaleKeys,
   idbGetAllValues
 } from '../shared/storage.js';
-import { collectConfusionHints } from '../shared/confusions.js';
+import { collectConfusionHints, findExegeticalGuardrails } from '../shared/confusions.js';
 import { getUncoveredFields, rankSuggestedVerses } from '../shared/curriculum.js';
-import { renderClauseView as renderSharedClauseView } from '../shared/clause-view.js';
+import { renderClauseView as renderSharedClauseView, openTheologicalDrawer } from '../shared/clause-view.js';
 import { openParadigmModal } from '../shared/learning-ui.js';
 import {
   BINYAN_MAP, CONJ_MAP, NOUN_TYPE_MAP, ADJ_TYPE_MAP, PRON_TYPE_MAP, PART_TYPE_MAP,
   PERSON_MAP, GENDER_MAP, NUMBER_MAP, STATE_MAP, SPLIT_OPTIONS, POS_OPTIONS, ROLE_META,
-  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart, cleanTranslit, cleanZh
+  stripHebrewMarks, decodeOshbMorph, decodeSingleOshbPart, cleanTranslit, cleanZh, classifyHebrewSalience
 } from './morph.js';
 import { parseOshbXmlBook, parseMaculaXmlChapter, mergeOshbAndMacula } from './data-load.js';
 import { coachSyntaxForToken, setHebrewCurated, setHebrewRulePolicy } from './coach.js';
@@ -215,6 +215,7 @@ export function initHebrewApp(ctx) {
     const STORAGE_KEY = 'syntaxis_hebrew_work_v1';
     const state = {
       lang: 'en',
+      depth: 'student',
       bookId: 8,
       chapter: 1,
       verse: 1,
@@ -904,24 +905,78 @@ export function initHebrewApp(ctx) {
       }
     }
 
+    function computeHebrewClauseBundle(vo) {
+      const toks = vo.t || [];
+      const clauses = (vo.c && vo.c.length) ? vo.c : [{ id: 'cl1', rule: 'clause', w: toks.map((_, i) => i + 1) }];
+      const salienceMap = classifyHebrewSalience(toks, clauses);
+      const guardrailMap = {};
+      const normToks = toks.map((t, idx) => {
+        const dec = decodeOshbMorph(t.m || '');
+        const gs = findExegeticalGuardrails('hbo', dec.core || {});
+        if (gs.length) guardrailMap[idx] = gs;
+        return {
+          idx,
+          displayWord: stripHebrewMarks(t.w, state.showVowels, state.showAccents),
+          lemma: t.hl || t.l || '',
+          gloss: t.g || '',
+          role: t.rl || '',
+          dep: t.dep || '',
+          morphSummary: dec.fullSummary || t.m || '',
+          unaligned: false
+        };
+      });
+      return { clauses, salienceMap, guardrailMap, normToks };
+    }
+
+    function openHebrewTokenDrawer(idx) {
+      const vo = getCurrentVerseObj();
+      if (!vo || !vo.t || !vo.t[idx]) return;
+      const { clauses, salienceMap, guardrailMap, normToks } = computeHebrewClauseBundle(vo);
+      const bookObj = OT_BOOKS.find(b => b.id === state.bookId);
+      const verseRef = `${bookObj ? bookObj.name : state.bookId} ${state.chapter}:${state.verse}`;
+      const vk = verseKey();
+      const rawTok = vo.t[idx];
+      const dec = decodeOshbMorph(rawTok.m || '');
+      const coach = coachSyntaxForToken(vk, rawTok, dec);
+      const primaryId = coach?.primary?.id || coach?.primary || coach?.options?.[0]?.id || '';
+      const taxEntry = primaryId ? SYNTAX_BY_ID[primaryId] : null;
+      const cl = clauses.find(c => (c.w || []).includes(idx + 1)) || null;
+      const refIds = taxEntry?.refs || [];
+      openTheologicalDrawer({
+        verseRef,
+        lang: 'hbo',
+        uiLang: state.lang,
+        token: normToks[idx],
+        clause: cl,
+        tokens: normToks,
+        salience: salienceMap[idx] || null,
+        taxonomyEntry: taxEntry,
+        textbookRefsHtml: refIds.length ? formatRefsListHtml(refIds) : '',
+        guardrails: guardrailMap[idx] || [],
+        onToast: showToast
+      });
+    }
+
     function renderClauseView() {
       const host = __byId('heb-', 'clauseViewContainer');
       const vo = getCurrentVerseObj();
       if (!host || !vo) return;
-      const normToks = (vo.t || []).map((t, idx) => ({
-        idx,
-        displayWord: stripHebrewMarks(t.w, state.showVowels, state.showAccents),
-        gloss: t.g || '',
-        role: t.rl || '',
-        dep: t.dep || '',
-        unaligned: false
-      }));
+      const { clauses, salienceMap, guardrailMap, normToks } = computeHebrewClauseBundle(vo);
+      const bookObj = OT_BOOKS.find(b => b.id === state.bookId);
+      const verseRef = `${bookObj ? bookObj.name : state.bookId} ${state.chapter}:${state.verse}`;
       renderSharedClauseView(host, {
         lang: 'hbo',
-        clauses: vo.c || [],
+        clauses,
         tokens: normToks,
         selectedIdx: state.selectedIdx,
-        onSelect: (idx) => { state.selectedIdx = idx; renderAll(); }
+        depth: state.depth,
+        salienceMap,
+        guardrailMap,
+        verseRef,
+        uiLang: state.lang,
+        onToast: showToast,
+        onSelect: (idx) => { state.selectedIdx = idx; renderAll(); },
+        onInspect: (idx) => openHebrewTokenDrawer(idx)
       });
     }
 
@@ -970,7 +1025,8 @@ export function initHebrewApp(ctx) {
       renderVerseRibbon();
       updateVerseStats();
       renderInspector();
-      if (state.rightTab === 'chart') {
+      const forceClause = state.depth !== 'student';
+      if (!forceClause && state.rightTab === 'chart') {
         __byId('heb-', 'morphChartContainer').classList.remove('hidden');
         __byId('heb-', 'clauseViewContainer').classList.add('hidden');
         renderMorphChart();
@@ -1472,6 +1528,12 @@ export function initHebrewApp(ctx) {
               renderAll();
             }
           }
+        }
+      },
+      setDepth: (d) => {
+        if (state.depth !== d) {
+          state.depth = d;
+          renderAll();
         }
       },
       setLang: (l) => {

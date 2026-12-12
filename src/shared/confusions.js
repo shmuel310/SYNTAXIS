@@ -26,6 +26,7 @@ export function findConfusionHint(lang, field, expected, got, context = {}, cust
   const list = Array.isArray(customList) ? customList : CONFUSIONS;
   if (!expected || !got || expected === got) return null;
   for (const rule of list) {
+    if (rule.kind === 'fallacy') continue;
     if (rule.lang !== lang) continue;
     if (rule.field !== field) continue;
     if (rule.expected !== '*' && rule.expected !== expected) continue;
@@ -55,4 +56,33 @@ export function collectConfusionHints(lang, fieldResults, expectedObj, userObj, 
     if (hint) hints.push({ field, ...hint });
   }
   return hints;
+}
+
+/**
+ * Find passive exegetical fallacy guardrails for Preacher Triage mode (Phase 2.3).
+ * Matches high-risk morphological forms against kind==="fallacy" entries in confusions.json.
+ * @param {'grc'|'hbo'} lang
+ * @param {object} morph - decoded morphology (Greek: {pos,tense,voice,mood,caseVal}; Hebrew: {pos,binyan,conj,state})
+ * @param {object} [opts] - { anarthrous?: boolean, customList?: Array }
+ */
+export function findExegeticalGuardrails(lang, morph = {}, { anarthrous = false, customList = null } = {}) {
+  const list = Array.isArray(customList) ? customList : CONFUSIONS;
+  if (!morph || typeof morph !== 'object') return [];
+  const matches = [];
+  for (const rule of list) {
+    if (rule.kind !== 'fallacy' || rule.lang !== lang) continue;
+    const m = rule.match || {};
+    let ok = true;
+    for (const [k, v] of Object.entries(m)) {
+      if (k === 'anarthrous') {
+        if (Boolean(v) !== Boolean(anarthrous)) { ok = false; break; }
+      } else if (k === 'conjIn') {
+        if (!Array.isArray(v) || !v.includes(morph.conj)) { ok = false; break; }
+      } else if (String(morph[k] || '') !== String(v)) {
+        ok = false; break;
+      }
+    }
+    if (ok) matches.push(rule);
+  }
+  return matches;
 }

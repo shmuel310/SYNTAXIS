@@ -9,7 +9,10 @@
     ],
     "desc": "Advances the foreground backbone of Classical Hebrew prose narrative, typically expressing temporal or logical succession from the prior clause.",
     "question": "Does this verb push the main storyline forward one event, or does it open a new narrative unit (like וַיְהִי)?",
-    "refsText": "Arnold & Choi §3.5.1 · IBHS §33.2 · JM §118c"
+    "refsText": "Arnold & Choi §3.5.1 · IBHS §33.2 · JM §118c",
+    "theological_stakes": "Forms the foreground spine of biblical narrative—showing the main sequence of divine and human actions advancing the plot.",
+    "interpretive_fork": "Does this wayyiqtol advance chronological succession, or provide a logical/epexegetical summary of the prior event?",
+    "homiletical_prompt": "Trace the chain of wayyiqtol verbs: what is the main storyline doing before you zoom into side details?"
   },
   {
     "id": "verb_wayyiqtol_frame",
@@ -21,7 +24,10 @@
     ],
     "desc": "Introduces a new episode or temporal setting (\"Now it happened in the days when...\"), establishing background before the main event.",
     "question": "Is וַיְהִי followed by a temporal phrase (בִּימֵי / בְּ + infinitive) that sets the stage for the next action?",
-    "refsText": "Arnold & Choi §3.5.1.c · IBHS §33.2.5 · JM §118k"
+    "refsText": "Arnold & Choi §3.5.1.c · IBHS §33.2.5 · JM §118k",
+    "theological_stakes": "Opens a major redemptive-historical scene or crisis (often וַיְהִי 'And it came to pass'), signaling a new narrative chapter.",
+    "interpretive_fork": "Is this framing a macro-section transition or setting a temporal circumstance for the main action that follows?",
+    "homiletical_prompt": "What new tension or historical backdrop is the narrator setting on stage?"
   },
   {
     "id": "verb_qatal_perf",
@@ -33,7 +39,10 @@
     ],
     "desc": "Presents a situation as a complete whole; inside a narrative, a non-initial Qatal (especially X-Qatal) frequently marks background, pluperfect, or contrast.",
     "question": "Is this Qatal standing after a fronted subject/object (breaking the wayyiqtol chain) to give background or contrast?",
-    "refsText": "Arnold & Choi §3.2.1 · IBHS §30.5 · JM §112a"
+    "refsText": "Arnold & Choi §3.2.1 · IBHS §30.5 · JM §112a",
+    "theological_stakes": "In prose narrative, breaks off the wayyiqtol mainline to supply crucial flashback, theological explanation, or an emphatic fronted statement.",
+    "interpretive_fork": "Compare Pluperfect/Flashback ('had done') vs. Anterior Background vs. Performative ('I hereby declare').",
+    "homiletical_prompt": "Why did the narrator step off the main timeline here to tell you this background truth?"
   },
   {
     "id": "verb_qatal_stative",
@@ -45,7 +54,10 @@
     ],
     "desc": "With stative roots (e.g., זָקֵן, יָרֵא, אָהֵב) or in wisdom/poetry, Qatal can express an existing state or general truth.",
     "question": "Does the lexical root denote a state or condition rather than a punctual action?",
-    "refsText": "Arnold & Choi §3.2.1.b · IBHS §30.5.3 · JM §112a"
+    "refsText": "Arnold & Choi §3.2.1.b · IBHS §30.5.3 · JM §112a",
+    "theological_stakes": "Describes an enduring inner state or covenant condition (e.g., being faithful, heavy, afraid, righteous).",
+    "interpretive_fork": "Should this stative qatal be translated as a present condition ('is/remains') or an ingressive past ('became')?",
+    "homiletical_prompt": "What settled condition of the heart or covenant relationship is being exposed here?"
   },
   {
     "id": "verb_yiqtol_impf",
@@ -57,7 +69,10 @@
     ],
     "desc": "Views an action from inside as unfolding, habitual, future, or modal (may/can/should/must). In prose, indicative Yiqtol rarely begins a clause.",
     "question": "Does the context point to a future prediction, a repeated habit, or a modal nuance (\"should/would/cannot\")?",
-    "refsText": "Arnold & Choi §3.2.2 · IBHS §31.3–4 · JM §113b–m"
+    "refsText": "Arnold & Choi §3.2.2 · IBHS §31.3–4 · JM §113b–m",
+    "theological_stakes": "Projects future promise, habitual faithfulness, covenant law, or modal possibility/obligation.",
+    "interpretive_fork": "Compare Predictive Future ('will') vs. Habitual/Customary ('regularly does') vs. Modal/Obligatory ('must/may/should').",
+    "homiletical_prompt": "Is God making a promise, describing a recurring pattern, or calling for covenant fidelity here?"
   },
   {
     "id": "verb_weqatal",
@@ -69,7 +84,10 @@
     ],
     "desc": "Continues a preceding Yiqtol, imperative, or participle with future, procedural, or habitual force (\"and then you shall...\").",
     "question": "Does this weqatal inherit its tense or volitional force from a preceding imperfect, imperative, or future participle?",
-    "refsText": "Arnold & Choi §3.5.2 · IBHS §32.2 · JM §119"
+    "refsText": "Arnold & Choi §3.5.2 · IBHS §32.2 · JM §119",
+    "theological_stakes": "Carries forward future promises, covenant instructions, or habitual sequences as the predictive/instructional counterpart to wayyiqtol.",
+    "interpretive_fork": "Does this weqatal continue a future promise ('and then it will...'), an imperative command ('and you shall...'), or a habitual past?",
+    "homiletical_prompt": "What downstream consequence or next step of obedience flows from the lead verb?"
   },
   {
     "id": "verb_volitional",
@@ -81,7 +99,10 @@
     ],
     "desc": "Expresses the speaker's will: direct command, polite request (often with נָא), blessing/wish (\"may YHWH deal kindly\"), or immediate prohibition (אַל + jussive).",
     "question": "Who is speaking to whom—a superior commanding, a peer requesting, or a speaker uttering a blessing/wish?",
-    "refsText": "Arnold & Choi §3.3 · IBHS §34.2–5 · JM §114"
+    "refsText": "Arnold & Choi §3.3 · IBHS §34.2–5 · JM §114",
+    "theological_stakes": "Expresses direct divine will, covenant command, priestly blessing, or urgent prayer (Imperative, Jussive, Cohortative).",
+    "interpretive_fork": "Compare Command vs. Request/Prayer (when humans address God) vs. Resolved Commitment (Cohortative 'let me / I will').",
+    "homiletical_prompt": "Who is speaking to whom—and does that make this a royal command, a humble petition, or a vow?"
   },
   {
     "id": "verb_inf_cs_purpose",
@@ -93,7 +114,10 @@
     ],
     "desc": "Expresses the goal or intended outcome of the main verb (\"in order to sojourn\", \"to glean\").",
     "question": "Does the לְ + infinitive construct answer the question \"Why did the subject perform the main verb?\"",
-    "refsText": "Arnold & Choi §3.4.1.b · IBHS §36.2.3d · JM §124l"
+    "refsText": "Arnold & Choi §3.4.1.b · IBHS §36.2.3d · JM §124l",
+    "theological_stakes": "Reveals the intended mission or goal (especially לְ + infinitive construct) governing the main action.",
+    "interpretive_fork": "Compare Purpose ('in order to') vs. Result ('so that') vs. Epexegetical ('by doing / namely').",
+    "homiletical_prompt": "What governing purpose explains why this action matters in God's economy?"
   },
   {
     "id": "verb_inf_cs_temp",
@@ -105,7 +129,10 @@
     ],
     "desc": "Locates an action in time (\"when the judges ruled\", \"as she heard\"), often with an explicit subject immediately following the infinitive.",
     "question": "Is the infinitive construct governed by בְּ/כְּ or a temporal noun (e.g., בִּימֵי שְׁפֹט) to anchor the time of the clause?",
-    "refsText": "Arnold & Choi §3.4.1.c · IBHS §36.2.2 · JM §124s"
+    "refsText": "Arnold & Choi §3.4.1.c · IBHS §36.2.2 · JM §124s",
+    "theological_stakes": "Anchors an event to a decisive covenant moment ('when / while / after...', with בְּ or כְּ + infinitive construct).",
+    "interpretive_fork": "Does the temporal clause merely give timing, or also hint at the trigger/cause of what happens next?",
+    "homiletical_prompt": "What critical moment or season sets the stage for God's intervention?"
   },
   {
     "id": "verb_inf_abs",
@@ -117,7 +144,10 @@
     ],
     "desc": "Standing alongside a finite verb of the same root, intensifies certainty or decisiveness (\"you shall surely die\").",
     "question": "Does this infinitive absolute share the exact same root as an adjacent finite verb?",
-    "refsText": "Arnold & Choi §3.4.2.a · IBHS §35.3.1 · JM §123e"
+    "refsText": "Arnold & Choi §3.4.2.a · IBHS §35.3.1 · JM §123e",
+    "theological_stakes": "Intensifies verbal certainty, solemnity, or finality—frequently used in divine oaths, warnings, and covenant promises.",
+    "interpretive_fork": "Compare Emphatic/Certainty (before finite verb) vs. Continuation (after finite verb) vs. Standalone Imperative force.",
+    "homiletical_prompt": "Why does the speaker double down with solemn certainty at this exact point?"
   },
   {
     "id": "verb_ptc_pred",
@@ -129,7 +159,10 @@
     ],
     "desc": "Functions as the main verbal predicate (typically anarthrous), depicting ongoing, durative, or imminent action (\"is/was going to...\").",
     "question": "Is the participle lacking the definite article while paired with a subject to depict an ongoing or imminent state?",
-    "refsText": "Arnold & Choi §3.4.3.c · IBHS §37.6 · JM §121c"
+    "refsText": "Arnold & Choi §3.4.3.c · IBHS §37.6 · JM §121c",
+    "theological_stakes": "Paints an ongoing, characteristic, or imminent reality—often describing God's continuous character ('the LORD is keeping/shepherding').",
+    "interpretive_fork": "Compare Ongoing Present ('is doing') vs. Characteristic Habit ('constantly does') vs. Imminent Future ('is about to do').",
+    "homiletical_prompt": "What ongoing activity of God or humanity is happening right before our eyes in this text?"
   },
   {
     "id": "verb_ptc_subst",
@@ -141,7 +174,10 @@
     ],
     "desc": "Functions as a noun (\"the judges\", \"the dead\", \"my shepherd\"), often taking the definite article or standing in a construct chain.",
     "question": "Is this participle acting as a noun slot (subject, object, or bound genitive) referring to a person or group?",
-    "refsText": "Arnold & Choi §3.4.3.b · IBHS §37.5 · JM §121b"
+    "refsText": "Arnold & Choi §3.4.3.b · IBHS §37.5 · JM §121b",
+    "theological_stakes": "Defines a person or God by a defining vocation or title ('the Redeemer', 'the Creator', 'those who fear him').",
+    "interpretive_fork": "Is this participle functioning as a permanent title/office or describing a group by their current behavior?",
+    "homiletical_prompt": "How does naming God or people by their defining action reshape how we relate to them?"
   },
   {
     "id": "nom_cs_poss",
@@ -153,7 +189,10 @@
     ],
     "desc": "The absolute noun possesses or stands in kinship/social relation to the construct noun (\"sons of Elimelech\", \"house of her mother\").",
     "question": "Can you test the chain by paraphrasing with \"belongs to\" or a kinship/social relationship?",
-    "refsText": "Arnold & Choi §2.2.2 · IBHS §9.5.1 · JM §129d"
+    "refsText": "Arnold & Choi §2.2.2 · IBHS §9.5.1 · JM §129d",
+    "theological_stakes": "Binds two nouns into a single covenantal unit of belonging ('people of God', 'house of the LORD').",
+    "interpretive_fork": "Compare Possessive ('belonging to') vs. Attributive ('characterized by') vs. Subjective/Objective genitive.",
+    "homiletical_prompt": "How does belonging to this owner redefine the status and calling of the first noun?"
   },
   {
     "id": "nom_cs_loc",
@@ -165,7 +204,10 @@
     ],
     "desc": "Specifies the geographic region or territory belonging to a place or people (\"Bethlehem of Judah\", \"country/fields of Moab\").",
     "question": "Does the absolute noun name a region, territory, or tribe that locates the construct noun?",
-    "refsText": "Arnold & Choi §2.2.7 · IBHS §9.5.2 · JM §129f"
+    "refsText": "Arnold & Choi §2.2.7 · IBHS §9.5.2 · JM §129f",
+    "theological_stakes": "Anchors theological events in real covenant geography and history ('Bethlehem of Judah', 'fields of Moab').",
+    "interpretive_fork": "Does the place name carry covenantal memory (exile, promise, refuge) beyond mere map coordinates?",
+    "homiletical_prompt": "What biblical memory or contrast does this specific place evoke for the original audience?"
   },
   {
     "id": "nom_cs_attrib",
@@ -177,7 +219,10 @@
     ],
     "desc": "The absolute noun qualifies the construct noun adjectivally (\"paths of righteousness\" = righteous paths; \"holy seed\").",
     "question": "Does the second noun describe a quality or defining attribute of the first noun rather than a separate owner?",
-    "refsText": "Arnold & Choi §2.2.6 · IBHS §9.5.3 · JM §129f"
+    "refsText": "Arnold & Choi §2.2.6 · IBHS §9.5.3 · JM §129f",
+    "theological_stakes": "Expresses a defining character trait with Hebraic weight ('paths of righteousness' = righteous paths; 'man of violence').",
+    "interpretive_fork": "Compare Attributive (quality) vs. Epexegetical (specification) vs. Material/Content.",
+    "homiletical_prompt": "What essential character quality is being fused into this noun?"
   },
   {
     "id": "nom_cs_subj_obj",
@@ -189,7 +234,10 @@
     ],
     "desc": "When the construct noun (or infinitive) implies verbal action, the absolute noun is either the doer (subjective) or receiver (objective) of that action.",
     "question": "If you turn the construct noun into a verb, is the absolute noun doing the action (Subjective) or receiving it (Objective)?",
-    "refsText": "Arnold & Choi §2.2.3–4 · IBHS §9.5.1 · JM §129e"
+    "refsText": "Arnold & Choi §2.2.3–4 · IBHS §9.5.1 · JM §129e",
+    "theological_stakes": "Determines whether the second noun is the actor or the target of the first noun ('fear of the LORD' = fearing the LORD; 'lovingkindness of the LORD' = the LORD's own hesed).",
+    "interpretive_fork": "Compare Subjective Genitive (the second noun acts) vs. Objective Genitive (the second noun receives the action).",
+    "homiletical_prompt": "Does this phrase point primarily to God's action toward us or our covenant posture toward God?"
   },
   {
     "id": "nom_subject",
@@ -201,7 +249,10 @@
     ],
     "desc": "Identifies the agent or topic of the clause, typically following the verb in standard Hebrew VSO prose order unless fronted for topic shift or contrast.",
     "question": "Does this noun agree in gender and number with the clause's verb (or stand as subject of a verbless clause)?",
-    "refsText": "Arnold & Choi §2.1.1 · IBHS §8.3 · JM §154"
+    "refsText": "Arnold & Choi §2.1.1 · IBHS §8.3 · JM §154",
+    "theological_stakes": "Names the primary agent of the clause—when placed before the verb in Hebrew, it signals contrast, topic shift, or emphasis.",
+    "interpretive_fork": "Is the subject in default post-verbal position, or fronted before the verb to contrast two actors?",
+    "homiletical_prompt": "Who is stepping into the spotlight as the actor—and why is their identity highlighted here?"
   },
   {
     "id": "nom_predicate",
@@ -214,7 +265,10 @@
       "JM:nom_predicate"
     ],
     "diag": "Does this noun, adjective, or participle assert a quality or identity about the subject in a verbless (nominal) clause?",
-    "refsText": "A&C §5.1.1; IBHS §8.4; JM §154"
+    "refsText": "A&C §5.1.1; IBHS §8.4; JM §154",
+    "theological_stakes": "Declares what the subject is—often forming Israel's core confessions ('The LORD is my shepherd', 'The LORD is our God').",
+    "interpretive_fork": "Compare Classification (indefinite predicate: 'X is a Y') vs. Identification (definite predicate: 'X is the Y').",
+    "homiletical_prompt": "What core confession about God or reality is being anchored in this predicate?"
   },
   {
     "id": "nom_obj_et",
@@ -226,7 +280,10 @@
     ],
     "desc": "Receives the direct action of a transitive verb; definite direct objects are usually preceded by the untranslatable particle אֵת/אֶת־.",
     "question": "Is this noun the direct target of a transitive verb, and is it definite (marked by אֵת) or indefinite?",
-    "refsText": "Arnold & Choi §2.3.1 · IBHS §10.2.1 · JM §125"
+    "refsText": "Arnold & Choi §2.3.1 · IBHS §10.2.1 · JM §125",
+    "theological_stakes": "Marks a definite direct object (via אֵת), pinpointing the exact person or reality acted upon.",
+    "interpretive_fork": "Check whether the object is fronted before the verb for focus, and distinguish object-marker אֵת from preposition אֵת ('with').",
+    "homiletical_prompt": "Who or what is directly targeted by this verb?"
   },
   {
     "id": "nom_adv_acc",
@@ -238,7 +295,10 @@
     ],
     "desc": "A noun without a preposition functioning adverbially to specify direction, duration (\"about ten years\"), manner, or respect.",
     "question": "Does this noun answer \"how long?\", \"where to?\", or \"in what manner?\" without needing a preposition?",
-    "refsText": "Arnold & Choi §2.3.2 · IBHS §10.2.2 · JM §126"
+    "refsText": "Arnold & Choi §2.3.2 · IBHS §10.2.2 · JM §126",
+    "theological_stakes": "Specifies time, place, measure, or manner without a preposition—grounding the action in concrete lived reality.",
+    "interpretive_fork": "Is this accusative specifying location/direction, duration of time, or manner of action?",
+    "homiletical_prompt": "What concrete detail of time, place, or manner makes this scene tangible?"
   },
   {
     "id": "nom_vocative",
@@ -250,7 +310,10 @@
     ],
     "desc": "Addresses a person or deity directly alongside a 2nd-person verb or pronoun (\"Return, my daughters!\").",
     "question": "Is the speaker directly addressing this person/group alongside a 2nd-person imperative or pronoun?",
-    "refsText": "Arnold & Choi §2.1.3 · IBHS §13.5.2 · JM §137g"
+    "refsText": "Arnold & Choi §2.1.3 · IBHS §13.5.2 · JM §137g",
+    "theological_stakes": "Directly addresses God or Israel, creating an intimate I–Thou covenantal encounter.",
+    "interpretive_fork": "Notice who is addressed and what title is chosen—does it appeal to covenant mercy, royal authority, or kinship?",
+    "homiletical_prompt": "How does the title used in direct address reveal the relationship between speaker and hearer?"
   },
   {
     "id": "prep_b_loc_temp",
@@ -262,7 +325,10 @@
     ],
     "desc": "Locates an event in space (\"in the land\", \"in the fields of Moab\") or in time (\"in the days of\", \"in the beginning\").",
     "question": "Does the object of בְּ denote a physical place, a time period, or a means/instrument?",
-    "refsText": "Arnold & Choi §4.1.5 · IBHS §11.2.5 · JM §133c"
+    "refsText": "Arnold & Choi §4.1.5 · IBHS §11.2.5 · JM §133c",
+    "theological_stakes": "Marks sphere, timing, accompaniment, or instrument (בְּ)—often indicating the realm or means of covenant life.",
+    "interpretive_fork": "Compare Locative ('in/among') vs. Temporal ('when/during') vs. Instrumental ('by means of') vs. Beth Essentiae ('as').",
+    "homiletical_prompt": "Is this describing the setting of the action or the very instrument by which it happens?"
   },
   {
     "id": "prep_l_dat",
@@ -274,7 +340,10 @@
     ],
     "desc": "Marks recipient (\"said to her\"), advantage (\"for me\"), possession (\"to him were two sons\"), or goal/direction.",
     "question": "Is לְ marking the addressee/recipient of speech or action, or expressing possession/benefit?",
-    "refsText": "Arnold & Choi §4.1.10 · IBHS §11.2.10 · JM §133d"
+    "refsText": "Arnold & Choi §4.1.10 · IBHS §11.2.10 · JM §133d",
+    "theological_stakes": "Orients an action toward a beneficiary, owner, or goal (לְ)—frequently expressing covenant belonging or dedication.",
+    "interpretive_fork": "Compare Advantage ('for') vs. Possession ('belonging to') vs. Direction/Reference ('to/concerning').",
+    "homiletical_prompt": "For whose benefit or belonging does this action take place?"
   },
   {
     "id": "prep_min_sep",
@@ -286,7 +355,10 @@
     ],
     "desc": "Indicates spatial origin or departure (\"from Bethlehem\"), partitive subset (\"some of\"), or comparison (\"more than\").",
     "question": "Does מִן mark where someone is departing from, a source/cause, or a comparative standard?",
-    "refsText": "Arnold & Choi §4.1.11 · IBHS §11.2.11 · JM §133e"
+    "refsText": "Arnold & Choi §4.1.11 · IBHS §11.2.11 · JM §133e",
+    "theological_stakes": "Marks separation, deliverance *from*, origin *out of*, or comparison ('better than').",
+    "interpretive_fork": "Compare Separative ('away from') vs. Source ('out of') vs. Comparative ('more than') vs. Causal ('because of').",
+    "homiletical_prompt": "What danger is being left behind, what source is being drawn from, or what greater good is being compared?"
   },
   {
     "id": "part_ki",
@@ -298,7 +370,10 @@
     ],
     "desc": "Multifunctional particle introducing a reason (\"for/because\"), content of perception/speech (\"that\"), temporal condition (\"when\"), or strong emphasis (\"indeed\").",
     "question": "Does the כִּי clause give the reason for the prior statement, or supply the content of a verb of seeing/hearing/saying?",
-    "refsText": "Arnold & Choi §4.3.4 · IBHS §38.4 · JM §157c, §170"
+    "refsText": "Arnold & Choi §4.3.4 · IBHS §38.4 · JM §157c, §170",
+    "theological_stakes": "One of Hebrew's most decisive discourse hinges—introducing the theological ground ('because'), emphatic affirmation ('surely'), or sharp contrast ('rather').",
+    "interpretive_fork": "Compare Causal ('because/for') vs. Content ('that') vs. Temporal/Conditional ('when/if') vs. Adversative ('but rather', after a negative).",
+    "homiletical_prompt": "How does reading כִּי here as ground, contrast, or confession unlock the logic of the verse?"
   },
   {
     "id": "part_asher",
@@ -310,7 +385,10 @@
     ],
     "desc": "Links a modifying relative clause (\"who/which/where\") to a preceding antecedent, often paired with a resumptive pronoun or adverb (e.g., שָׁם).",
     "question": "What is the antecedent noun before אֲשֶׁר, and is there a resumptive pronoun later in the clause?",
-    "refsText": "Arnold & Choi §4.5.2 · IBHS §19.3 · JM §158"
+    "refsText": "Arnold & Choi §4.5.2 · IBHS §19.3 · JM §158",
+    "theological_stakes": "Attaches a defining relative clause that characterizes a person, covenant, or place by its redemptive history.",
+    "interpretive_fork": "Is אֲשֶׁר introducing a restrictive relative ('who/which'), a causal/result clause, or a nominalized object ('that which')?",
+    "homiletical_prompt": "What defining memory or qualification does this relative clause attach to the main subject?"
   },
   {
     "id": "conj_disj_waw",
@@ -322,7 +400,10 @@
     ],
     "desc": "When וְ attaches to a noun or pronoun rather than a verb, it breaks the narrative wayyiqtol chain to introduce a new subject, contrast (\"but\"), or circumstantial background.",
     "question": "Why did the author put a noun/pronoun before the verb here—to contrast two characters, introduce a new subject, or pause for background?",
-    "refsText": "Arnold & Choi §4.3.3.b · IBHS §39.2.3 · JM §155nb"
+    "refsText": "Arnold & Choi §4.3.3.b · IBHS §39.2.3 · JM §155nb",
+    "theological_stakes": "Breaks the wayyiqtol narrative chain with waw + non-verb to introduce contrast ('but...'), simultaneous action ('meanwhile...'), or parenthetical background.",
+    "interpretive_fork": "Compare Contrastive ('but/whereas') vs. Circumstantial ('while') vs. Background/Topic Shift ('now...').",
+    "homiletical_prompt": "Why did the narrator pause the main action to create a split-screen contrast or background note?"
   },
   {
     "id": "clause_verbless",
@@ -334,6 +415,9 @@
     ],
     "desc": "Juxtaposes subject and predicate without an explicit \"to be\" verb (\"The LORD is my shepherd\"; \"the name of the man was Elimelech\").",
     "question": "Is this verbless clause identifying two definite entities (A = B) or classifying the subject with an indefinite predicate?",
-    "refsText": "Arnold & Choi §5.1.1 · IBHS §8.4 · JM §154"
+    "refsText": "Arnold & Choi §5.1.1 · IBHS §8.4 · JM §154",
+    "theological_stakes": "Suspends action to state an enduring identity, attribute, or relational reality ('The LORD is my shepherd', 'God is our refuge').",
+    "interpretive_fork": "Identify which element is Subject (typically more definite) and which is Predicate (what is asserted about it).",
+    "homiletical_prompt": "What unchanging reality stands true here before any human action is taken?"
   }
 ]
